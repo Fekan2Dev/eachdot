@@ -1,0 +1,18 @@
+# Each Dot
+
+> Short, data-led explainer films about Bangladesh and the world, told in maps, numbers and drawings. Every fact is checked against a named source. Each page below has the film, its chapters and the full transcript.
+
+YouTube: https://www.youtube.com/@eachdot
+Contact: eachdotmedia@gmail.com
+
+## Bangladesh
+- [The Secret History of the World's Most Expensive Textile](https://fekan2dev.github.io/eachdot/films/dhaka-muslin-history/): Dhaka muslin looked like mist, yet it was pure cotton. Mughal and European courts called it "woven air", and then Bangladesh lost it completely. This is the history of Dhaka muslin: the Phuti Karpas c
+- [The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest](https://fekan2dev.github.io/eachdot/films/sundarbans-largest-mangrove-forest/): The Sundarbans in Bangladesh, the world's largest mangrove forest, breathes upside down and slows cyclone storm surges. Here's why. Why no one talks about the world's largest mangrove forest: swimming
+- [This Wasn't Just a Hill, It Was a Lost World | Ancient History](https://fekan2dev.github.io/eachdot/films/paharpur-somapura-mahavihara/): Paharpur, Bangladesh: a green hill in Naogaon was hiding a 1,200-year-old Buddhist monastery, 280 metres a side. Here's why nobody knew. Somapura Mahavihara, a UNESCO World Heritage Site, is one of th
+- [Why Dhaka Has More Mosques Than Anywhere Else](https://fekan2dev.github.io/eachdot/films/dhaka-city-of-mosques/): Istanbul has about 3,500 mosques. Jakarta, 3,900. Dhaka has at least 6,000. Why is Dhaka, Bangladesh called the City of Mosques? The answer in maps and numbers, in under three minutes.
+- [Why Bangladesh Has the Most Iconic Parliament Building in the World](https://fekan2dev.github.io/eachdot/films/bangladesh-parliament-louis-kahn/): Why does Bangladesh's parliament in Dhaka have no dome, no glass and no decoration? It was designed by Louis Kahn for Pakistan in 1962, and became the symbol of Bangladesh.
+
+## Data races
+- [Only One Empire Was Bigger Than the Mongols | Biggest Empires in History](https://fekan2dev.github.io/eachdot/films/biggest-empires-in-history/): Only one empire in history was bigger than the Mongols: the British Empire, 29.1 million km² in 1918, against the Mongol Empire's 27.4 million km² in 1279. Watch 2,600 years of the biggest empires in 
+- [Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024](https://fekan2dev.github.io/eachdot/films/biggest-clothing-exporters-1980-2024/): Bangladesh went from 75th to 2nd in the world's clothing exports. China has led every year since 1994. Watch 44 years of the race between China, Hong Kong, Italy, Bangladesh and Vietnam, ranked by the
+- [Biggest City in the World, 1950 to 2035: Delhi Passes Tokyo](https://fekan2dev.github.io/eachdot/films/biggest-cities-in-the-world-1950-2035/): Tokyo has been the biggest city in the world since 1954. By the UN's 2018 projection, Delhi passes it around 2028. Watch the world's biggest cities race from 1950 to 2035, from New York to Tokyo to De
