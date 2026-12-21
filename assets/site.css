@@ -604,3 +604,18 @@ footer.site a,footer.site .legal{overflow-wrap:anywhere;min-width:0}footer.site 
 @media (max-width:380px){nav.top .links{gap:15px;font-size:13.5px}}
 @media (max-width:860px){ol.src li{padding:5px 0}ol.src a{display:inline-block;padding:8px 0}.cite .btn.sm{min-height:40px}}
 .lab-go{width:max-content;max-width:calc(100% - 32px);white-space:nowrap;text-align:left}
+
+/* email sign-up */
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.signup-wrap{margin-top:72px}
+.signup{background:var(--night2);border:1px solid var(--rule);border-radius:20px;padding:36px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.signup h2{font-size:30px;line-height:1.15;font-weight:800;margin:6px 0 10px}
+.signup p{margin:0;color:var(--text2)}
+.su-row{display:flex;gap:10px}
+.su-row input{flex:1;min-width:0;font:400 16px/1 Poppins,sans-serif;padding:13px 18px;border-radius:999px;border:1.5px solid var(--rule);background:var(--night);color:var(--line)}
+.su-row input:focus{border-color:var(--yellow);outline:none}
+.signup .fine,.pack .fine{font-size:13px;color:var(--muted);margin-top:12px}
+.signup-wrap+footer.site{margin-top:40px}
+.pack .cut li{margin:0 0 14px}.pack .src-note{display:block;font-size:13px;color:var(--muted)}
+.pack .actions{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 8px}
+@media (max-width:860px){.signup{grid-template-columns:minmax(0,1fr);padding:24px}.su-row{flex-direction:column}.signup h2{font-size:24px}}
