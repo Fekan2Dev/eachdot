@@ -1,0 +1,989 @@
+# Each Dot: full text of every film page
+
+Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day.
+
+Each Dot is an independent explainer channel founded in November 2026. It is not affiliated with OpenAI's ChatGPT Dots, with apps or products named Dots or EachDot, or with the eachdot.com website.
+
+Website: https://eachdot.org/
+
+---
+
+# What do the designs on Bangladesh's taka notes mean?
+
+Each Dot film #15: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=ujnVVQRCIrY
+Page: https://eachdot.org/films/bangladesh-taka-banknote-design/
+
+## Short answer
+
+Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India. Mosques replaced the portrait in 1976, and a June 2025 series shows heritage sites with no portrait. A Royal Bengal tiger watermark hides in every new note.
+
+## Key facts
+
+- **4 Mar 1972**: The first taka notes, a 1 and a 100, are issued
+- **500 M**: Two-taka coins struck by Japan for Bangladesh in 2013
+- **2000**: A plastic 10 taka note arrives; paper returns by 2002
+- **June 2025**: A new series begins with no portrait on any note
+
+## Chapters
+
+- 0:00 Bangladesh's first banknote
+- 0:24 Before the taka
+- 0:52 The first taka notes of 1972
+- 1:44 Who designed the taka
+- 2:15 Taka coins explained
+- 3:11 Why mosques are on taka notes
+- 3:51 The 1 taka deer and 2 taka doyel notes
+- 4:41 Bangladesh's plastic 10 taka note
+- 5:21 The faces on the taka
+- 5:43 Commemorative taka notes
+- 6:11 The new 2025 taka notes
+- 6:54 Hold a taka to the light
+
+## Transcript
+
+### Bangladesh's first banknote
+
+In March 1972, a brand-new country put its very first one taka note into people's hands. It had no face, no watermark, no security thread, just a map. And it wasn't printed in Bangladesh. Every taka since has been a choice about what to show. And if you hold one of the new notes up to the light today, something looks back at you.
+
+### Before the taka
+
+The word was here before the country. Pakistani rupee notes in East Pakistan gave their value in Bengali as taka, while the English said rupees. The word itself is old. It comes from tanka, a stamped silver coin. In the war of 1971, people stamped "Bangla Desh" onto Pakistani notes. They were protest marks, never official money. And that June, Pakistan cancelled every stamped note.
+
+### The first taka notes of 1972
+
+The first taka arrived on the 4th of March 1972. Just two notes: a one, and a hundred. Bangladesh had no press of its own, so both were printed in India, in a hurry. The central bank's own report later said they could not be given all the security features needed. Even the signatures tell a story. The one taka is government money, signed by the finance secretary. The hundred belongs to the central bank, signed by its governor. And the hundred carried the first face on Bangladeshi money: the independence leader, Sheikh Mujibur Rahman. Strangely, the taka only became the country's legal unit of money that July, four and a half months later. And the law was back-dated to 1971. By May 1973, the first 5, 10 and 100 taka notes were gone, withdrawn amid rumours of fakes.
+
+### Who designed the taka
+
+Their replacements were drawn by a young designer, K. G. Mustafa. He says he drew the first layouts in about 15 days, in the governor's private room, then went to London to finish them. Two British printers made notes for Bangladesh at the same time. On one, the portrait sat on the left. On the other, on the right. A 1973 one taka shows a woman pounding rice: everyday work, on money. And for the first time, something was hidden inside the paper. Hold that thought.
+
+### Taka coins explained
+
+In 1973 came the coins. The five poisha is square, with a plough inside a cogwheel: farming and industry. The ten poisha has a betel leaf, the twenty-five a rui fish, the fifty a dove. From 1974, Bangladesh joined a UN food plan, and its coins carried slogans. Green Revolution. Food for All. The one taka coin shows a family of four, and the words: Planned Family, Food for All. Three things most people don't know. No Bangladeshi coin has ever been demonetised. Every poisha is still legal money. Bangladesh has never minted its own circulation coins. In 2013, Japan struck 500 million two-taka coins for it. And the five taka coin shows the Jamuna Bridge. This one is dated 1996, two years before the bridge opened.
+
+### Why mosques are on taka notes
+
+In April 1975, every 100 taka note was cancelled overnight. When the notes returned in 1976, the portrait had gone, and the Star Mosque of Dhaka took its place, on five notes at once. Then each note got a mosque of its own. Kusumba on the 5, Atiya on the 10, Choto Sona on the 20, and Shat Gombuj on the 50. Careful with that last one. It has seven domes. The famous Sixty Dome Mosque of Bagerhat reached the notes later. Even catalogues mix them up. On the backs, the country's work: men washing jute, a tea garden, a dam.
+
+### The 1 taka deer and 2 taka doyel notes
+
+Then came the smallest notes, and the animals. In 1979, the one taka: the national emblem on the front, three spotted deer on the back. The emblem is a water lily on water, ears of paddy, three jute leaves and four stars. The constitution describes every part, and never says what any of it means. In 1988, the two taka. On the front, the Shaheed Minar, the monument to those killed in 1952 defending the Bangla language. On the back, the doyel, the national bird. That same year, Bangladesh's own note press at Gazipur ran its first trials. The doyel's last printing, in 2007, was made on ten taka paper, watermark and all. In 2011, the doyel left the note.
+
+### Bangladesh's plastic 10 taka note
+
+Bangladesh also experimented. In 2000 came a plastic ten taka, with a clear window shaped like a water lily. 48.78 million were printed, at three taka seventy each. The ink wore off, and by 2002 paper was back. The same year, the 500 brought raised dots, so blind users can tell notes apart by touch. Then the notes shrank. Then, in 2008, the first thousand taka. And in 2012, a new fifty taka was pulled within hours, because it misspelled the name of the artist whose painting was on it: Zainul Abedin.
+
+### The faces on the taka
+
+Through all of this, the portrait came and went. On in 1972. Off in 1976. Back in 1997. Off in 2002. Back in 2011. And in 2025, off again. India has kept the same face on its notes since 1996. Pakistan, since 1957.
+
+### Commemorative taka notes
+
+Bangladesh also prints notes for anniversaries. Eleven of them, in values you won't find in a wallet: 25, 40, 60, 70 taka. The 60 marks sixty years since 1952. It shows two Shaheed Minars: today's on the front, and the very first one on the back. And the 25 celebrates the press that prints the money. On its front, the deer and the doyel return, together.
+
+### The new 2025 taka notes
+
+In June 2025, a new series began. Its theme: the historical and archaeological architecture of Bangladesh. No portrait on any note. The 20 shows Kantajew Temple, and the Buddhist monastery at Paharpur. The 100: the Sixty Dome Mosque, and the Sundarbans. Two World Heritage sites on one note. The 1,000: the National Martyrs' Memorial, and the Parliament building. And the Star Mosque, first on the notes in 1976, is back on the 5. Older notes still in circulation, and every coin, are still legal money. By 2024, Bangladesh had nearly nine billion notes in circulation. The thousand taka alone holds more than half their value.
+
+### Hold a taka to the light
+
+So hold a new note up to the light. In the blank space, a Royal Bengal tiger looks back. It first appeared in the paper in 1972. Now it is on every new note. From a map with no security, to a tiger hidden in the paper, every taka is a choice about what Bangladesh shows the world. Which taka note was the most beautiful Bangladesh ever made? Tell us in the comments. Follow Each Dot for the stories hidden in everyday things.
+
+## Sources
+
+- [Bangladesh Bank: banknotes](https://www.bb.org.bd/en/index.php/currency/note)
+- [Bangladesh Bank: commemorative notes](https://www.bb.org.bd/en/index.php/currency/commemnote)
+- [Peter Symes, The Bank Notes of Bangladesh: The First Ten Years (IBNS Journal)](http://www.pjsymes.com.au/articles/Bangladesh-1.htm)
+- Bangladesh Bank: Payment Systems Report, June 2024
+- The Japan Times
+- Banglapedia
+
+## How to cite
+
+Each Dot (2026). "What do the designs on Bangladesh's taka notes mean?" Film #15. https://eachdot.org/films/bangladesh-taka-banknote-design/
+
+---
+
+# Which countries have the worst air pollution?
+
+Each Dot film #14: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=FoNPA2Exqfk
+Page: https://eachdot.org/films/worst-air-pollution-by-country/
+
+## Short answer
+
+In 2023 Saudi Arabia had the worst air of any country of 10 million people or more, at 73.5 µg/m³ of PM2.5, ahead of Bangladesh (69.3) and Nigeria (65.7). Bangladesh peaked at 79.3 in 2018 and Niger at 82.6 in 2015. No such country met the WHO guideline of 5 µg/m³ in any year from 1990 to 2023.
+
+## Key facts
+
+- **5 µg/m³**: WHO guideline for PM2.5, met by no big country in 1990–2023
+- **82.6**: Niger's level in 2015, the highest of any year
+- **79.3**: Bangladesh's peak in 2018, about 16 times the guideline
+- **14**: Times No. 1 changed hands between 1990 and 2023
+
+## Chapters
+
+- 0:00 1990: Peru has the worst air
+- 0:25 1996: Nigeria takes No. 1
+- 0:40 2001: Bangladesh takes No. 1
+- 0:59 2006: Niger leads, China enters the worst 10
+- 1:33 2015: Niger's record, 82.6
+- 1:47 2018: Bangladesh's worst year, 79.3
+- 1:59 2021: Saudi Arabia takes No. 1 by 0.6
+- 2:10 2023: the worst and the cleanest air
+- 2:25 No big country meets the WHO guideline
+
+## Transcript
+
+### No big country meets the WHO guideline
+
+That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- [Global Burden of Disease Study 2023, IHME, via World Bank World Development Indicators (EN.ATM.PM25.MC.M3)](https://api.worldbank.org/v2/indicator/EN.ATM.PM25.MC.M3)
+- [Our World in Data: average exposure to PM2.5](https://ourworldindata.org/grapher/average-exposure-pm25-pollution)
+- [UN World Population Prospects via Our World in Data](https://ourworldindata.org/grapher/population)
+- WHO Global Air Quality Guidelines (2021)
+
+## How to cite
+
+Each Dot (2026). "Which countries have the worst air pollution?" Film #14. https://eachdot.org/films/worst-air-pollution-by-country/
+
+---
+
+# What are the most spoken languages in the world in 2026?
+
+Each Dot film #13: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=gIS3s-5TFOk
+Page: https://eachdot.org/films/most-spoken-languages-2026/
+
+## Short answer
+
+Mandarin Chinese has the most native speakers, 988 million, in Ethnologue's 2026 edition. Count everyone who learned a language too, and English is No. 1 with 1.49 billion speakers, ahead of Mandarin (1.18 billion), Hindi (611 million) and Spanish (561 million). About three in four English speakers learned it rather than growing up with it.
+
+## Key facts
+
+- **988 M**: Native speakers of Mandarin Chinese, the most of any language
+- **1.49 B**: Total speakers of English, No. 1 when learners count
+- **3 in 4**: English speakers who learned it as a later language
+- **0**: Native speakers of Standard Arabic, learned on top of spoken Arabic
+
+## Chapters
+
+- 0:00 Native speakers only
+- 0:19 Adding everyone who learned it
+- 0:49 Swahili, Nigerian Pidgin, French, Standard Arabic
+- 1:19 English and the final board
+- 1:30 Who learned it?
+
+## Transcript
+
+### Native speakers only
+
+Which language has the most speakers? Native speakers Counting only people who grew up speaking it: Mandarin, 988 million Ethnologue counts each language on its own: Hindi and Urdu, Mandarin and Cantonese, every Arabic
+
+### Adding everyone who learned it
+
+Now add everyone who learned it 18 languages with under 30 million learners each: little changes
+
+### Swahili, Nigerian Pidgin, French, Standard Arabic
+
+Swahili: 4 million native, 95 million in all. 96% learned it Nigerian Pidgin: 5 million native, 121 million in all French: 75 million native → 334 million. More than 3 in 4 learned it Standard Arabic: 0 native speakers. Everyone learns it on top of a spoken Arabic
+
+### English and the final board
+
+English: 372 million native → 1.49 billion. It passes Mandarin Counting everyone: English is No. 1, and Mandarin is No. 2
+
+### Who learned it?
+
+Who learned it? Which language did you grow up with, and which did you learn? That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- [Ethnologue (SIL International): Ethnologue 200, 2026 edition](https://www.ethnologue.com/insights/ethnologue200/)
+- [Ethnologue: What is the most spoken language?](https://www.ethnologue.com/insights/most-spoken-language/)
+- [Wikipedia: List of languages by total number of speakers](https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers)
+
+## How to cite
+
+Each Dot (2026). "What are the most spoken languages in the world in 2026?" Film #13. https://eachdot.org/films/most-spoken-languages-2026/
+
+---
+
+# When did every country in the world become independent?
+
+Each Dot film #12: "When Every Country Became Independent: All 193 UN Members on a Map" (4:06, published 2026-12-16, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=eR63udM9Gx8
+Page: https://eachdot.org/films/when-every-country-became-independent/
+
+## Short answer
+
+All 193 UN member states have an independence date in the CIA World Factbook. 21 were already their own state before 1776, the year the United States became independent. The busiest years were 1960, with 18 countries, and 1991, with 17. Bangladesh was one of four in 1971, and South Sudan, in 2011, is the youngest.
+
+## Key facts
+
+- **193**: UN member states shown on the map
+- **18**: Countries that became independent in 1960, 17 of them in Africa
+- **2011**: South Sudan becomes independent, the youngest country
+- **60**: Today's states that became independent from the United Kingdom
+
+## Chapters
+
+- 0:00 Before 1776: the oldest countries
+- 0:22 1776: the United States
+- 0:33 1810 to 1825: independence from Spain
+- 1:25 1917 to 1918: old empires break up
+- 1:52 1947: India and Pakistan
+- 2:07 1960: 18 countries in one year
+- 2:43 1971: four countries
+- 3:11 1991: the Soviet Union dissolves
+- 3:39 The result: 193 countries by era
+
+## Transcript
+
+### The result: 193 countries by era
+
+That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- [CIA World Factbook: Independence field (factbook.json mirror)](https://github.com/factbook/factbook.json)
+- [Paul R. Hensel: ICOW Colonial History Data Set 1.1, University of North Texas](https://paulhensel.org/icowcol.html)
+- Natural Earth
+
+## How to cite
+
+Each Dot (2026). "When did every country in the world become independent?" Film #12. https://eachdot.org/films/when-every-country-became-independent/
+
+---
+
+# What are the biggest religions in the world by followers?
+
+Each Dot film #11: "The World's Biggest Religions by Followers, 1900 to 2026 (and 2075 Projections)" (2:16, published 2026-12-15, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=lZInXTFLip0
+Page: https://eachdot.org/films/biggest-religions-1900-2075/
+
+## Short answer
+
+In 2026 the world's biggest religious groups are Christians (2.67 billion, 32.2%), Muslims (2.11 billion, 25.4%), Hindus (1.15 billion) and people with no religion (912 million), out of 8.3 billion. In 1900 Christians numbered 558 million. Projections for 2075 differ: one keeps Christians ahead, while Pew projects more Muslims than Christians by 2035.
+
+## Key facts
+
+- **2.67 B**: Christians in 2026, the largest group
+- **2.11 B**: Muslims in 2026, the second-largest group
+- **3.3 M**: People with no religion in 1900; 912 million by 2026
+- **123 of 201**: Countries and territories where Christians are the largest group (2020)
+
+## Chapters
+
+- 0:00 1900: the first count
+- 0:22 1970: no religion reaches No. 2
+- 0:40 2000 to 2026, the latest count
+- 1:02 2026 results and the map by country
+- 1:32 Two projections to 2075
+
+## Transcript
+
+### Two projections to 2075
+
+That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- [World Christian Database (Brill): Status of Global Christianity, 2026, ed. Gina A. Zurlo](https://worldchristiandatabase.org/faq/)
+- [Pew Research Center: How the Global Religious Landscape Changed From 2010 to 2020](https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/)
+- [Our World in Data: Religion](https://ourworldindata.org/religion)
+- Pew Research Center: The Future of World Religions, 2020–2070 (November 2026)
+
+## How to cite
+
+Each Dot (2026). "What are the biggest religions in the world by followers?" Film #11. https://eachdot.org/films/biggest-religions-1900-2075/
+
+---
+
+# Why is the circle on Bangladesh's flag off-centre?
+
+Each Dot film #10: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=ZpmHq37WDw4
+Page: https://eachdot.org/films/bangladesh-flag-circle-off-centre/
+
+## Short answer
+
+The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft flag its centre sits at 4½ ft, nine-twentieths of the length, about 6 inches toward the pole. The law never says why. The usual answer is the wind: a flying flag folds at its loose end, so the shifted circle looks centred.
+
+## Key facts
+
+- **1972**: Year of the law that sets the flag's design
+- **9/20**: Point along the flag's length where the circle's centre sits
+- **6 in**: Shift toward the pole on a 10 ft flag
+- **2 Mar 1971**: First flag, with a map in the circle, raised at Dhaka University
+
+## Chapters
+
+- 0:00 The circle isn't centred
+- 0:24 The rule: 9/20
+- 0:42 Why: the wind
+- 0:57 Other shifted flags, and Japan
+- 1:13 800 years of flags, and the 1971 map
+- 1:45 Green, red and the dyes
+- 1:56 Which is the better flag?
+
+## Transcript
+
+### The circle isn't centred
+
+Nobody tells you Bangladesh's flag is 6 inches off-centre. Every 16th of December, Bangladesh marks its Victory Day, and its flag fills the streets. But look at the red circle. It isn't in the middle. It's pushed toward the pole, and a 1972 law says it must be. It also used to hold something else. We'll get there. Here's the rule.
+
+### The rule: 9/20
+
+A flag 10 feet long is 6 feet wide, and the circle's radius is 2 feet. Now find the centre. Not at 5 feet. At 4 and a half, which is nine-twentieths of the way along. So there's 2 and a half feet of green by the pole, and 3 and a half on the far side. The law never says why.
+
+### Why: the wind
+
+The usual answer is the wind. A flag ripples and folds at its loose end, so from the ground you see less of the far side, and a perfectly centred circle would seem to slide away from the pole. Pull it 6 inches back. In the wind, it looks dead centre.
+
+### Other shifted flags, and Japan
+
+And it's not just Bangladesh. Greenland pushes its circle even closer to the pole. Palau's moon is shifted too, and so are the Nordic crosses. Japan did the opposite. Since 1999, its law puts the sun exactly in the middle. Now, back to that circle.
+
+### 800 years of flags, and the 1971 map
+
+The land that's now Bangladesh has flown flag after flag for 800 years. In 1970, students at Dhaka University made the first version, and inside the red circle they put a yellow map of the land. They raised it on the 2nd of March 1971, and it flew through the war for independence. In January 1972, the artist Quamrul Hassan redrew it. The map came out. One reason given: A map is hard to get right on both sides of the cloth.
+
+### Green, red and the dyes
+
+Green is usually read as the land. Red, the rising sun, and the blood of 1971. The law even names the dyes, and the official red is a dye called Brilliant Orange.
+
+### Which is the better flag?
+
+So which is the better flag? The 1971 flag with the map, or the simple circle? Tell us in the comments. Follow Each Dot for more design that's off-centre on purpose.
+
+## Sources
+
+- [The Bangladesh National Anthem, Flag and Emblem Order, 1972 (President's Order No. 130 of 1972)](https://bdlaws.minlaw.gov.bd/act-details-418.html)
+- [Wikipedia: Flag of Bangladesh](https://en.wikipedia.org/wiki/Flag_of_Bangladesh)
+- [Wikipedia: Flag of Japan](https://en.wikipedia.org/wiki/Flag_of_Japan)
+- [Wikipedia: Flag of Greenland](https://en.wikipedia.org/wiki/Flag_of_Greenland)
+- [Banglapedia: National Flag](https://en.banglapedia.org/index.php/National_Flag)
+- [Flags of the World: Bangladesh](https://www.crwflags.com/fotw/flags/bd.html)
+- [The Daily Star: The man who raised the flag first](https://www.thedailystar.net/star-weekend/history/the-man-who-raised-the-flag-first-188632)
+- [Dhaka Tribune: Shib Narayan Das on the flag redesign](https://www.dhakatribune.com/amp/arts-and-letters/46644/shib-narayan-das-the-flag-redesign-was)
+
+## How to cite
+
+Each Dot (2026). "Why is the circle on Bangladesh's flag off-centre?" Film #10. https://eachdot.org/films/bangladesh-flag-circle-off-centre/
+
+---
+
+# What was the biggest empire in history?
+
+Each Dot film #09: "Only One Empire Was Bigger Than the Mongols | Biggest Empires in History" (8:16, published 2026-12-13, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=YfO9fTFVJ1k
+Page: https://eachdot.org/films/biggest-empires-in-history/
+
+## Short answer
+
+By land area, the biggest empire in history was the British Empire, at 29.1 million km² in 1918. Only it passed the Mongol Empire, which peaked at 27.4 million km² in 1279. Earlier records belonged to Persia (5.6 million km² in 480 BCE) and the Umayyad Caliphate (9.8 million km² in 718), on Seshat's Cliopatria maps.
+
+## Key facts
+
+- **29.1 M km²**: The British Empire at its largest, in 1918
+- **27.4 M km²**: The Mongol Empire at its peak, in 1279
+- **5.6 M km²**: Persia's 480 BCE record, which stood for over 1,000 years
+- **1999**: Macau is handed to China, the last change on the chart
+
+## Chapters
+
+- 0:00 The biggest empires in history: 600 BCE
+- 0:16 Persia takes No. 1
+- 0:56 Alexander takes Persia's empire
+- 1:42 Han China and Rome
+- 2:58 Göktürks and the caliphates break records
+- 4:30 The Mongol Empire
+- 5:48 Russia takes No. 1
+- 6:27 The British Empire
+- 6:50 The Soviet Union and the end of empire
+- 7:37 The biggest empires ever
+
+## Transcript
+
+### The biggest empires ever
+
+That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- [Seshat Global History Databank: Cliopatria (Bennett et al., Scientific Data, 2025)](https://doi.org/10.1038/s41597-025-04516-9)
+- [Cliopatria data on GitHub](https://github.com/Seshat-Global-History-Databank/cliopatria)
+- Wikipedia: List of largest empires
+
+## How to cite
+
+Each Dot (2026). "What was the biggest empire in history?" Film #09. https://eachdot.org/films/biggest-empires-in-history/
+
+---
+
+# Which countries export the most clothing in the world?
+
+Each Dot film #08: "Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024" (1:34, published 2026-12-12, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=AV2bYk91A1A
+Page: https://eachdot.org/films/biggest-clothing-exporters-1980-2024/
+
+## Short answer
+
+China has been the world's biggest clothing exporter every year since 1994, with $165.2 billion in 2024. Bangladesh rose from 75th in 1980, with $2 million, to No. 2 in 2015, and had $38.5 billion in 2024, ahead of Vietnam ($33.9 billion). Figures are WTO data in US dollars at current prices.
+
+## Key facts
+
+- **1994**: China passes Hong Kong and leads every year since
+- **$165.2B**: China's clothing exports in 2024
+- **75th → 2nd**: Bangladesh's rise, from 1980 to 2015
+- **$38.5B**: Bangladesh's clothing exports in 2024, No. 2 in the world
+
+## Chapters
+
+- 0:00 1980: Hong Kong is No. 1
+- 0:23 1994: China passes Hong Kong
+- 0:33 2000: Bangladesh enters the top 10
+- 0:50 2013 to 2015: Bangladesh rises to No. 2
+- 1:03 2020 to 2024: Vietnam, then Bangladesh
+- 1:15 Who will be No. 2 in 2030?
+
+## Transcript
+
+### Who will be No. 2 in 2030?
+
+That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- [World Trade Organization, WTO Stats: merchandise exports by product group, clothing (SITC 84)](https://stats.wto.org)
+- [DBnomics mirror of WTO Stats](https://db.nomics.world/WTO/ITS_MTV_AX)
+- [The Daily Star: Bangladesh's export data revision](https://www.thedailystar.net/business/economy/news/14b-export-data-puzzle-unnerving-3649186)
+
+## How to cite
+
+Each Dot (2026). "Which countries export the most clothing in the world?" Film #08. https://eachdot.org/films/biggest-clothing-exporters-1980-2024/
+
+---
+
+# What was Dhaka muslin, and why did it disappear?
+
+Each Dot film #07: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=FjcmJPLBS4U
+Page: https://eachdot.org/films/dhaka-muslin-history/
+
+## Short answer
+
+Dhaka muslin was a cotton cloth so fine it was called woven air. In an 1846 test one pound of its yarn stretched over 250 miles. It was lost to trade law, not severed thumbs: British duties of 37 to 44% after 1813 and Lancashire mills ended Dhaka's exports by 1817. Researchers found its cotton again in 2014.
+
+## Key facts
+
+- **250 mi**: Length of one pound of muslin yarn, in an 1846 test
+- **800–1,200**: Yarn count of Dhaka muslin, against 40 to 80 in shirts today
+- **1817**: The year Dhaka's muslin exports stopped completely
+- **2020**: Dhakai Muslin recognised as a Geographical Indication
+
+## Chapters
+
+- 0:00 Woven air: mist that is pure cotton
+- 0:17 Bangladesh's rivers and Phuti Karpas
+- 0:41 One pound of yarn, 250 miles long
+- 0:52 Yarn count 800 to 1,200; 88 to 97 grams
+- 1:15 The real cause: trade law, not thumbs
+- 1:44 1817: exports stop; Jamdani survives
+- 2:05 2014: the lost cotton found again
+- 2:28 Rare luxury or everyday cloth?
+
+## Transcript
+
+### Woven air: mist that is pure cotton
+
+This looks like silk mist, yet it is pure cotton. Mughal and European courts prized Dhaka muslin as woven air. Then, both its thread and cotton plant vanished. How do you lose a famous fabric completely?
+
+### Bangladesh's rivers and Phuti Karpas
+
+The trail leads to Bangladesh, along the humid alluvial banks of the Shitalakshya and Meghna rivers between Dhaka and Sonargaon. Only one local river cotton grew here, Phuti Karpas, with short fibers that resisted factory machines. Artisans spun only before dawn and at dusk, often over water, because dry air snapped the thread.
+
+### One pound of yarn, 250 miles long
+
+Tests in 1846 proved one pound of this yarn stretched over 250 miles. That's longer than London to Paris, in a single thread.
+
+### Yarn count 800 to 1,200; 88 to 97 grams
+
+Its yarn count hit 800 to 1,200, compared to 40 to 80 in shirts today. A 10-yard Mulmul Khas piece weighed 88 to 97 grams, spun at under two-tenths of a gram daily. Travelers claimed whole cloths could slip through a finger ring, and over a hundred historic pieces survive at London's Victoria and Albert Museum.
+
+### The real cause: trade law, not thumbs
+
+Online myths blame severed thumbs, yet records reveal a colder weapon, colonial trade law and monopoly. Britain's Calico Acts of 1700 and 1721 restricted Bengal cloth, while the East India Company squeezed weavers. After 1813, British duties hit 37 to 44 percent on muslins, and even higher on calicoes, as Lancashire mills flooded markets.
+
+### 1817: exports stop; Jamdani survives
+
+Dhaka's exports crashed from millions of rupees in 1787 to halting completely in 1817, and without buyers, Phuti Karpas vanished from local fields. Patterned Jamdani weaving survived nearby, earning UNESCO heritage status in 2013, yet plain Dhaka muslin stayed lost.
+
+### 2014: the lost cotton found again
+
+Then in 2014, Bangladeshi researchers hunted down wild river cotton, matched its DNA to museum herbarium sheets, and revived fine 300 to 500 count hand spinning. In 2020, Dhakai Muslin won Geographical Indication status, though one hand-spun piece still takes months and costs a fortune.
+
+### Rare luxury or everyday cloth?
+
+Should Dhaka muslin be revived as ultra-rare museum luxury, or adapted so everyday weavers and buyers can keep it alive? Follow Each Dot as we uncover the hidden engineering, forgotten blueprints, and true stories behind Bangladesh's greatest wonders.
+
+## Sources
+
+- [Banglapedia: Muslin](https://en.banglapedia.org/index.php/Muslin)
+- James Taylor (1851)
+- [Victoria and Albert Museum collections](https://collections.vam.ac.uk/)
+- [Bangladesh Department of Patents, Designs and Trademarks](https://dpdt.gov.bd/)
+- UNESCO: Jamdani (2013)
+
+## How to cite
+
+Each Dot (2026). "What was Dhaka muslin, and why did it disappear?" Film #07. https://eachdot.org/films/dhaka-muslin-history/
+
+---
+
+# Why does the Sundarbans mangrove forest matter so much?
+
+Each Dot film #06: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=GlmSFq8MGQA
+Page: https://eachdot.org/films/sundarbans-largest-mangrove-forest/
+
+## Short answer
+
+The Sundarbans is the world's largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and its flooded mud stores up to four times more carbon than upland rainforests.
+
+## Key facts
+
+- **10,000 km²**: Area of the forest across India and Bangladesh
+- **125**: Adult Royal Bengal tigers in Bangladesh's 2024 census
+- **92%**: Most that mangroves slowed storm-surge flow in Cyclone Sidr, 2007
+- **4×**: Carbon per hectare against upland tropical forests, at most
+
+## Chapters
+
+- 0:00 The forest that breathes upside down
+- 0:16 Himalayan mud built it
+- 0:33 Tides and breathing roots
+- 0:47 Swimming tigers: the 2024 census
+- 0:58 Honey collectors and backwards masks
+- 1:22 Cyclone storm surge vs concrete
+- 1:35 How mangroves slow the surge
+- 1:51 Blue carbon: the Amazon secret
+- 2:18 Concrete seawalls or living mangroves?
+
+## Transcript
+
+### The forest that breathes upside down
+
+This flooded forest in Bangladesh breathes upside down and stops storms concrete can't. Across the Sundarbans, swimming tigers patrol shifting rivers, while something buried in its mud puts even the Amazon to shame.
+
+### Himalayan mud built it
+
+It begins in the Himalayas, where rivers dump roughly 1 billion tonnes of sediment into the Bay of Bengal every year. That mud built the world's largest mangrove forest, 10,000 square kilometers across India and Bangladesh, which holds 60%. Twice daily, tides rise 3 to 6 meters,
+
+### Tides and breathing roots
+
+flooding the soil and stripping away oxygen. So Sundari trees push spiky snorkel roots called pneumatophores straight upward to breathe. Above the waterline,
+
+### Swimming tigers: the 2024 census
+
+Bangladesh's 2024 census counted 125 adult Royal Bengal tigers, forced to survive by swimming 5 to 10 kilometers across tidal channels.
+
+### Honey collectors and backwards masks
+
+Every spring, Mawali honey collectors crawl under dense canopy looking up for hives, leaving their backs exposed to ambush. In 1986, forest officers had workers wear over 2,500 human-face masks on the back of their heads. For three years, masked collectors saw zero fatal attacks, until tigers learned those faces never blinked.
+
+### Cyclone storm surge vs concrete
+
+Yet, an even deadlier force arrives from the sea. A cyclone storm surge. Rigid embankments breach under 5-meter waves, and concrete seawalls reflect water instead of absorbing it. Living mangroves break that energy step by step.
+
+### How mangroves slow the surge
+
+During 2007's Cyclone Sidr, 100 meters of forest cut wave height 13 to 66%, slowed surge flow up to 92%, and cut household losses roughly in half.
+
+### Blue carbon: the Amazon secret
+
+And beneath those roots lies the Amazon secret. In upland rainforests, fallen leaves rot in open air. Here, flooded oxygen-starved mud halts decay, locking blue carbon underground for centuries. Per hectare, Indo-Pacific mangroves store over 1,000 tonnes, up to four times more total carbon than upland tropical forests like the Amazon, while Sundari zones here hold up to 360 tonnes. To stop deadly cyclones,
+
+### Concrete seawalls or living mangroves?
+
+should coasts bet on concrete seawalls or living mangrove forests? Follow Each Dot for the next hidden blueprint on the map.
+
+## Sources
+
+- [UNESCO World Heritage Centre: The Sundarbans](https://whc.unesco.org/en/list/798)
+- [UNESCO World Heritage Centre: Sundarbans National Park](https://whc.unesco.org/en/list/452)
+- [Banglapedia: Sundarbans, The](https://en.banglapedia.org/index.php/Sundarbans,_The)
+- [Dhaka Tribune: Sundarbans tiger population rises to 125](https://www.dhakatribune.com/bangladesh/environment/360216/sundarbans-tiger-population-rises-to-125)
+- [Dasgupta et al. (2019), PLOS ONE: mangroves and storm surges in coastal Bangladesh](https://doi.org/10.1371/journal.pone.0214079)
+- [McIvor et al. (2012): reduction of wind and swell waves by mangroves](https://library.sprep.org/content/reduction-wind-and-swell-waves-mangroves)
+- [Donato et al. (2011), Nature Geoscience: mangroves among the most carbon-rich forests](https://doi.org/10.1038/ngeo1123)
+- [New York Times (5 Sep 1989): face masks and Bengal tigers](https://www.nytimes.com/1989/09/05/science/face-masks-fool-the-bengal-tigers.html)
+
+## How to cite
+
+Each Dot (2026). "Why does the Sundarbans mangrove forest matter so much?" Film #06. https://eachdot.org/films/sundarbans-largest-mangrove-forest/
+
+---
+
+# What is the biggest city in the world, from 1950 to 2035?
+
+Each Dot film #05: "Biggest City in the World, 1950 to 2035: Delhi Passes Tokyo" (1:55, published 2026-12-09, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=FAH1SO4FiFs
+Page: https://eachdot.org/films/biggest-cities-in-the-world-1950-2035/
+
+## Short answer
+
+New York was the biggest city in 1950 with 12.3 million people. Tokyo took No. 1 in 1954 and had 37.0 million in 2026. By the UN's 2018 projection, Delhi passes Tokyo around 2028 and reaches 43.3 million by 2035. The UN's 2025 revision, counted from satellite maps, already puts Jakarta first, with 41.9 million.
+
+## Key facts
+
+- **1954**: Tokyo takes No. 1 from New York
+- **2017**: Dhaka enters the world's top 10 biggest cities
+- **~2028**: Delhi passes Tokyo, by the UN's 2018 projection
+- **41.9 M**: Jakarta's population, No. 1 in the UN's 2025 revision
+
+## Chapters
+
+- 0:00 1950: New York is No. 1
+- 0:11 1954: Tokyo passes New York
+- 0:56 2007: Delhi climbs to No. 2
+- 1:06 2017: Dhaka enters the top 10
+- 1:14 2026: today, and what next?
+- 1:26 2028 projection: Delhi passes Tokyo
+- 1:35 2035: Delhi 43.3 million
+
+## Transcript
+
+### 2035: Delhi 43.3 million
+
+That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- [United Nations, DESA, Population Division: World Urbanization Prospects, The 2018 Revision](https://population.un.org/wup/assets/Download/Archive/WUP2018-Excel-files.zip)
+- United Nations: World Urbanization Prospects, The 2025 Revision
+- [Business Standard (PTI): Delhi projected to become world's most populous city around 2028](https://business-standard.com/amp/article/pti-stories/delhi-projected-to-become-world-s-most-populous-city-around-2028-un-report-118051601376_1.html)
+
+## How to cite
+
+Each Dot (2026). "What is the biggest city in the world, from 1950 to 2035?" Film #05. https://eachdot.org/films/biggest-cities-in-the-world-1950-2035/
+
+---
+
+# What was hidden inside the hill at Paharpur, Bangladesh?
+
+Each Dot film #04: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=VcLXOfdzdKc
+Page: https://eachdot.org/films/paharpur-somapura-mahavihara/
+
+## Short answer
+
+The hill at Paharpur in northern Bangladesh hid Somapura Mahavihara, a Buddhist monastery built about 1,200 years ago under King Dharmapala of the Pala dynasty. Its square runs about 280 metres a side, with 177 cells facing a star-shaped central temple. Digging began in 1923, and it has been a UNESCO World Heritage Site since 1985.
+
+## Key facts
+
+- **~280 m**: Length of each side of the monastery's square
+- **177**: Monks' cells, every door facing the central temple
+- **1923**: The year excavation of the 'hill' began
+- **1985**: Listed as a UNESCO World Heritage Site
+
+## Chapters
+
+- 0:00 A hill that was never a hill
+- 0:19 280 metres a side: the scale
+- 0:35 King Dharmapala and Somapura Mahavihara
+- 0:48 The 177-cell star plan
+- 1:16 Hindu stories on a Buddhist temple
+- 1:37 A seat of learning before Oxford
+- 1:51 Fire, burial and the 1923 dig
+- 2:11 How Paharpur shaped temples across Asia
+- 2:23 The missing top: dome, tower or five spires?
+
+## Transcript
+
+### A hill that was never a hill
+
+For centuries, a village in northern Bangladesh lived beside a hill and named itself after it, Paharpur, hill town. But it was never a hill. Buried inside was the second largest Buddhist monastery south of the Himalayas, and its biggest secret is still unsolved. Its square runs about 280
+
+### 280 metres a side: the scale
+
+meters a side, 11 football pitches, more than twice the width of Borobudur. Only one monastery in the region was bigger, Vikramashila in India, and the same king built both.
+
+### King Dharmapala and Somapura Mahavihara
+
+His name was Dharmapala of the Pala dynasty, about 1,200 years ago. Clay seals in the ruins still carry the monastery's real name, Somapura Mahavihara, the Great Monastery.
+
+### The 177-cell star plan
+
+Now look at the plan. 177 cells, every door facing one centre. There stands a cross-shaped temple, its corners stepped again and again until, from above, it becomes a star. Three terraces climb about 21 meters. Its type is called Sarvatobhadra: auspicious on every side. Four arms, four directions, one centre.
+
+### Hindu stories on a Buddhist temple
+
+Now look closer. Around the base of this Buddhist temple sit 63 stone sculptures, and all but one tell Hindu stories. On the walls, about 2,000 terracotta plaques. Gods, farmers, animals, fables. And a copper plate from the year 479 says a Jain monastery stood here first.
+
+### A seat of learning before Oxford
+
+It was also a seat of learning, almost three centuries before teaching began at Oxford. Monks came from as far as Tibet. Atisha, born in Bengal, lived here for years, translating texts.
+
+### Fire, burial and the 1923 dig
+
+Then, in the 11th century, an army set it on fire. One monk refused to leave and died in the flames. It was rebuilt, then slowly abandoned, until earth and grass turned it into a hill. Digging began in 1923, and the plan they found matched temples across Asia.
+
+### How Paharpur shaped temples across Asia
+
+UNESCO says this design shaped Bagan in Myanmar and Candi Sewu in Java and reached as far as Cambodia. World heritage since 1985.
+
+### The missing top: dome, tower or five spires?
+
+But the top is gone. One scholar sees a stupa. Another, a tall tower. A third, five spires. So which one crowned Paharpur? The dome, the tower, or the five spires? Tell us in the comments, and follow Each Dot for the next Dot on the map.
+
+## Sources
+
+- [UNESCO World Heritage Centre: Ruins of the Buddhist Vihara at Paharpur](https://whc.unesco.org/en/list/322/)
+- [Banglapedia: Paharpur](https://en.banglapedia.org/index.php/Paharpur)
+- [Banglapedia: Somapura Mahavihara](https://en.banglapedia.org/index.php/Somapura_Mahavihara)
+- [K. N. Dikshit, Excavations at Paharpur, Bengal (ASI Memoir 55, 1938)](https://tamildigitallibrary.in/assets/docs/uploads/primary_files/book/TVA_BOK_0023918_Excavations_at_Paharpur_Bengal.pdf)
+- [University of Oxford: history of the university](https://www.ox.ac.uk/about/organisation/history)
+
+## How to cite
+
+Each Dot (2026). "What was hidden inside the hill at Paharpur, Bangladesh?" Film #04. https://eachdot.org/films/paharpur-somapura-mahavihara/
+
+---
+
+# How did the rickshaw become Dhaka's signature vehicle?
+
+Each Dot film #03: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=JQqL1r8LCjA
+Page: https://eachdot.org/films/dhaka-rickshaw-history/
+
+## Short answer
+
+The rickshaw was invented in Japan around 1869 and reached Chittagong in 1919. Dhaka had 37 cycle rickshaws in 1941 and close to 300,000 by 2000, and in a 2023 survey they made about one trip in four. From the 1950s Dhaka painted them, and in 2023 UNESCO listed rickshaw painting in Dhaka as heritage of humanity.
+
+## Key facts
+
+- **~1869**: The jinrikisha, the first rickshaw, appears in Japan
+- **37**: Cycle rickshaws in Dhaka in 1941
+- **~300,000**: Rickshaws in Dhaka by the end of the century
+- **2023**: UNESCO lists Dhaka's rickshaws and rickshaw painting
+
+## Chapters
+
+- 0:00 Not from Dhaka
+- 0:21 How much the city uses it
+- 0:39 Step 1: pulled
+- 0:59 Step 2: pedalled
+- 1:14 The art
+- 1:40 UNESCO
+- 1:51 Step 3: powered
+- 2:15 What Dhaka added
+- 2:27 Your turn: pedal or battery?
+
+## Transcript
+
+### Not from Dhaka
+
+Dhaka's most famous vehicle was invented in Japan. It has been pulled by hand, pedalled, and now runs on a battery. And along the way, Dhaka turned it into art. So how did the rickshaw become this city's signature? And stay for step three: the one the city is fighting over.
+
+### How much the city uses it
+
+First, how much the city leans on it. In a 2023 survey of greater Dhaka, the rickshaw made about one trip in four: more than buses, CNGs and cars combined. And more than a third of the city's roads are under 5 metres wide: lanes no bus can enter.
+
+### Step 1: pulled
+
+It began in Japan, around 1869: the jinrikisha, the human-powered vehicle. One man, between two shafts, running. Then it travelled. Shanghai, 1874. Singapore, 1880. Calcutta, around 1900. Chittagong, 1919.
+
+### Step 2: pedalled
+
+Then came pedals. Cycle rickshaws took off in Singapore in 1929, and reached Bengal in the 1930s. In 1941, Dhaka had 37. By the end of the century, close to 300,000. And here, Dhaka did something of its own.
+
+### The art
+
+It painted them. From the 1950s, painters trained on cinema billboards worked in enamel: bright, flat colour, no shadows. Film stars on the back panel. Birds, flowers, the Taj Mahal. Cut-out patterns on the hood, with tassels and tinsel. One of the first was R. K. Das, painting since 1953.
+
+### UNESCO
+
+The skill passed from master to apprentice. A slow vehicle makes a good gallery. UNESCO called it a roving exhibition, and in 2023 listed it as heritage of humanity.
+
+### Step 3: powered
+
+Now, the third step. Add a motor and a battery, and nobody has to pedal. Dhaka calls it the Banglar Tesla. It is faster, and the work is lighter. It is also unlicensed, and critics say its brakes can't match its speed. In 2024 a court ordered them off the roads; drivers blocked the streets, and the order was paused.
+
+### What Dhaka added
+
+Today, estimates run from one to two million. Pulled. Pedalled. Powered. The machine keeps changing. What Dhaka added was the paint.
+
+### Your turn: pedal or battery?
+
+So, pedal or battery: which one do you ride? Tell us in the comments.
+
+## Sources
+
+- [URSTP household travel survey 2023, reported by New Age](https://www.newagebd.net/post/country/265163/share-of-walking-in-trips-doubles-in-greater-dhaka)
+- [Banglapedia: Rickshaw](https://en.banglapedia.org/index.php/Rickshaw)
+- [UNESCO Intangible Cultural Heritage: Rickshaws and rickshaw painting in Dhaka](https://ich.unesco.org/en/RL/rickshaws-and-rickshaw-painting-in-dhaka-01589)
+- [Cultural Heritage Hub of Bangladesh](https://heritagehub.gov.bd/HeritageInfoes/Details/2138)
+- [Dawn](https://www.dawn.com/news/610077)
+- [Arab News](https://www.arabnews.com/node/2472746/world)
+
+## How to cite
+
+Each Dot (2026). "How did the rickshaw become Dhaka's signature vehicle?" Film #03. https://eachdot.org/films/dhaka-rickshaw-history/
+
+---
+
+# Why is Dhaka called the City of Mosques?
+
+Each Dot film #02: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=ffpTtFiKHxc
+Page: https://eachdot.org/films/dhaka-city-of-mosques/
+
+## Short answer
+
+Dhaka, Bangladesh, is called the City of Mosques because it has at least 6,000 of them, more than Istanbul (about 3,500) or Jakarta (3,900). That is around 20 per square kilometre, with a typical gap under 150 metres. It dates to 1610, when the Mughals made Dhaka the capital of Bengal, and to five daily prayers on foot.
+
+## Key facts
+
+- **6,000+**: Mosques in Dhaka, against about 3,500 in Istanbul and 3,900 in Jakarta
+- **~20/km²**: Mosques per square kilometre across the city
+- **<150 m**: Typical gap between one mosque and the next in Dhaka
+- **30,000**: Calls to prayer a day: 6,000 mosques, five times a day
+
+## Chapters
+
+- 0:00 Dhaka vs Istanbul
+- 0:07 The question
+- 0:25 The country, in numbers
+- 0:45 The city
+- 1:01 Old Dhaka
+- 1:21 Why so many?
+- 1:44 Five landmarks
+- 2:04 The sound
+
+## Transcript
+
+### Dhaka vs Istanbul
+
+Dhaka has more mosques than Istanbul. More than Jakarta.
+
+### The question
+
+Why is Dhaka called the City of Mosques? Not because of one famous mosque. Because of how many there are, how close together they stand, and a sound that fills the city five times a day. Here's the answer, in numbers.
+
+### The country, in numbers
+
+Start with the country. Indonesia has the most mosques on Earth: about 740,000. Bangladesh has about 350,000. But Indonesia is 13 times larger. Measure by land, and Bangladesh moves to the top: more than two mosques in every square kilometre.
+
+### The city
+
+Now zoom in. Istanbul has about 3,500 mosques. Jakarta, 3,900. Dhaka has at least 6,000, in a city less than half Jakarta's size. That's around 20 mosques in every square kilometre.
+
+### Old Dhaka
+
+Zoom in again, to Old Dhaka. Here, the map shows more than 50 mosques within one kilometre. Across the city, the typical gap between one mosque and the next is under 150 metres. Think of your own street. How many can you hear from home? Hold that number. Why so many?
+
+### Why so many?
+
+In 1610, the Mughals made Dhaka the capital of Bengal, and governors and merchants each built their own. Then, the rule that never changed: five prayers a day, on foot. So every neighbourhood, every mahalla, built one. A city of 340,000 grew past 10 million, and the mosques grew with it.
+
+### Five landmarks
+
+Some became landmarks. Binat Bibi, the oldest, from around 1456. Sat Gambuj, with seven domes. The Star Mosque, covered in broken china. Baitul Mukarram, the National Mosque, shaped like the Kaaba. And Bait Ur Rouf, bare brick, winner of the Aga Khan Award.
+
+### The sound
+
+But the real landmark is the sound. 6,000 mosques, five times a day: 30,000 calls to prayer, every day. One azan has barely ended before another begins. In the City of Mosques, the call never really stops. So, how many can you hear from yours? Tell us in the comments. That was one dot. There are a lot more. Follow and subscribe for more content like this. Each dot, connected.
+
+## Sources
+
+- Islamic Foundation Bangladesh
+- Ministry of Religious Affairs, Bangladesh
+- Diyanet (Turkey)
+- Databoks (Jakarta)
+- Bangladesh Bureau of Statistics: Census 2022
+- OpenStreetMap contributors (ODbL)
+
+## How to cite
+
+Each Dot (2026). "Why is Dhaka called the City of Mosques?" Film #02. https://eachdot.org/films/dhaka-city-of-mosques/
+
+---
+
+# Why is Bangladesh's parliament building so famous?
+
+Each Dot film #01: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-21)
+Video: https://www.youtube.com/watch?v=pXHmZOSQNV0
+Page: https://eachdot.org/films/bangladesh-parliament-louis-kahn/
+
+## Short answer
+
+Jatiya Sangsad Bhaban, Bangladesh's parliament in Dhaka, was designed by Louis Kahn from 1962 as nine blocks locked into one, set in a lake. It has no dome and no glass. Its octagonal chamber seats 354. War stopped work in 1971, Kahn died in 1974, and the building opened in 1982 as a symbol of Bangladesh.
+
+## Key facts
+
+- **1962**: Louis Kahn designed the building for Pakistan's second capital, Dhaka
+- **354**: Seats in the octagonal assembly chamber at the centre
+- **9**: Blocks locked together to read as one building
+- **1982**: The year it opened, after war in 1971 and Kahn's death in 1974
+
+## Chapters
+
+- 0:00 No dome, no glass
+- 0:13 Muzharul Islam calls Louis Kahn
+- 0:31 A building set in a lake
+- 0:44 The octagon and nine blocks
+- 1:10 A wall cut with circles and triangles
+- 1:25 Built for heat, rain and light
+- 1:44 The white marble lines
+- 1:57 War, then 1982: a symbol of Bangladesh
+
+## Transcript
+
+### No dome, no glass
+
+This is a parliament. No dome. No glass. Just concrete, cut open with giant circles and triangles. Historians call it one of the 20th century's most significant buildings. Here's why.
+
+### Muzharul Islam calls Louis Kahn
+
+In the early 1960s, Pakistan's government wanted a second capital, in Dhaka. The job went to Bengali architect Muzharul Islam. He gave it away. He wanted a world master. Alvar Aalto and Le Corbusier weren't available. So he called a teacher he knew from Yale: Louis Kahn.
+
+### A building set in a lake
+
+Kahn began with the land. Bengal is a delta, a country of rivers. So he set the building in a lake, with water on three sides. It seems to rise straight out of it. The lake mirrors the walls, and helps to cool them.
+
+### The octagon and nine blocks
+
+For the building itself, Kahn started with one shape. An octagon: the assembly chamber, with 354 seats. Around it, he placed eight more blocks. Four office blocks on the diagonals, four special blocks on the axes: the entrance, the dining hall, the ministers' lounge, and the prayer hall. Nine buildings, locked together to read as one. Only one breaks the grid: the prayer hall, turned slightly to face Mecca.
+
+### A wall cut with circles and triangles
+
+Then he wrapped it all in a second wall, and cut holes in it. They aren't decoration. Kahn had studied Roman ruins: thick walls, deep shadow, no glass. He cut his own with the simplest shapes there are: circles, triangles and squares.
+
+### Built for heat, rain and light
+
+Dhaka is hot, bright, and wet. The outer wall takes the sun and the rain, and lets the air move through. Light was the real material. The chamber roof sits a full storey above the walls, so daylight slips in, and washes down the concrete. Kahn wanted the structure itself to be, in his words, "the maker of light."
+
+### The white marble lines
+
+And those white lines? The concrete was placed by hand, about five feet at a time. Every joint between pours left a rough seam. Kahn covered each seam with a strip of white marble. The flaw became the pattern.
+
+### War, then 1982: a symbol of Bangladesh
+
+War stopped construction in 1971. Kahn died in 1974, with the building three-quarters done. It opened in 1982. A parliament commissioned for Pakistan became the symbol of a country that didn't exist when it was drawn: Bangladesh.
+
+## Sources
+
+- [Banglapedia: Jatiya Sangsad Bhaban](https://en.banglapedia.org/index.php/Jatiya_Sangsad_Bhaban)
+- [Wikipedia: Jatiya Sangsad Bhaban](https://en.wikipedia.org/wiki/Jatiya_Sangsad_Bhaban)
+- [ArchDaily: AD Classics, National Assembly Building of Bangladesh](https://www.archdaily.com/83071/ad-classics-national-assembly-building-of-bangladesh-louis-kahn)
+- [Keast & Hood: National Assembly Building, Dhaka](https://keasthood.com/portfolio-item/national-assembly-building-dhaka/)
+- [Dawn](https://www.dawn.com/news/1428528)
+
+## How to cite
+
+Each Dot (2026). "Why is Bangladesh's parliament building so famous?" Film #01. https://eachdot.org/films/bangladesh-parliament-louis-kahn/
