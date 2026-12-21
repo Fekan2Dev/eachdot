@@ -205,6 +205,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <link rel="preload" href="{SITE}assets/fonts/Poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{SITE}assets/site.css?v={ver('site.css')}">
 <meta name="theme-color" content="#0D1116">
+<meta name="msvalidate.01" content="EDC5F24C97507216107E9E3C024EDB0F">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Each Dot">
 <meta property="og:title" content="{esc(title)}">
