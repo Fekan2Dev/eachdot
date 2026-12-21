@@ -252,7 +252,7 @@ def signup():
 <form class="su-form" action="{esc(NEWSLETTER_ACTION)}" method="post">
 <label class="vh" for="su-email">Email address</label>
 <div class="su-row"><input id="su-email" type="email" name="email_address" required autocomplete="email" placeholder="Your email address"><button class="btn y" type="submit">Get the pack</button></div>
-<p class="fine">Sent with Kit. Your address is used only for these emails. <a href="{SITE}privacy.html#email">Privacy policy</a></p>
+<p class="fine">Your address is used only for these emails. <a href="{SITE}privacy.html#email">Privacy policy</a></p>
 </form></div></section>
 """
 
@@ -765,6 +765,21 @@ def build_packs():
             '<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
         (WEB / "pack" / slug).mkdir(parents=True, exist_ok=True)
         (WEB / "pack" / slug / "index.html").write_text(page + nav() + body + footer(), encoding="utf-8")
+    # Thank-you page Kit redirects to after a sign-up (instead of Kit's own page).
+    thanks = f"""<main id="main" class="narrow thanks">
+<div class="thanks-card"><span class="thanks-dot" aria-hidden="true"></span>
+<span class="kicker">Almost there</span>
+<h1>Check your <span class="chip">inbox</span>.</h1>
+<p class="lead">We just sent you one email from Each Dot. Click the button inside to confirm, and the source pack opens straight away.</p>
+<p class="fine">Nothing there after a few minutes? Look in Spam or Promotions, or write to <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a>.</p>
+<div class="actions"><a class="btn y" href="{SITE}films/">Watch a film while you wait</a><a class="btn" href="{SITE}">Back to Each Dot</a></div>
+</div></main>
+"""
+    tp = head("Check your inbox | Each Dot", "Confirm your email to get the Each Dot source pack.", SITE + "pack/thanks/",
+              {"@context": "https://schema.org", "@type": "WebPage", "name": "Check your inbox", "url": SITE + "pack/thanks/"}).replace(
+        '<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
+    (WEB / "pack" / "thanks").mkdir(parents=True, exist_ok=True)
+    (WEB / "pack" / "thanks" / "index.html").write_text(tp + nav() + thanks + footer().replace(signup(), ""), encoding="utf-8")
 
 
 if __name__ == "__main__":
