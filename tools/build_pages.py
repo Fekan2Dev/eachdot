@@ -244,7 +244,7 @@ def footer(scripts=""):
     return f"""<footer class="site"><div class="wrap">
 <div><a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="28" height="28"><span>Each Dot<b>.</b></span></a>
 <p>{INTRO}</p><p class="mono">Each dot, connected.</p></div>
-<div><h4>Explore</h4><a href="{SITE}films/">All films</a><a href="{SITE}films/#data-races">Data races</a><a href="{SITE}films/#history">History</a><a href="{SITE}feed.xml">Feed (Atom)</a></div>
+<div><h4>Explore</h4><a href="{SITE}films/">All films</a><a href="{SITE}films/#data-races">Data races</a><a href="{SITE}films/#history">History</a></div>
 <div><h4>Trust</h4><a href="{SITE}about/">About us</a><a href="{SITE}method/">How we research</a><a href="{SITE}about/#corrections">Corrections</a><a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a></div>
 <div><h4>Follow</h4>{prof}</div>
 <div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a></div>
