@@ -24,7 +24,7 @@ SUBSCRIBE = CHANNEL + "?sub_confirmation=1"
 PROFILES = [("YouTube", CHANNEL), ("Instagram", "https://www.instagram.com/each_dot"),
             ("Facebook", "https://www.facebook.com/eachdot"), ("TikTok", "https://www.tiktok.com/@eachdot"),
             ("LinkedIn", "https://www.linkedin.com/company/eachdot")]
-SAME_AS = [CHANNEL, "https://www.youtube.com/channel/UCF82afU5wkcN83Y4m1rduUw"] + [u for _, u in PROFILES[1:]]
+SAME_AS = [CHANNEL, "https://www.youtube.com/channel/UCF82afU5wkcN83Y4m1rduUw"] + [u for _, u in PROFILES[1:]] + ["https://www.crunchbase.com/organization/each-dot"]
 INTRO = "Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day."
 NOT_US = "Each Dot is an independent explainer channel founded in November 2026. It is not affiliated with OpenAI's ChatGPT Dots, with apps or products named Dots or EachDot, or with the eachdot.com website."
 TOPICS = ["History", "Cities", "Architecture", "Geography", "Population"]
