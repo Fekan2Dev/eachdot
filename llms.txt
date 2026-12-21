@@ -1,18 +1,21 @@
 # Each Dot
 
-> Short, data-led explainer films about Bangladesh and the world, told in maps, numbers and drawings. Every fact is checked against a named source. Each page below has the film, its chapters and the full transcript.
+> Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day. Short explainer films and data races about history, cities, architecture, geography and population, told in maps, numbers and drawings. Every number is checked against a named source. Each page below has the film, its chapters, the full transcript and the sources.
+
+Each Dot is an independent explainer channel founded in November 2026. It is not affiliated with OpenAI's ChatGPT Dots, with apps or products named Dots or EachDot, or with the eachdot.com website.
 
 YouTube: https://www.youtube.com/@eachdot
 Contact: eachdotmedia@gmail.com
 
 ## Bangladesh
+- [The Hidden Design Secrets of Bangladesh's Money](https://fekan2dev.github.io/eachdot/films/bangladesh-taka-banknote-design/): Bangladesh's first taka note, in March 1972, had no face, no watermark and no security thread. Just a map, and it was printed in India. The hidden design secrets of the Bangladeshi taka: 54 years of n
 - [Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)](https://fekan2dev.github.io/eachdot/films/bangladesh-flag-circle-off-centre/): Bangladesh's flag circle isn't in the middle. A 1972 law puts it 6 inches toward the pole. Here's why. On a 10 ft flag, the red circle's centre sits at 4½ ft, 9/20 of the length, not at 5 ft.
 - [The Secret History of the World's Most Expensive Textile](https://fekan2dev.github.io/eachdot/films/dhaka-muslin-history/): Dhaka muslin looked like mist, yet it was pure cotton. Mughal and European courts called it "woven air", and then Bangladesh lost it completely. This is the history of Dhaka muslin: the Phuti Karpas c
 - [The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest](https://fekan2dev.github.io/eachdot/films/sundarbans-largest-mangrove-forest/): The Sundarbans in Bangladesh, the world's largest mangrove forest, breathes upside down and slows cyclone storm surges. Here's why. Why no one talks about the world's largest mangrove forest: swimming
 - [This Wasn't Just a Hill, It Was a Lost World | Ancient History](https://fekan2dev.github.io/eachdot/films/paharpur-somapura-mahavihara/): Paharpur, Bangladesh: a green hill in Naogaon was hiding a 1,200-year-old Buddhist monastery, 280 metres a side. Here's why nobody knew. Somapura Mahavihara, a UNESCO World Heritage Site, is one of th
 - [Is this the craziest vehicle in the world? #rickshaw #dhaka #trending](https://fekan2dev.github.io/eachdot/films/dhaka-rickshaw-history/): Dhaka's most famous vehicle isn't from Dhaka. The rickshaw was invented in Japan around 1869, crossed Asia in 50 years, became painted art in Dhaka, and is now the battery-powered "Banglar Tesla".
 - [Why Dhaka Has More Mosques Than Anywhere Else](https://fekan2dev.github.io/eachdot/films/dhaka-city-of-mosques/): Istanbul has about 3,500 mosques. Jakarta, 3,900. Dhaka has at least 6,000. Why is Dhaka, Bangladesh called the City of Mosques? The answer in maps and numbers, in under three minutes.
-- [Why Bangladesh Has the Most Iconic Parliament Building in the World](https://fekan2dev.github.io/eachdot/films/bangladesh-parliament-louis-kahn/): Why does Bangladesh's parliament in Dhaka have no dome, no glass and no decoration? It was designed by Louis Kahn for Pakistan in 1962, and became the symbol of Bangladesh.
+- [Why Bangladesh Has the Most Iconic Parliament Building in the World](https://fekan2dev.github.io/eachdot/films/bangladesh-parliament-louis-kahn/): Bangladesh's parliament in Dhaka has no dome and no glass, yet historians call it one of the 20th century's most significant buildings. Louis Kahn designed Jatiya Sangsad Bhaban for Pakistan in 1962 a
 
 ## Data races
 - [The World’s Worst Air: A 34-Year Bar Chart Race](https://fekan2dev.github.io/eachdot/films/worst-air-pollution-by-country/): Not one country of 10 million people or more has met the WHO air quality guideline (5 µg/m³ of PM2.5) in any year from 1990 to 2023. Watch 34 years of the race for the worst air, from Peru and Nigeria
@@ -22,3 +25,13 @@ Contact: eachdotmedia@gmail.com
 - [Only One Empire Was Bigger Than the Mongols | Biggest Empires in History](https://fekan2dev.github.io/eachdot/films/biggest-empires-in-history/): Only one empire in history was bigger than the Mongols: the British Empire, 29.1 million km² in 1918, against the Mongol Empire's 27.4 million km² in 1279. Watch 2,600 years of the biggest empires in 
 - [Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024](https://fekan2dev.github.io/eachdot/films/biggest-clothing-exporters-1980-2024/): Bangladesh went from 75th to 2nd in the world's clothing exports. China has led every year since 1994. Watch 44 years of the race between China, Hong Kong, Italy, Bangladesh and Vietnam, ranked by the
 - [Biggest City in the World, 1950 to 2035: Delhi Passes Tokyo](https://fekan2dev.github.io/eachdot/films/biggest-cities-in-the-world-1950-2035/): Tokyo has been the biggest city in the world since 1954. By the UN's 2018 projection, Delhi passes it around 2028. Watch the world's biggest cities race from 1950 to 2035, from New York to Tokyo to De
+
+## About
+- [Each Dot home](https://fekan2dev.github.io/eachdot/): what we make and how we source it. Contact: eachdotmedia@gmail.com
+
+## Official profiles
+- YouTube: https://www.youtube.com/@eachdot
+- Instagram: https://www.instagram.com/each_dot
+- Facebook: https://www.facebook.com/eachdot
+- TikTok: https://www.tiktok.com/@eachdot
+- LinkedIn: https://www.linkedin.com/company/eachdot
