@@ -70,7 +70,7 @@ But the top is gone. One scholar sees a stupa. Another, a tall tower. A third, f
 - [UNESCO World Heritage Centre: Ruins of the Buddhist Vihara at Paharpur](https://whc.unesco.org/en/list/322/)
 - [Banglapedia: Paharpur](https://en.banglapedia.org/index.php/Paharpur)
 - [Banglapedia: Somapura Mahavihara](https://en.banglapedia.org/index.php/Somapura_Mahavihara)
-- [K. N. Dikshit, Excavations at Paharpur, Bengal (ASI Memoir 55, 1938)](https://tamildigitallibrary.in/assets/docs/uploads/primary_files/book/TVA_BOK_0023918_Excavations_at_Paharpur_Bengal.pdf)
+- [K. N. Dikshit, Excavations at Paharpur, Bengal (ASI Memoir 55, 1938)](https://archive.org/details/in.ernet.dli.2015.35438)
 - [University of Oxford: history of the university](https://www.ox.ac.uk/about/organisation/history)
 
 ## How to cite

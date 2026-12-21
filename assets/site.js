@@ -55,8 +55,7 @@
       });
     });
     var h = location.hash.slice(1);
-    if (h === "bangladesh-explained") h = "films";
-    if (h && document.querySelector('[data-filter="' + h + '"]')) apply(h);
+    if (h && (document.querySelector('[data-filter="' + h + '"]') || grid.querySelector('[data-topics~="' + h + '"]'))) apply(h);
   }
   // film pages: load the YouTube player only when someone presses play
   document.querySelectorAll(".video.lite").forEach(function (v) {

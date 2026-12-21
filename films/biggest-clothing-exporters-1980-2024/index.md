@@ -33,7 +33,7 @@ That was one dot. There are a lot more. Follow and subscribe for more content li
 ## Sources
 
 - [World Trade Organization, WTO Stats: merchandise exports by product group, clothing (SITC 84)](https://stats.wto.org)
-- [DBnomics mirror of WTO Stats](https://db.nomics.world/WTO/ITS_MTV_AX)
+- [DBnomics mirror of WTO Stats (archived copy, April 2026)](https://web.archive.org/web/20260412200522/https://db.nomics.world/WTO/ITS_MTV_AX)
 - [The Daily Star: Bangladesh's export data revision](https://www.thedailystar.net/business/economy/news/14b-export-data-puzzle-unnerving-3649186)
 
 ## How to cite
