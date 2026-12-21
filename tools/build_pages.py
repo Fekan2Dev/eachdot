@@ -34,6 +34,10 @@ esc = html.escape
 TODAY = datetime.date.today().isoformat()
 
 
+def ver(name):
+    return hashlib.sha256((WEB / "assets" / name).read_bytes()).hexdigest()[:8]
+
+
 def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
@@ -176,7 +180,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <link rel="alternate" type="application/atom+xml" title="Each Dot films" href="{SITE}feed.xml">
 <link rel="preload" href="{SITE}assets/fonts/Poppins-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{SITE}assets/fonts/Poppins-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{SITE}assets/site.css">
+<link rel="stylesheet" href="{SITE}assets/site.css?v={ver('site.css')}">
 <meta name="theme-color" content="#0D1116">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Each Dot">
@@ -217,7 +221,7 @@ def footer(scripts=""):
 <div><h4>Follow</h4>{prof}</div>
 <div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a></div>
 </div></footer>
-<script src="{SITE}assets/site.js" defer></script>{scripts}
+<script src="{SITE}assets/site.js?v={ver('site.js')}" defer></script>{scripts}
 </body>
 </html>
 """
@@ -447,7 +451,7 @@ def main():
              {"@type": "ListItem", "position": i + 1, "url": b["url"], "name": b["question"]} for i, b in enumerate(newest)]}}]}
     home_desc = INTRO + " Short explainer films in maps, numbers and drawings, each with a short answer, key facts, transcript and sources."
     (WEB / "index.html").write_text(head("Each Dot: short explainer films on history, cities and data", cut(home_desc, 160), SITE, home_ld)
-                                    + nav() + home_main + footer(f'\n<script src="{SITE}assets/globe.js" defer></script>'), encoding="utf-8")
+                                    + nav() + home_main + footer(f'\n<script src="{SITE}assets/globe.js?v={ver("globe.js")}" defer></script>'), encoding="utf-8")
 
     # ----- all films -----
     chips = '<button class="on" data-filter="all">All</button>' + "".join(
