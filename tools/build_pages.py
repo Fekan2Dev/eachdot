@@ -8,7 +8,7 @@ appear on the first run after their release. Safe to run daily.
 import html, json, re, sys, urllib.request, datetime
 from pathlib import Path
 
-SITE = "https://fekan2dev.github.io/eachdot/"
+SITE = "https://eachdot.org/"
 WEB = Path(__file__).resolve().parents[1]
 DOCS = WEB.parents[1]  # .../Documentry
 CHANNEL = "https://www.youtube.com/@eachdot"
