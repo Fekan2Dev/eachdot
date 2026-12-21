@@ -33,6 +33,9 @@ CATEGORIES = [("History", ["Archaeology", "Empires", "Nations", "Craft & trade"]
 SERIES = {"bangladesh-explained": ("Bangladesh, explained", "A parliament with no dome, a flag circle off-centre, a cloth like mist, a monastery under a hill: the design stories behind one country."),
           "data-races": ("The Data Races", "Cities, empires, religions, languages, clothes and air: who led, who caught up, and when, year by year.")}
 LANGS = 9
+# Email list (Kit). The sign-up box and its CSP entry appear only when this is set to the Kit form's
+# subscribe address, e.g. https://app.kit.com/forms/1234567/subscriptions . EACHDOT_NEWSLETTER overrides it for a preview.
+NEWSLETTER_ACTION = os.environ.get("EACHDOT_NEWSLETTER") or "https://app.kit.com/forms/10366976/subscriptions"
 SEARCH_INDEX = "[]"
 SHORTS_BY_FILM = {}
 esc = html.escape
@@ -189,11 +192,12 @@ def mini_globe(lat0, lon0, size=180):
 # ---------- page shell ----------
 def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""):
     img = image or SITE + "assets/og-home.png"
+    FORM_ORIGIN = (" " + re.match(r"https://[^/]+", NEWSLETTER_ACTION).group(0)) if NEWSLETTER_ACTION.startswith("https://") else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data:; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data:; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -239,9 +243,23 @@ def nav(active=""):
 """
 
 
+def signup():
+    if not NEWSLETTER_ACTION:
+        return ""
+    return f"""<section class="wrap signup-wrap" aria-labelledby="su-h"><div class="signup">
+<div><span class="kicker">The source pack</span><h2 id="su-h">Get the sources behind every film.</h2>
+<p>One email for each new film: every source we used, what we could not confirm, and one fact we cut. No spam. Unsubscribe any time.</p></div>
+<form class="su-form" action="{esc(NEWSLETTER_ACTION)}" method="post">
+<label class="vh" for="su-email">Email address</label>
+<div class="su-row"><input id="su-email" type="email" name="email_address" required autocomplete="email" placeholder="Your email address"><button class="btn y" type="submit">Get the pack</button></div>
+<p class="fine">Sent with Kit. Your address is used only for these emails. <a href="{SITE}privacy.html#email">Privacy policy</a></p>
+</form></div></section>
+"""
+
+
 def footer(scripts=""):
     prof = "".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES)
-    return f"""<footer class="site"><div class="wrap">
+    return signup() + f"""<footer class="site"><div class="wrap">
 <div><a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="28" height="28"><span>Each Dot<b>.</b></span></a>
 <p>{INTRO}</p><p class="mono">Each dot, connected.</p></div>
 <div><h4>Explore</h4><a href="{SITE}films/">All films</a><a href="{SITE}films/#data-races">Data races</a><a href="{SITE}films/#history">History</a></div>
@@ -660,6 +678,7 @@ def main():
         full += ["---", "", b["md"]]
     (WEB / "llms-full.txt").write_text("\n".join(full), encoding="utf-8")
 
+    build_packs()
     key = "e4c3d1a9b7f24c58a6d0e2f1b3c5d7e9"
     (WEB / f"{key}.txt").write_text(key, encoding="utf-8")
     state_p.write_text(json.dumps(state, indent=1, sort_keys=True))
@@ -719,6 +738,33 @@ def prose_pages(built, st):
     (WEB / "404.html").write_text(head("Page not found | Each Dot", "This page isn't here.", SITE + "404.html", {"@context": "https://schema.org", "@type": "WebPage", "name": "Not found"})
                                   .replace('<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
                                   + nav() + nf + footer(), encoding="utf-8")
+
+
+def build_packs():
+    """Source packs: unlisted pages (noindex, not in the sitemap) linked from the welcome email."""
+    packs = json.loads((WEB / "tools/packs.json").read_text(encoding="utf-8"))
+    for slug, pk in packs.items():
+        film = SITE + "films/" + pk["film"] + "/"
+        li = lambda xs: "".join(f"<li>{x}</li>" for x in xs)
+        srcs = "".join(f'<li><a href="{esc(x["url"])}">{esc(x["name"])}</a>{(" " + esc(x["note"])) if x.get("note") else ""}</li>' for x in pk["sources"])
+        cutf = "".join(f'<li><b>{esc(x["head"])}</b> {esc(x["text"])} <span class="src-note">Source: {esc(x["src"])}</span></li>' for x in pk["cut"])
+        body = f"""<main id="main" class="narrow prose pack">
+<span class="kicker">Each Dot source pack</span>
+<h1>{esc(pk["title"])}</h1>
+<p class="lead">{esc(pk["intro"])}</p>
+<div class="actions"><a class="btn y" href="{film}">Watch the film</a><a class="btn" href="{SITE}pack/{slug}/{pk["pdf"]}" download>Download the carousel (PDF, {pk["pdf_pages"]} pages)</a></div>
+<h2>Facts we cut from the film</h2><ol class="cut">{cutf}</ol>
+<h2>What we could not confirm</h2><p>{esc(pk["cnc_intro"])}</p><ul>{li(esc(x) for x in pk["could_not_confirm"])}</ul>
+<h2>Every source we used</h2><ol class="src">{srcs}</ol>
+<h2>How we checked</h2><p>{esc(pk["method"])} <a href="{SITE}method/">How we research</a></p>
+<p class="fine">Spotted a mistake? Write to <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a> and we will correct it, with the date.</p>
+</main>
+"""
+        ld = {"@context": "https://schema.org", "@type": "WebPage", "name": pk["title"], "url": SITE + f"pack/{slug}/"}
+        page = head(pk["title"] + " | Each Dot", cut(pk["intro"], 160), SITE + f"pack/{slug}/", ld).replace(
+            '<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
+        (WEB / "pack" / slug).mkdir(parents=True, exist_ok=True)
+        (WEB / "pack" / slug / "index.html").write_text(page + nav() + body + footer(), encoding="utf-8")
 
 
 if __name__ == "__main__":
