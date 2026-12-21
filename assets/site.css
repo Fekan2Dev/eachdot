@@ -619,3 +619,12 @@ footer.site a,footer.site .legal{overflow-wrap:anywhere;min-width:0}footer.site 
 .pack .cut li{margin:0 0 14px}.pack .src-note{display:block;font-size:13px;color:var(--muted)}
 .pack .actions{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0 8px}
 @media (max-width:860px){.signup{grid-template-columns:minmax(0,1fr);padding:24px}.su-row{flex-direction:column}.signup h2{font-size:24px}}
+.thanks{padding-top:72px}
+.thanks-card{background:var(--night2);border:1px solid var(--rule);border-radius:20px;padding:48px 40px;text-align:center}
+.thanks-card h1{font-size:44px;line-height:1.1;font-weight:800;margin:8px 0 16px}
+.thanks-card .lead{max-width:520px;margin:0 auto}
+.thanks-card .fine{font-size:14px;color:var(--muted);margin:18px 0 0}
+.thanks-card .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.thanks-dot{display:block;width:56px;height:56px;margin:0 auto 20px;border-radius:50%;border:3px solid var(--line);position:relative}
+.thanks-dot::after{content:"";position:absolute;inset:12px;border-radius:50%;background:var(--yellow)}
+@media (max-width:560px){.thanks-card{padding:32px 20px}.thanks-card h1{font-size:32px}}
