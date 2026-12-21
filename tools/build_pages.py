@@ -255,7 +255,7 @@ def footer(scripts=""):
 
 def card(f, lazy=True, big=False):
     img = f["thumb"] if big else f["thumb_hq"]
-    return f"""<a class="card{' big' if big else ''}" href="{f['url']}" data-topics="{slugify(f['category'])} {slugify(f['sub'])} {slugify(f['format'])}s">
+    return f"""<a class="card{' big' if big else ''}" href="{f['url']}" data-topics="{slugify(f['category'])} {slugify(f['sub'])} {slugify(f['format'])}s {f.get('series','')}">
 <div class="thumb"><img src="{img}" alt="" width="{1280 if big else 480}" height="{720 if big else 270}"{' loading="lazy"' if lazy else ''}>{'<span class="play"><i></i></span>' if big else ''}</div>
 <h3>{esc(f['question'])}</h3>
 <div class="meta"><span class="t">{esc(f['sub'])}</span><span><time datetime="{f['date'][:10]}">{nice_date(f['date'])}</time></span><span>{mmss(f['secs'])}</span></div></a>"""
@@ -370,7 +370,8 @@ def main():
                 {"@type": "ListItem", "position": 2, "name": "Films", "item": SITE + "films/"},
                 {"@type": "ListItem", "position": 3, "name": b["question"], "item": url}]}]}
         facts = "".join(f"<li><b>{esc(x['value'])}</b>{esc(x['label'])}</li>" for x in b["facts"])
-        chap = "".join(f'<li><a class="mono" href="https://www.youtube.com/watch?v={fid}&amp;t={s}s">{esc(l)}</a><a href="#t{s}">{esc(n)}</a></li>'
+        tids = {s for n, s, p in parts if n}
+        chap = "".join(f'<li><a class="mono" href="https://www.youtube.com/watch?v={fid}&amp;t={s}s">{esc(l)}</a><a href="{"#t%d" % s if s in tids else "https://www.youtube.com/watch?v=%s&amp;t=%ds" % (fid, s)}">{esc(n)}</a></li>'
                        for s, l, n in b["chapters"])
         tx = "".join((f'<h3 id="t{s}">{esc(n)}</h3>' if n else "") + f"<p>{esc(p)}</p>" for n, s, p in parts)
         srcs = "".join(f'<li>{"<a href=" + chr(34) + esc(s["url"]) + chr(34) + ">" + esc(s["name"]) + "</a>" if s.get("url") else esc(s["name"])}</li>' for s in b["sources"])
@@ -677,8 +678,6 @@ def prose_pages(built, st):
 <p>If we get something wrong, we want to know. Email <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a> with the film and the source that disagrees. When a correction changes a film page, the page shows a new "Updated" date and the change is noted on it. A film already on YouTube is corrected in its description and pinned comment.</p>
 <h2>Using our films and charts</h2>
 <p>You are welcome to quote our short answers and link to our films. Please credit "Each Dot" and link to the film page. Every film page has a "How to cite this film" box.</p>
-<h2 id="credits">Credits</h2>
-<p>The 3D cycle rickshaw on our home page is based on <a href="https://sketchfab.com/3d-models/rickshaw-666c0409fe8f4f4bb9261500ed7bb7be">“Rickshaw” by mdtanvirulhaq</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We split it into parts, rebuilt it and painted it. Our other models are built by us from published plans, sections and photographs; their sizes are typical values, not survey measurements.</p>
 <h2>Contact</h2>
 <p>Email <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a>. You can also find us on {", ".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES)}.</p>
 </main>
