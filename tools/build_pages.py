@@ -12,12 +12,16 @@ SITE = "https://fekan2dev.github.io/eachdot/"
 WEB = Path(__file__).resolve().parents[1]
 DOCS = WEB.parents[1]  # .../Documentry
 CHANNEL = "https://www.youtube.com/@eachdot"
-SAME_AS = [CHANNEL, "https://www.instagram.com/each_dot", "https://www.facebook.com/eachdot",
+SAME_AS = [CHANNEL, "https://www.youtube.com/channel/UCF82afU5wkcN83Y4m1rduUw", "https://www.instagram.com/each_dot", "https://www.facebook.com/eachdot",
            "https://www.tiktok.com/@eachdot", "https://www.linkedin.com/company/eachdot"]
 ORG = {"@type": "Organization", "@id": SITE + "#org", "name": "Each Dot", "url": SITE,
        "logo": SITE + "assets/icon-512.png", "email": "eachdotmedia@gmail.com",
-       "slogan": "Each dot, connected.",
-       "description": "Each Dot makes short, data-led explainer films about Bangladesh and the world, told in maps, numbers and drawings.",
+       "slogan": "Each dot, connected.", "alternateName": ["EachDot", "Each Dot explainers"],
+       "foundingDate": "2026-11",
+       "description": "Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day. Short explainer films and data races about history, cities, architecture, geography and population, told in maps, numbers and drawings, with every number sourced.",
+       "knowsAbout": ["History", "Geography", "Architecture", "Cities", "Population", "Data visualization", "Bar chart race",
+                      "Jatiya Sangsad Bhaban", "Louis Kahn", "Sundarbans", "Dhaka muslin", "Somapura Mahavihara",
+                      "Bangladeshi taka", "Flag of Bangladesh", "Cycle rickshaw", "Air pollution", "Religion", "Languages", "Empires"],
        "sameAs": SAME_AS}
 esc = html.escape
 
@@ -207,16 +211,17 @@ def main():
         {"@type": "ItemList", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "url": b["url"], "name": b["title"]} for i, b in enumerate(built)]}]}
     links = "".join(f'<li><a href="{u}">{n}</a></li>' for n, u in zip(
-        ["YouTube", "Instagram", "Facebook", "TikTok", "LinkedIn"], SAME_AS))
+        ["YouTube", "Instagram", "Facebook", "TikTok", "LinkedIn"], [CHANNEL] + SAME_AS[2:]))
     home = f"""<h1>Each dot, <span class="chip">connected</span>.</h1>
-<p class="lead">Each Dot makes short explainer films about Bangladesh and the world. Every film starts with a question and answers it with data, maps and history: why Dhaka's parliament building is so iconic, how a buried monastery was found, who makes the world's clothes.</p>
+<p class="lead">Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day.</p>
+<p class="lead">Every film starts with one question and answers it in maps, numbers and drawings: why a parliament has no dome, why the circle on a flag is not in the centre, which religion will be the biggest by 2075. Every number is sourced, and each page below has the film, its chapters, the full transcript and the sources.</p>
 <p>New films come out on YouTube, with vertical versions on Instagram, Facebook, TikTok and LinkedIn. Each film below has its full transcript, chapters and sources.</p>
 <ul class="links">{links}</ul>
 {lists}
 <h2>Contact</h2>
 <p>Email <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a></p>"""
     (WEB / "index.html").write_text(page("Each Dot: short films that explain the world with data",
-        "Each Dot makes short, data-led explainer films about Bangladesh and the world, with maps, numbers and history. Full transcripts and sources for every film.",
+        "Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day. Short explainer films in maps, numbers and drawings, with full transcripts and sources.",
         SITE, home, home_ld), encoding="utf-8")
 
     # sitemap with video entries
@@ -234,12 +239,15 @@ def main():
 
     # llms.txt
     llms = ["# Each Dot", "",
-            "> Short, data-led explainer films about Bangladesh and the world, told in maps, numbers and drawings. Every fact is checked against a named source. Each page below has the film, its chapters and the full transcript.",
+            "> Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day. Short explainer films and data races about history, cities, architecture, geography and population, told in maps, numbers and drawings. Every number is checked against a named source. Each page below has the film, its chapters, the full transcript and the sources.", "",
+            "Each Dot is an independent explainer channel founded in November 2026. It is not affiliated with OpenAI's ChatGPT Dots, with apps or products named Dots or EachDot, or with the eachdot.com website.",
             "", f"YouTube: {CHANNEL}", "Contact: eachdotmedia@gmail.com", ""]
     for topic, items in groups.items():
         llms.append(f"## {topic}")
         llms += [f"- [{b['title']}]({b['url']}): {b['summary'][:200]}" for b in items]
         llms.append("")
+    llms += ["## About", "- [Each Dot home](" + SITE + "): what we make and how we source it. Contact: eachdotmedia@gmail.com", "",
+             "## Official profiles"] + [f"- {n}: {u}" for n, u in [("YouTube", CHANNEL), ("Instagram", SAME_AS[2]), ("Facebook", SAME_AS[3]), ("TikTok", SAME_AS[4]), ("LinkedIn", SAME_AS[5])]] + [""]
     (WEB / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
     print(f"done: {len(built)} film pages")
 
