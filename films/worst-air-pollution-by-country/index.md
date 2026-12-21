@@ -1,6 +1,6 @@
 # Which countries have the worst air pollution?
 
-Each Dot film #14: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-21)
+Each Dot film: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=FoNPA2Exqfk
 Page: https://eachdot.org/films/worst-air-pollution-by-country/
 
@@ -42,4 +42,4 @@ That was one dot. There are a lot more. Follow and subscribe for more content li
 
 ## How to cite
 
-Each Dot (2026). "Which countries have the worst air pollution?" Film #14. https://eachdot.org/films/worst-air-pollution-by-country/
+Each Dot (2026). "Which countries have the worst air pollution?" https://eachdot.org/films/worst-air-pollution-by-country/

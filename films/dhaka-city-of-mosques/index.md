@@ -1,6 +1,6 @@
 # Why is Dhaka called the City of Mosques?
 
-Each Dot film #02: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-21)
+Each Dot film: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=ffpTtFiKHxc
 Page: https://eachdot.org/films/dhaka-city-of-mosques/
 
@@ -71,4 +71,4 @@ But the real landmark is the sound. 6,000 mosques, five times a day: 30,000 call
 
 ## How to cite
 
-Each Dot (2026). "Why is Dhaka called the City of Mosques?" Film #02. https://eachdot.org/films/dhaka-city-of-mosques/
+Each Dot (2026). "Why is Dhaka called the City of Mosques?" https://eachdot.org/films/dhaka-city-of-mosques/

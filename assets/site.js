@@ -1,5 +1,6 @@
 /* Each Dot: small helpers. Every page works without this file. */
 (function () {
+  document.documentElement.classList.add("js");
   var KEY = "eachdot-seen", seen = [];
   try { seen = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) {}
   var film = document.querySelector("[data-film]");
@@ -29,11 +30,24 @@
   if (grid) {
     var btns = document.querySelectorAll("[data-filter]");
     function apply(f) {
-      btns.forEach(function (b) { b.classList.toggle("on", b.getAttribute("data-filter") === f); });
-      grid.querySelectorAll(".card").forEach(function (c) {
-        c.hidden = f !== "all" && (" " + c.getAttribute("data-topics") + " ").indexOf(" " + f + " ") < 0;
+      var fb = document.querySelector('[data-filter="' + f + '"]'), par = fb && fb.getAttribute("data-parent");
+      btns.forEach(function (b) {
+        var bf = b.getAttribute("data-filter"), bp = b.getAttribute("data-parent");
+        b.classList.toggle("on", bf === f || bf === par);
+        if (bp) b.hidden = f === "all" || (bp !== f && bp !== par);
       });
+      cur = f; run();
     }
+    var cur = "all", findIn = document.querySelector("[data-find]"), findN = document.querySelector("[data-find-count]");
+    function run() {
+      var q = findIn ? findIn.value.trim().toLowerCase() : "", n = 0;
+      grid.querySelectorAll("[data-topics]").forEach(function (c) {
+        var ok = (cur === "all" || (" " + c.getAttribute("data-topics") + " ").indexOf(" " + cur + " ") >= 0) && (!q || c.textContent.toLowerCase().indexOf(q) >= 0);
+        c.hidden = !ok; if (ok) n++;
+      });
+      if (findN) findN.textContent = q || cur !== "all" ? n + " found" : "";
+    }
+    if (findIn) findIn.addEventListener("input", run);
     btns.forEach(function (b) {
       b.addEventListener("click", function () {
         var f = b.getAttribute("data-filter"); apply(f);
@@ -44,6 +58,17 @@
     if (h === "bangladesh-explained") h = "films";
     if (h && document.querySelector('[data-filter="' + h + '"]')) apply(h);
   }
+  // film pages: load the YouTube player only when someone presses play
+  document.querySelectorAll(".video.lite").forEach(function (v) {
+    v.querySelector(".lite-play").addEventListener("click", function (e) {
+      e.preventDefault();
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + v.getAttribute("data-yt") + "?autoplay=1&rel=0";
+      f.title = v.getAttribute("data-title"); f.width = 1280; f.height = 720;
+      f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+      v.innerHTML = ""; v.appendChild(f); v.classList.remove("lite");
+    });
+  });
   // copy citation
   document.querySelectorAll("[data-copy]").forEach(function (b) {
     b.addEventListener("click", function () {
@@ -53,4 +78,99 @@
       }, function () {});
     });
   });
+  // share: copy link
+  document.querySelectorAll("[data-share]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var u = b.getAttribute("data-share");
+      if (navigator.share && matchMedia("(pointer:coarse)").matches) { navigator.share({ url: u, title: document.title }).catch(function () {}); return; }
+      (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () {
+        b.textContent = "Link copied"; setTimeout(function () { b.textContent = "Copy link"; }, 1800);
+      }, function () {});
+    });
+  });
+  // reveal on scroll
+  var rv = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" });
+    rv.forEach(function (el) { io.observe(el); });
+  } else rv.forEach(function (el) { el.classList.add("in"); });
+  // reading bar on film pages, spotlight on hero
+  var bar = document.querySelector(".read-bar");
+  if (bar && film) addEventListener("scroll", function () {
+    var h = document.documentElement; bar.style.width = (100 * h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) + "%";
+  }, { passive: true });
+  var spot = document.querySelector("[data-spot]");
+  if (spot) spot.addEventListener("pointermove", function (e) {
+    var r = spot.getBoundingClientRect(); spot.style.setProperty("--mx", (e.clientX - r.left) + "px"); spot.style.setProperty("--my", (e.clientY - r.top) + "px");
+  });
+  // search dialog (press / or the Search button)
+  var idx = [];
+  try { idx = JSON.parse((document.getElementById("ed-index") || {}).textContent || "[]"); } catch (e) {}
+  var sd = document.createElement("div"); sd.className = "sd"; sd.setAttribute("role", "dialog"); sd.setAttribute("aria-label", "Search films");
+  sd.innerHTML = '<div class="sd-box"><input type="search" placeholder="Search films: flag, empires, Dhaka…" aria-label="Search films"><ul class="sd-list"></ul></div>';
+  document.body.appendChild(sd);
+  var si = sd.querySelector("input"), sl = sd.querySelector(".sd-list"), sel = 0;
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function draw() {
+    var q = si.value.trim().toLowerCase();
+    var r = idx.filter(function (x) { return !q || (x.q + " " + x.k + " " + x.t + " " + x.f).toLowerCase().indexOf(q) >= 0; }).slice().reverse();
+    sel = Math.min(sel, Math.max(0, r.length - 1));
+    sl.innerHTML = r.length ? r.map(function (x, i) { return '<li><a href="' + esc(x.u) + '"' + (i === sel ? ' class="on"' : "") + '><span class="mono">#' + (x.n < 10 ? "0" : "") + x.n + "</span>" + esc(x.q) + "<small>" + esc(x.t) + "</small></a></li>"; }).join("") : '<li class="sd-empty">No film yet. Tell us what to explain next on YouTube.</li>';
+  }
+  function open() { sd.classList.add("open"); si.value = ""; sel = 0; draw(); setTimeout(function () { si.focus(); }, 10); }
+  function close() { sd.classList.remove("open"); }
+  document.querySelectorAll("[data-search]").forEach(function (b) { b.addEventListener("click", open); });
+  sd.addEventListener("click", function (e) { if (e.target === sd) close(); });
+  si.addEventListener("input", function () { sel = 0; draw(); });
+  addEventListener("keydown", function (e) {
+    var t = e.target.tagName;
+    if (e.key === "/" && !sd.classList.contains("open") && t !== "INPUT" && t !== "TEXTAREA") { e.preventDefault(); open(); return; }
+    if (!sd.classList.contains("open")) return;
+    var links = sl.querySelectorAll("a");
+    if (e.key === "Escape") close();
+    else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + links.length) % Math.max(1, links.length); draw(); }
+    else if (e.key === "Enter" && links[sel]) location.href = links[sel].href;
+  });
+  // Shorts arrows
+  var sh = document.querySelector("[data-shorts]");
+  if (sh) {
+    var arrs = document.querySelectorAll("[data-scroll]");
+    function upd() { arrs.forEach(function (b) { var d = +b.getAttribute("data-scroll"); b.disabled = d < 0 ? sh.scrollLeft < 4 : sh.scrollLeft + sh.clientWidth > sh.scrollWidth - 4; }); }
+    arrs.forEach(function (b) { b.addEventListener("click", function () { sh.scrollBy({ left: +b.getAttribute("data-scroll") * sh.clientWidth * 0.84, behavior: "smooth" }); }); });
+    sh.addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd();
+  }
+  // 3D lab: a still picture first; the viewer and three.js (about 1.3 MB) load only when someone taps
+  var lab = document.querySelector("[data-lab]");
+  if (lab) {
+    var stage = lab.querySelector(".lab-stage"), viewer = null, sel = { item: null, v: {} };
+    var seg = lab.querySelector("[data-seg]"), nameEl = lab.querySelector("[data-lab-name]"), capEl = lab.querySelector("[data-lab-cap]"), status = lab.querySelector(".lab-status");
+    var items = lab.querySelectorAll(".lab-list [data-model]");
+    function vars(btn) { return JSON.parse(btn.getAttribute("data-variants")); }
+    function pick(btn, vi) {
+      var key = btn.getAttribute("data-model"), vs = vars(btn);
+      if (vi == null) vi = sel.v[key] || 0; sel.item = btn; sel.v[key] = vi;
+      items.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+      nameEl.textContent = btn.getAttribute("data-name"); capEl.textContent = vs[vi].cap || "";
+      seg.hidden = vs.length < 2; seg.innerHTML = "";
+      if (vs.length > 1) vs.forEach(function (v, i) {
+        var b = document.createElement("button"); b.type = "button"; b.textContent = v.label; b.setAttribute("aria-pressed", String(i === vi));
+        b.addEventListener("click", function () { pick(btn, i); }); seg.appendChild(b);
+      });
+      if (viewer) viewer.show(vs[vi].view);
+    }
+    items.forEach(function (b) { b.addEventListener("click", function () { pick(b); }); });
+    pick(items[0], 0);
+    var gl = false; try { gl = !!document.createElement("canvas").getContext("webgl2"); } catch (e) {}
+    var go = lab.querySelector("[data-lab-go]"), loading = false;
+    function load() {
+      if (viewer || loading || !gl) return; loading = true;
+      lab.classList.add("starting"); status.textContent = "Loading 3D…";
+      import(stage.getAttribute("data-viewer")).then(function (m) { viewer = m.mount(stage); lab.classList.add("ready"); pick(sel.item); },
+        function () { loading = false; lab.classList.remove("starting"); status.textContent = "The 3D viewer could not load."; });
+    }
+    if (!gl) { if (go) go.hidden = true; status.textContent = "3D needs a browser with WebGL."; }
+    if (go) go.addEventListener("click", load);
+    items.forEach(function (b) { b.addEventListener("click", load); });
+    seg.addEventListener("click", load);
+  }
 })();

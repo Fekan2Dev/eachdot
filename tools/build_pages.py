@@ -11,6 +11,7 @@ A film gets a page only once YouTube shows it as public. Page text for each film
 (question, short answer, key facts, sources) lives in tools/content.json.
 """
 import datetime, hashlib, html, json, math, os, re, urllib.request
+from urllib.parse import quote
 from pathlib import Path
 
 WEB = Path(__file__).resolve().parents[1]
@@ -27,9 +28,13 @@ SAME_AS = [CHANNEL, "https://www.youtube.com/channel/UCF82afU5wkcN83Y4m1rduUw"] 
 INTRO = "Each Dot reveals the stories, design decisions and hidden connections behind the world we see every day."
 NOT_US = "Each Dot is an independent explainer channel founded in November 2026. It is not affiliated with OpenAI's ChatGPT Dots, with apps or products named Dots or EachDot, or with the eachdot.com website."
 TOPICS = ["History", "Cities", "Architecture", "Geography", "Population"]
+CATEGORIES = [("History", ["Archaeology", "Empires", "Nations", "Craft & trade"]), ("Architecture & cities", ["Buildings", "Cities", "Transport"]),
+              ("Nature", ["Forests & rivers", "Air & health"]), ("People & culture", ["Religion", "Languages"]), ("Design & money", ["Flags", "Money", "Trade"])]
 SERIES = {"bangladesh-explained": ("Bangladesh, explained", "A parliament with no dome, a flag circle off-centre, a cloth like mist, a monastery under a hill: the design stories behind one country."),
           "data-races": ("The Data Races", "Cities, empires, religions, languages, clothes and air: who led, who caught up, and when, year by year.")}
 LANGS = 9
+SEARCH_INDEX = "[]"
+SHORTS_BY_FILM = {}
 esc = html.escape
 TODAY = datetime.date.today().isoformat()
 
@@ -95,9 +100,27 @@ def fetch(vid, cache):
     if v.get("isPrivate") or mf.get("isUnlisted"):
         return None
     info = {"title": v["title"], "desc": v["shortDescription"], "secs": int(v["lengthSeconds"]),
-            "date": mf.get("publishDate") or mf.get("uploadDate")}
+            "date": mf.get("publishDate") or mf.get("uploadDate"), "views": int(v.get("viewCount") or 0)}
     cache[vid] = info
     return info
+
+
+def fetch_channel(cache):
+    """Channel totals (views, subscribers) from the public About page; reused offline."""
+    if os.environ.get("OFFLINE") and "_channel" in cache:
+        return cache["_channel"]
+    try:
+        req = urllib.request.Request(CHANNEL + "/about?hl=en", headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en"})
+        s = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
+        num = lambda k: int(re.sub(r"[^0-9]", "", re.search(r'"' + k + r'":"([0-9,.]+)', s).group(1)))
+        cache["_channel"] = {"views": num("viewCountText"), "subs": num("subscriberCountText"), "date": TODAY}
+    except Exception as e:
+        print("  channel totals not read:", type(e).__name__)
+    return cache.get("_channel")
+
+
+def short_num(n):
+    return f"{n / 1e6:.1f}M".replace(".0M", "M") if n >= 1e6 else f"{n / 1e3:.1f}K".replace(".0K", "K") if n >= 1e3 else str(n)
 
 
 def ts(t):
@@ -203,11 +226,13 @@ def nav(active=""):
         return f'<a href="{href}"{cur}>{label}</a>'
     return f"""<nav class="top" aria-label="Main"><div class="wrap">
 <a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="32" height="32"><span>Each Dot<b>.</b></span></a>
-<div class="links">{a(SITE + "films/", "Films", "films")}{a(SITE + "films/#data-races", "Data races", "races")}{a(SITE + "method/", "How we research", "method")}{a(SITE + "about/", "About", "about")}</div>
+<div class="links">{a(SITE + "films/", "Films", "films")}{a(SITE + "facts/", "Facts", "facts")}{a(SITE + "method/", "How we research", "method")}{a(SITE + "about/", "About", "about")}</div>
 <div class="spacer"></div>
+<button class="nav-search" type="button" data-search aria-label="Search films"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
 <a class="btn nav-cta" href="{SITE}films/" data-random>Random film</a>
 <a class="btn y" href="{SUBSCRIBE}">Subscribe</a>
 </div></nav>
+<div class="read-bar" aria-hidden="true"></div>
 """
 
 
@@ -221,17 +246,19 @@ def footer(scripts=""):
 <div><h4>Follow</h4>{prof}</div>
 <div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a></div>
 </div></footer>
+<script type="application/json" id="ed-index">{SEARCH_INDEX}</script>
 <script src="{SITE}assets/site.js?v={ver('site.js')}" defer></script>{scripts}
 </body>
 </html>
 """
 
 
-def card(f, lazy=True):
-    return f"""<a class="card" href="{f['url']}" data-topics="{' '.join(slugify(t) for t in f['topics'])} {slugify(f['format'])}s">
-<div class="thumb"><img src="{f['thumb_hq']}" alt="" width="480" height="270"{' loading="lazy"' if lazy else ''}></div>
+def card(f, lazy=True, big=False):
+    img = f["thumb"] if big else f["thumb_hq"]
+    return f"""<a class="card{' big' if big else ''}" href="{f['url']}" data-topics="{slugify(f['category'])} {slugify(f['sub'])} {slugify(f['format'])}s">
+<div class="thumb"><img src="{img}" alt="" width="{1280 if big else 480}" height="{720 if big else 270}"{' loading="lazy"' if lazy else ''}>{'<span class="play"><i></i></span>' if big else ''}</div>
 <h3>{esc(f['question'])}</h3>
-<div class="meta"><span class="n">#{f['n']:02d}</span><span class="t">{esc(f['topics'][0])}</span><span>{esc(f['format'])}</span><span>{mmss(f['secs'])}</span></div></a>"""
+<div class="meta"><span class="t">{esc(f['sub'])}</span><span><time datetime="{f['date'][:10]}">{nice_date(f['date'])}</time></span><span>{mmss(f['secs'])}</span></div></a>"""
 
 
 def chip_last(q, words=2):
@@ -284,8 +311,16 @@ def main():
                       "chapters": chapters_of(info["desc"])})
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
     built.sort(key=lambda b: b["date"])
+    global SEARCH_INDEX, SHORTS_BY_FILM
+    shorts = json.loads((WEB / "tools/shorts.json").read_text()) if (WEB / "tools/shorts.json").exists() else []
+    for x in shorts:
+        x["views"] = (fetch(x["id"], cache) or {}).get("views", 0)
+    CHAN = fetch_channel(cache)
+    CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
+    SHORTS_BY_FILM = {x["film"]: x for x in shorts}
     for i, b in enumerate(built):
         b["n"] = i + 1
+    SEARCH_INDEX = json.dumps([{"q": b["question"], "u": b["url"], "t": b["category"] + " · " + b["sub"], "f": b["format"], "n": b["n"], "k": b["short_title"]} for b in built], ensure_ascii=False).replace("</", "<\\/")
     newest = list(reversed(built))
 
     def changed(key, text):
@@ -339,7 +374,10 @@ def main():
                        for s, l, n in b["chapters"])
         tx = "".join((f'<h3 id="t{s}">{esc(n)}</h3>' if n else "") + f"<p>{esc(p)}</p>" for n, s, p in parts)
         srcs = "".join(f'<li>{"<a href=" + chr(34) + esc(s["url"]) + chr(34) + ">" + esc(s["name"]) + "</a>" if s.get("url") else esc(s["name"])}</li>' for s in b["sources"])
-        cite = f'Each Dot ({b["date"][:4]}). &ldquo;{esc(b["question"])}&rdquo; Film #{b["n"]:02d}. {url}'
+        cite = f'Each Dot ({b["date"][:4]}). &ldquo;{esc(b["question"])}&rdquo; {url}'
+        sh = SHORTS_BY_FILM.get(b["slug"])
+        short_html = (f'<a class="short-link" href="https://www.youtube.com/shorts/{sh["id"]}"><img src="https://i.ytimg.com/vi/{sh["id"]}/hqdefault.jpg" alt="" width="64" height="114" loading="lazy">'
+                      f'<span><span class="kicker">In a hurry?</span><b>Watch the 1-minute Short</b><span class="muted">{esc(sh["title"])}</span></span><span class="arrow">→</span></a>') if sh else ""
         where = ""
         if b.get("place"):
             pl = b["place"]
@@ -348,13 +386,14 @@ def main():
         if b.get("closing_question"):
             q = f'<div class="q"><span class="kicker">Question for you</span><p>{esc(b["closing_question"])}</p><a class="btn" href="https://www.youtube.com/watch?v={fid}">Answer on YouTube →</a></div>'
         main_html = f"""<main id="main" class="narrow fp" data-film="{b['slug']}">
-<div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / <a href="{SITE}films/#{slugify(b['topics'][0])}">{esc(b['topics'][0])}</a> / #{b['n']:02d}</div>
+<div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / <a href="{SITE}films/#{slugify(b['category'])}">{esc(b['category'])}</a> / <a href="{SITE}films/#{slugify(b['sub'])}">{esc(b['sub'])}</a></div>
 <h1>{esc(b['question'])}</h1>
-<p class="sub">Film #{b['n']:02d} · &ldquo;{esc(b['title'])}&rdquo;</p>
+<p class="sub">&ldquo;{esc(b['title'])}&rdquo;</p>
 <p class="updated">{mmss(b['secs'])} · {esc(b['format'])} · Published <time datetime="{b['date'][:10]}">{nice_date(b['date'])}</time>{' · Updated <time datetime="' + modified + '">' + nice_date(modified) + '</time>' if modified != b['date'][:10] else ''}</p>
 <div class="answer"><span class="kicker">Short answer</span><p>{esc(b['answer'])}</p></div>
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{fid}" title="{esc(b['title'])}" width="1280" height="720" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p class="yt-link"><a href="https://www.youtube.com/watch?v={fid}">Watch on YouTube</a> · subtitles in {LANGS} languages</p>
+<div class="video lite" data-yt="{fid}" data-title="{esc(b['title'])}"><img src="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{fid}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 760px" alt="" width="1280" height="720" fetchpriority="high"><a class="lite-play" href="https://www.youtube.com/watch?v={fid}" aria-label="Play the film: {esc(b['title'])}"><i></i></a></div>
+<div class="share-row"><span class="mono">Share</span><button class="pill" type="button" data-share="{url}">Copy link</button><a class="pill" href="https://wa.me/?text={quote(b['question'] + ' ' + url)}">WhatsApp</a><a class="pill" href="https://x.com/intent/post?text={quote(b['question'])}&amp;url={quote(url)}">X</a><a class="pill" href="https://www.facebook.com/sharer/sharer.php?u={quote(url)}">Facebook</a><a class="pill" href="https://www.linkedin.com/sharing/share-offsite/?url={quote(url)}">LinkedIn</a><span class="spacer"></span><a class="yt-out" href="https://www.youtube.com/watch?v={fid}">Watch on YouTube ↗</a></div>
+{short_html}
 <h2>Key facts</h2><ul class="facts">{facts}</ul>
 {'<h2>Chapters</h2><ul class="chap">' + chap + '</ul>' if chap else ''}
 {where}
@@ -371,7 +410,7 @@ def main():
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(head(f"{b['question']} | Each Dot", cut(b["answer"], 158), url, ld, b["thumb"], "video.other", extra)
                                        + nav("films") + main_html + footer(), encoding="utf-8")
-        md = [f"# {b['question']}", "", f"Each Dot film #{b['n']:02d}: \"{b['title']}\" ({mmss(b['secs'])}, published {b['date'][:10]}, updated {modified})",
+        md = [f"# {b['question']}", "", f"Each Dot film: \"{b['title']}\" ({mmss(b['secs'])}, published {b['date'][:10]}, updated {modified})",
               f"Video: https://www.youtube.com/watch?v={fid}", f"Page: {url}", "", "## Short answer", "", b["answer"], "", "## Key facts", ""]
         md += [f"- **{x['value']}**: {x['label']}" for x in b["facts"]]
         if b["chapters"]:
@@ -380,7 +419,7 @@ def main():
         for n, s, p in parts:
             md += ([f"### {n}", ""] if n else []) + [p, ""]
         md += ["## Sources", ""] + [f"- [{s['name']}]({s['url']})" if s.get("url") else f"- {s['name']}" for s in b["sources"]]
-        md += ["", "## How to cite", "", f"Each Dot ({b['date'][:4]}). \"{b['question']}\" Film #{b['n']:02d}. {url}", ""]
+        md += ["", "## How to cite", "", f"Each Dot ({b['date'][:4]}). \"{b['question']}\" {url}", ""]
         b["md"] = "\n".join(md)
         (out / "index.md").write_text(b["md"], encoding="utf-8")
         print("built:", b["slug"])
@@ -416,32 +455,108 @@ def main():
         else:
             region = "Bangladesh" if all(x.get("series") == "bangladesh-explained" for x in fs) else fs[0]["place"]["name"]
             c["label"], c["url"] = f"{region} · {len(fs)} films", SITE + "films/#films"
+    geo = json.loads((WEB / "tools/countries.json").read_text())
+    fidx = {b["slug"]: i for i, b in enumerate(newest)}
+    gpins = {"f": [{"q": b["short_title"], "u": b["url"]} for b in newest], "c": []}
+    for iso, cdat in geo["c"].items():
+        fl = sorted({fidx[s_] for s_, isos in geo["films"].items() if iso in isos and s_ in fidx})
+        if fl:
+            gpins["c"].append({"n": cdat["name"], "lat": cdat["lat"], "lon": cdat["lon"], "f": fl})
+    gpins["c"].sort(key=lambda x: len(x["f"]))
     races = [b for b in built if b.get("series") == "data-races"]
     bd = [b for b in built if b.get("series") == "bangladesh-explained"]
 
     def serie(key, items):
         name, blurb = SERIES[key]
-        dots = "".join(f'<a href="{x["url"]}" data-slug="{x["slug"]}" title="#{x["n"]:02d} {esc(x["short_title"])}" aria-label="Film #{x["n"]:02d}: {esc(x["short_title"])}"></a>' for x in items)
+        dots = "".join(f'<a href="{x["url"]}" data-slug="{x["slug"]}" title="{esc(x["short_title"])}" aria-label="{esc(x["short_title"])}"></a>' for x in items)
         return f"""<div class="serie" id="{key}"><div class="kicker">Series · {len(items)} films</div><h3>{name}</h3><p>{blurb}</p>
 <div class="dots" data-series>{dots}<span data-count>{len(items)} films</span></div></div>"""
 
+    races_sorted = sorted(races, key=lambda x: x["n"]); bd_sorted = sorted(bd, key=lambda x: x["n"])
+    def serie2(key, items):
+        name, blurb = SERIES[key]
+        dots = "".join(f'<a href="{x["url"]}" data-slug="{x["slug"]}" title="{esc(x["short_title"])}" aria-label="{esc(x["short_title"])}"></a>' for x in items)
+        mosaic = "".join(f'<img src="{x["thumb_hq"]}" alt="" loading="lazy" width="480" height="270">' for x in items[-4:])
+        rows = "".join(f'<li><a href="{x["url"]}"><span class="mono">{esc(x["sub"])}</span>{esc(x["question"])}</a></li>' for x in items)
+        return f"""<div class="serie2 reveal" id="{key}"><div class="mosaic" aria-hidden="true">{mosaic}</div><div class="serie2-body">
+<div class="kicker">Series · {len(items)} films</div><h3>{name}</h3><p>{blurb}</p>
+<div class="dots" data-series>{dots}<span data-count>{len(items)} films</span></div>
+<ol class="serie-list">{rows}</ol><a class="btn" href="{items[0]["url"]}">Start with the first film →</a></div></div>"""
+    ticker_items = []
+    for x in newest:
+        for fct in x["facts"][:2]:
+            ticker_items.append(f'<a href="{x["url"]}"><b>{esc(fct["value"])}</b><span>{esc(fct["label"])}</span></a>')
+    ticker = "".join(ticker_items)
+    guess_slugs = ["bangladesh-flag-circle-off-centre", "biggest-cities-in-the-world-1950-2035", "dhaka-muslin-history"]
+    guesses = [x for s_ in guess_slugs for x in built if x["slug"] == s_]
+    def first_sentence(t):
+        m = re.match(r"(.+?[.!?])(\s|$)", t)
+        return m.group(1) if m else t
+    guess_html = "".join(f"""<details class="guess reveal"><summary><span class="kicker">Guess first · {esc(x['sub'])}</span><span class="gq">{esc(x['question'])}</span><span class="tap">Tap to reveal the answer</span></summary>
+<div class="ga"><p>{esc(first_sentence(x['answer']))}</p><a href="{x['url']}">Watch the film →</a></div></details>""" for x in guesses)
+    shorts_html = "".join(f"""<a class="short" href="https://www.youtube.com/shorts/{x['id']}"><div class="sthumb"><img src="https://i.ytimg.com/vi_webp/{x['id']}/maxresdefault.webp" alt="" loading="lazy" width="405" height="720"><span class="play sm"><i></i></span>{'<span class="views mono">' + short_num(x['views']) + ' views</span>' if x.get('views', 0) >= 1000 else ''}</div><span>{esc(x['title'])}</span></a>""" for x in sorted(shorts, key=lambda y: -y.get('views', 0)))
+    n_src = sum(len(x['sources']) for x in built)
+    by_slug = {x["slug"]: x for x in built}
+    MODELS = [
+        ("sangsad", "Jatiya Sangsad Bhaban", "Louis Kahn's parliament in Dhaka: concrete walls with a white marble band every five feet.", "bangladesh-parliament-louis-kahn",
+         [("Sangsad Bhaban", "", {"files": ["sangsad.glb"], "dir": [0.62, 0.5, 0.62], "m": 0.8})]),
+        ("rickshaw", "Rickshaw and jinrikisha", "Dhaka's painted cycle rickshaw, and the hand-pulled jinrikisha it grew from.", "dhaka-rickshaw-history",
+         [("Rickshaw", "Dhaka cycle rickshaw, in rickshaw art", {"files": ["rickshaw_paint.glb"], "dir": [0.78, 0.22, 0.6], "m": 0.95}),
+          ("Jinrikisha", "Hand-pulled jinrikisha: two wheels, two shafts", {"files": ["jinrikisha.glb"], "dir": [0.78, 0.24, 0.62], "m": 0.86})]),
+        ("paharpur", "Paharpur central temple", "The temple as it stands today, and three proposals for the top it lost.", "paharpur-somapura-mahavihara",
+         [("Today", "The ruin as it stands today", {"files": ["paharpur_ruin.glb"], "dir": [0.66, 0.42, 0.66], "m": 0.8, "group": "pah"}),
+          ("Stupa", "Stupa dome · Option A · Prudence Myer, 1969", {"files": ["paharpur_base.glb", "paharpur_top_stupa.glb"], "dir": [0.66, 0.42, 0.66], "m": 0.8, "group": "pah"}),
+          ("Shikhara", "Shikhara tower · Option B · Naqi et al., 1999", {"files": ["paharpur_base.glb", "paharpur_top_shikhara.glb"], "dir": [0.66, 0.42, 0.66], "m": 0.8, "group": "pah"}),
+          ("Five spires", "Five spires · Option C · Reza, 2012", {"files": ["paharpur_base.glb", "paharpur_top_pancharatna.glb"], "dir": [0.66, 0.42, 0.66], "m": 0.8, "group": "pah"})]),
+    ]
+    lab_items = ""
+    for i, (key, name, desc, slug, variants) in enumerate(MODELS):
+        f = by_slug.get(slug)
+        vs = [{"label": l, "cap": c, "view": v} for l, c, v in variants]
+        link = f'<a class="lab-film" href="{f["url"]}">Watch the film →</a>' if f else ""
+        lab_items += (f'<li><button type="button" data-model="{key}" data-name="{esc(name)}" data-variants=\'{esc(json.dumps(vs))}\' aria-pressed="{"true" if i == 0 else "false"}">'
+                      f'<span class="mono n">{i + 1:02d}</span><span class="lab-t"><b>{esc(name)}</b><small>{esc(desc)}</small></span></button>{link}</li>')
+    lab_html = f"""<section class="block wrap" id="models"><div class="sec-head reveal"><span class="kicker">02 · Built in 3D</span><h2>Turn the things we explain</h2><p class="sec-sub">The models from our films, rebuilt from plans and photos. Tap to load, then drag to look around.</p></div>
+<div class="lab reveal" data-lab><div class="lab-stage" data-base="{SITE}assets/3d/models/" data-viewer="{SITE}assets/3d/viewer.js?v={ver('3d/viewer.js')}">
+<img class="lab-poster" src="{SITE}assets/3d/poster.webp" alt="Jatiya Sangsad Bhaban, Louis Kahn's parliament in Dhaka, as a 3D model" width="1200" height="900" loading="lazy">
+<canvas aria-label="3D model of the selected object. Drag to turn it."></canvas>
+<button type="button" class="lab-go" data-lab-go><span class="play"><i></i></span><span><b>Turn it in 3D</b><small class="mono">Loads {round(sum((WEB / "assets/3d" / x).stat().st_size for x in ("viewer.js", "models/sangsad.glb", "models/sangsad_concrete.webp")) / 1e6, 1)} MB</small></span></button>
+<div class="lab-top"><span><span class="lab-name" data-lab-name>{esc(MODELS[0][1])}</span><span class="lab-cap mono" data-lab-cap></span></span><span class="mono">Drag to turn</span></div>
+<div class="seg" data-seg role="group" aria-label="Versions" hidden></div>
+<div class="lab-status mono"></div></div>
+<div class="lab-side"><ol class="lab-list">{lab_items}</ol></div></div></section>
+"""
     home_main = f"""<main id="main">
-<header class="hero grid-bg"><div class="wrap"><div>
+<header class="hero2" data-spot><div class="wrap hero2-grid">
+<div class="hero2-text">
 <h1 class="site-h1"><b>Each Dot</b>: short explainer films on history, cities and data</h1>
-<div class="kicker"><span class="n">#{latest['n']:02d}</span> · Newest film · {esc(latest['topics'][0])} · {mmss(latest['secs'])}</div>
-<h2>{chip_last(latest['question'])}</h2>
-<p class="lead">{esc(latest['answer'])}</p>
-<div class="actions"><a class="btn y" href="{latest['url']}">▶ Watch the film</a><a class="btn" href="{SITE}films/">See all {len(built)} films</a></div></div>
-<a class="hero-media" href="{latest['url']}" aria-label="Watch: {esc(latest['question'])}"><div class="thumb"><img src="{latest['thumb']}" alt="" width="1280" height="720" fetchpriority="high"><span class="play"><i></i></span></div></a></div></header>
-<div class="wrap stats"><div><b>{len(built)}</b><span>Films</span></div><div><b>{LANGS}</b><span>Subtitle languages</span></div><div><b>{len(races)}</b><span>Data races</span></div><div><b>{sum(len(b['sources']) for b in built)}</b><span>Sources cited</span></div></div>
-<section class="block wrap"><div class="sec-head"><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
-<div class="cards">{''.join(card(x) for x in newest[:6])}</div></section>
-<section class="block wrap"><div class="sec-head"><h2>Watch a series</h2></div><div class="series">{serie('data-races', races)}{serie('bangladesh-explained', bd)}</div></section>
-<section class="block wrap"><div class="globe-row"><div class="globe-box"><canvas class="globe" data-src="{SITE}assets/globe.json" data-pins='{esc(json.dumps(pins))}' aria-label="Globe showing where Each Dot films happen" role="img"></canvas></div>
-<div><div class="kicker">Where our films happen</div><h2>Each dot, on the map</h2><p>Drag the globe to turn it. Every yellow dot is a place one of our films explains; the data races cover the whole world.</p>
-<ul class="places">{''.join(place_items)}</ul><a class="btn" href="{SITE}films/">Browse all films →</a></div></div></section>
-<div class="wrap"><div class="follow"><div><h2>Get every new film.</h2><p>One new question, answered in maps, numbers and drawings. New films come out on YouTube first.</p></div>
-<div class="actions"><a class="btn dark" href="{SUBSCRIBE}">Subscribe on YouTube</a><a class="btn" href="{PROFILES[1][1]}">Instagram</a><a class="btn" href="{PROFILES[3][1]}">TikTok</a></div></div></div>
+<p class="display">Each dot, <span class="chip">connected.</span></p>
+<p class="lead">{INTRO} One question per film, answered in maps, numbers and drawings, with every number sourced.</p>
+<div class="actions"><a class="btn y lg" href="{latest['url']}">▶ Watch the newest film</a><a class="btn lg" href="{SITE}films/" data-random>Surprise me</a></div>
+<ul class="pills">{'<li><b>' + short_num(CHAN['views']) + '</b> views on YouTube</li><li><b>' + short_num(CHAN['subs']) + '</b> subscribers</li>' if CHAN else ''}<li><b>{len(built)}</b> films</li><li><b>{LANGS}</b> languages</li></ul>
+</div>
+<div class="hero2-globe"><div class="globe-box"><canvas class="globe" data-src="{SITE}assets/globe.json" data-pins='{esc(json.dumps(gpins, ensure_ascii=False, separators=(",", ":")))}' aria-label="Globe with the {len(gpins["c"])} countries our films cover. Tap a country to see its films." role="img"></canvas><span class="globe-hint mono">Drag · tap a country</span></div>
+<a class="float-card" href="{latest['url']}"><img src="{latest['thumb_hq']}" alt="" width="160" height="90"><span><span class="kicker"><span class="new">New</span> {nice_date(latest['date'])} · {mmss(latest['secs'])}</span><b>{esc(latest['question'])}</b></span></a>
+</div></div></header>
+<div class="ticker" aria-label="Numbers from our films"><a class="ticker-all mono" href="{SITE}facts/">All facts →</a><div class="ticker-track">{ticker}{ticker.replace('<a ', '<a aria-hidden="true" tabindex="-1" ')}</div></div>
+<section class="block wrap reveal"><div class="sec-head"><span class="kicker">01 · Latest</span><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
+<a class="feature" href="{newest[0]['url']}"><div class="thumb"><img src="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{newest[0]['id']}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 560px" alt="" width="1280" height="720"><span class="play"><i></i></span></div>
+<div class="feature-t"><div class="kicker"><span class="new">New</span> {esc(newest[0]['sub'])} · {nice_date(newest[0]['date'])} · {mmss(newest[0]['secs'])}</div><h3>{esc(newest[0]['question'])}</h3><p>{esc(cut(newest[0]['answer'], 190))}</p><span class="btn y">▶ Watch the film</span></div></a>
+<div class="cards four">{''.join(card(x) for x in newest[1:5])}</div></section>
+{lab_html}
+<section class="block wrap"><div class="sec-head reveal"><span class="kicker">03 · Play</span><h2>Guess first, then watch</h2></div><div class="guesses">{guess_html}</div></section>
+<section class="block wrap reveal"><div class="sec-head"><span class="kicker">04 · In a minute</span><h2>Shorts</h2><div class="arrows"><button type="button" class="arr" data-scroll="-1" aria-label="Previous Shorts">←</button><button type="button" class="arr" data-scroll="1" aria-label="More Shorts">→</button></div></div>
+<div class="shorts" data-shorts tabindex="0" aria-label="Shorts, scroll sideways">{shorts_html}</div><a class="more" href="{CHANNEL}/shorts">All Shorts on YouTube ↗</a></section>
+<section class="block wrap"><div class="sec-head reveal"><span class="kicker">05 · Binge</span><h2>Watch a series</h2></div><div class="series2">{serie2('data-races', races_sorted)}{serie2('bangladesh-explained', bd_sorted)}</div></section>
+<section class="block wrap"><div class="sec-head reveal"><span class="kicker">06 · Trust</span><h2>Why people trust a dot</h2></div>
+<div class="why">
+<div class="w reveal"><b>{n_src}</b><span>sources linked on our film pages. Every number is checked against a named source.</span><a href="{SITE}method/">How we research →</a></div>
+<div class="w reveal"><b>{LANGS}</b><span>subtitle languages, from Bangla and Hindi to Arabic, Spanish and Turkish.</span></div>
+<div class="w reveal"><b>{len(built)}/{len(built)}</b><span>films with a short answer, key facts and a full transcript on this site.</span><a href="{SITE}films/">Browse films →</a></div>
+<div class="w reveal"><b>0</b><span>paywalls, sign-ups or trackers. Spot a mistake? We fix it and date the change.</span><a href="{SITE}about/#corrections">Corrections →</a></div>
+</div></section>
+<div class="wrap reveal"><div class="follow"><div><span class="kicker">Don't miss a dot</span><h2>Get every new film.</h2><p>One new question, answered in maps, numbers and drawings. New films come out on YouTube first.</p></div>
+<div class="actions"><a class="btn dark lg" href="{SUBSCRIBE}">Subscribe on YouTube</a><a class="btn" href="{PROFILES[1][1]}">Instagram</a><a class="btn" href="{PROFILES[3][1]}">TikTok</a></div></div></div>
 </main>
 """
     home_ld = {"@context": "https://schema.org", "@graph": [org(), website(),
@@ -455,13 +570,15 @@ def main():
 
     # ----- all films -----
     chips = '<button class="on" data-filter="all">All</button>' + "".join(
-        f'<button data-filter="{slugify(t)}">{t}</button>' for t in TOPICS if any(t in b["topics"] for b in built))
-    chips += '<button data-filter="data-races">Data races</button><button data-filter="films">Films</button>'
+        f'<button data-filter="{slugify(cat)}">{cat} <span>{sum(b["category"] == cat for b in built)}</span></button>' for cat, _ in CATEGORIES if any(b["category"] == cat for b in built))
+    subchips = "".join(f'<button data-filter="{slugify(sb)}" data-parent="{slugify(cat)}" hidden>{sb}</button>' for cat, subs in CATEGORIES for sb in subs if any(b["sub"] == sb for b in built))
     films_main = f"""<main id="main" class="wrap" style="padding-top:44px">
 <div class="crumb"><a href="{SITE}">Each Dot</a> / Films</div>
 <h1 style="font-size:clamp(34px,4.4vw,48px);font-weight:800;margin:14px 0 10px">All films</h1>
-<p class="lead" style="margin:0 0 28px;max-width:720px">{len(built)} films so far, each answering one question. Pick a topic, or press Random film.</p>
-<div class="filters mono" role="group" aria-label="Filter films">{chips}</div>
+<p class="lead" style="margin:0 0 28px;max-width:720px">{len(built)} films so far, each answering one question. Pick a category, or search.</p>
+<div class="find"><input type="search" placeholder="Search {len(built)} films: flag, empires, Dhaka…" aria-label="Search films" data-find><span class="mono" data-find-count></span></div>
+<div class="filters mono" role="group" aria-label="Filter films by category">{chips}</div>
+<div class="filters sub mono" role="group" aria-label="Filter films by subject">{subchips}</div>
 <div class="cards" data-grid>{''.join(card(x) for x in newest)}</div></main>
 """
     films_ld = {"@context": "https://schema.org", "@graph": [org(), website(),
@@ -472,6 +589,26 @@ def main():
     (WEB / "films/index.html").write_text(head("All films | Each Dot", f"All {len(built)} Each Dot explainer films on history, cities, architecture, geography and population, with short answers, transcripts and sources.",
                                                SITE + "films/", films_ld) + nav("films") + films_main + footer(), encoding="utf-8")
 
+    # ----- facts -----
+    n_facts = sum(len(b["facts"]) for b in built)
+    fchips = '<button class="on" data-filter="all">All</button>' + "".join(
+        f'<button data-filter="{slugify(cat)}">{cat}</button>' for cat, _ in CATEGORIES if any(b["category"] == cat for b in built))
+    fitems = "".join(f"""<li class="fact" data-topics="{slugify(b['category'])} {slugify(b['sub'])}"><b>{esc(x['value'])}</b><span>{esc(x['label'])}</span>
+<a href="{b['url']}"><span class="mono">{esc(b['sub'])}</span>{esc(b['short_title'])} →</a></li>""" for b in newest for x in b["facts"])
+    facts_main = f"""<main id="main" class="wrap" style="padding-top:44px">
+<div class="crumb"><a href="{SITE}">Each Dot</a> / Facts</div>
+<h1 style="font-size:clamp(34px,4.4vw,48px);font-weight:800;margin:14px 0 10px">{n_facts} facts from our films</h1>
+<p class="lead" style="margin:0 0 28px;max-width:720px">Every number here comes from a film and is checked against a named source on that film's page. Tap a fact to see the film behind it.</p>
+<div class="find"><input type="search" placeholder="Search facts: tiger, 1971, cotton…" aria-label="Search facts" data-find><span class="mono" data-find-count></span></div>
+<div class="filters mono" role="group" aria-label="Filter facts by category">{fchips}</div>
+<ul class="facts-grid" data-grid>{fitems}</ul></main>
+"""
+    facts_ld = {"@context": "https://schema.org", "@graph": [org(), website(),
+        {"@type": "CollectionPage", "@id": SITE + "facts/", "url": SITE + "facts/", "name": "Facts from Each Dot films", "isPartOf": {"@id": SITE + "#site"}}]}
+    (WEB / "facts").mkdir(exist_ok=True)
+    (WEB / "facts/index.html").write_text(head(f"{n_facts} sourced facts from our films | Each Dot", cut(f"{n_facts} short, sourced facts from Each Dot films on history, cities, nature, people and design. Each links to the film and its sources.", 160),
+                                               SITE + "facts/", facts_ld) + nav("facts") + facts_main + footer(), encoding="utf-8")
+
     # ----- about / method / 404 -----
     prose_pages(built, state)
 
@@ -479,7 +616,8 @@ def main():
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">',
           f"<url><loc>{SITE}</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
-          f"<url><loc>{SITE}films/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>"]
+          f"<url><loc>{SITE}films/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
+          f"<url><loc>{SITE}facts/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>"]
     for p in ("about/", "method/"):
         sm.append(f"<url><loc>{SITE}{p}</loc><lastmod>{state['page:' + p]['modified']}</lastmod></url>")
     for b in built:
@@ -539,6 +677,8 @@ def prose_pages(built, st):
 <p>If we get something wrong, we want to know. Email <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a> with the film and the source that disagrees. When a correction changes a film page, the page shows a new "Updated" date and the change is noted on it. A film already on YouTube is corrected in its description and pinned comment.</p>
 <h2>Using our films and charts</h2>
 <p>You are welcome to quote our short answers and link to our films. Please credit "Each Dot" and link to the film page. Every film page has a "How to cite this film" box.</p>
+<h2 id="credits">Credits</h2>
+<p>The 3D cycle rickshaw on our home page is based on <a href="https://sketchfab.com/3d-models/rickshaw-666c0409fe8f4f4bb9261500ed7bb7be">“Rickshaw” by mdtanvirulhaq</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We split it into parts, rebuilt it and painted it. Our other models are built by us from published plans, sections and photographs; their sizes are typical values, not survey measurements.</p>
 <h2>Contact</h2>
 <p>Email <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a>. You can also find us on {", ".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES)}.</p>
 </main>

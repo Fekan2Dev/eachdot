@@ -1,6 +1,6 @@
 # Why is the circle on Bangladesh's flag off-centre?
 
-Each Dot film #10: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-21)
+Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=ZpmHq37WDw4
 Page: https://eachdot.org/films/bangladesh-flag-circle-off-centre/
 
@@ -68,4 +68,4 @@ So which is the better flag? The 1971 flag with the map, or the simple circle? T
 
 ## How to cite
 
-Each Dot (2026). "Why is the circle on Bangladesh's flag off-centre?" Film #10. https://eachdot.org/films/bangladesh-flag-circle-off-centre/
+Each Dot (2026). "Why is the circle on Bangladesh's flag off-centre?" https://eachdot.org/films/bangladesh-flag-circle-off-centre/

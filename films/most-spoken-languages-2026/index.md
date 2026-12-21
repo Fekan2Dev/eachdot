@@ -1,6 +1,6 @@
 # What are the most spoken languages in the world in 2026?
 
-Each Dot film #13: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-21)
+Each Dot film: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=gIS3s-5TFOk
 Page: https://eachdot.org/films/most-spoken-languages-2026/
 
@@ -53,4 +53,4 @@ Who learned it? Which language did you grow up with, and which did you learn? Th
 
 ## How to cite
 
-Each Dot (2026). "What are the most spoken languages in the world in 2026?" Film #13. https://eachdot.org/films/most-spoken-languages-2026/
+Each Dot (2026). "What are the most spoken languages in the world in 2026?" https://eachdot.org/films/most-spoken-languages-2026/
