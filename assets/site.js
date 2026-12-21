@@ -55,7 +55,7 @@
       });
     });
     var h = location.hash.slice(1);
-    if (h && (document.querySelector('[data-filter="' + h + '"]') || grid.querySelector('[data-topics~="' + h + '"]'))) apply(h);
+    if (h && /^[a-z0-9-]{1,60}$/.test(h) && (document.querySelector('[data-filter="' + h + '"]') || grid.querySelector('[data-topics~="' + h + '"]'))) apply(h);
   }
   // film pages: load the YouTube player only when someone presses play
   document.querySelectorAll(".video.lite").forEach(function (v) {
