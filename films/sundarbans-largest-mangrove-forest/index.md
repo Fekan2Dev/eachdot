@@ -1,6 +1,6 @@
 # Why does the Sundarbans mangrove forest matter so much?
 
-Each Dot film #06: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-21)
+Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=GlmSFq8MGQA
 Page: https://eachdot.org/films/sundarbans-largest-mangrove-forest/
 
@@ -78,4 +78,4 @@ should coasts bet on concrete seawalls or living mangrove forests? Follow Each D
 
 ## How to cite
 
-Each Dot (2026). "Why does the Sundarbans mangrove forest matter so much?" Film #06. https://eachdot.org/films/sundarbans-largest-mangrove-forest/
+Each Dot (2026). "Why does the Sundarbans mangrove forest matter so much?" https://eachdot.org/films/sundarbans-largest-mangrove-forest/

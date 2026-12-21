@@ -1,6 +1,6 @@
 # What do the designs on Bangladesh's taka notes mean?
 
-Each Dot film #15: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-21)
+Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=ujnVVQRCIrY
 Page: https://eachdot.org/films/bangladesh-taka-banknote-design/
 
@@ -91,4 +91,4 @@ So hold a new note up to the light. In the blank space, a Royal Bengal tiger loo
 
 ## How to cite
 
-Each Dot (2026). "What do the designs on Bangladesh's taka notes mean?" Film #15. https://eachdot.org/films/bangladesh-taka-banknote-design/
+Each Dot (2026). "What do the designs on Bangladesh's taka notes mean?" https://eachdot.org/films/bangladesh-taka-banknote-design/

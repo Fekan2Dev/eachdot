@@ -1,6 +1,6 @@
 # When did every country in the world become independent?
 
-Each Dot film #12: "When Every Country Became Independent: All 193 UN Members on a Map" (4:06, published 2026-12-16, updated 2026-12-21)
+Each Dot film: "When Every Country Became Independent: All 193 UN Members on a Map" (4:06, published 2026-12-16, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=eR63udM9Gx8
 Page: https://eachdot.org/films/when-every-country-became-independent/
 
@@ -41,4 +41,4 @@ That was one dot. There are a lot more. Follow and subscribe for more content li
 
 ## How to cite
 
-Each Dot (2026). "When did every country in the world become independent?" Film #12. https://eachdot.org/films/when-every-country-became-independent/
+Each Dot (2026). "When did every country in the world become independent?" https://eachdot.org/films/when-every-country-became-independent/

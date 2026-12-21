@@ -1,6 +1,6 @@
 # How did the rickshaw become Dhaka's signature vehicle?
 
-Each Dot film #03: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-21)
+Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=JQqL1r8LCjA
 Page: https://eachdot.org/films/dhaka-rickshaw-history/
 
@@ -76,4 +76,4 @@ So, pedal or battery: which one do you ride? Tell us in the comments.
 
 ## How to cite
 
-Each Dot (2026). "How did the rickshaw become Dhaka's signature vehicle?" Film #03. https://eachdot.org/films/dhaka-rickshaw-history/
+Each Dot (2026). "How did the rickshaw become Dhaka's signature vehicle?" https://eachdot.org/films/dhaka-rickshaw-history/

@@ -1,810 +1,840 @@
 {
-  "bangladesh-parliament-louis-kahn": {
-    "question": "Why is Bangladesh's parliament building so famous?",
-    "answer": "Jatiya Sangsad Bhaban, Bangladesh's parliament in Dhaka, was designed by Louis Kahn from 1962 as nine blocks locked into one, set in a lake. It has no dome and no glass. Its octagonal chamber seats 354. War stopped work in 1971, Kahn died in 1974, and the building opened in 1982 as a symbol of Bangladesh.",
-    "facts": [
-      {
-        "value": "1962",
-        "label": "Louis Kahn designed the building for Pakistan's second capital, Dhaka"
-      },
-      {
-        "value": "354",
-        "label": "Seats in the octagonal assembly chamber at the centre"
-      },
-      {
-        "value": "9",
-        "label": "Blocks locked together to read as one building"
-      },
-      {
-        "value": "1982",
-        "label": "The year it opened, after war in 1971 and Kahn's death in 1974"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Banglapedia: Jatiya Sangsad Bhaban",
-        "url": "https://en.banglapedia.org/index.php/Jatiya_Sangsad_Bhaban"
-      },
-      {
-        "name": "Wikipedia: Jatiya Sangsad Bhaban",
-        "url": "https://en.wikipedia.org/wiki/Jatiya_Sangsad_Bhaban"
-      },
-      {
-        "name": "ArchDaily: AD Classics, National Assembly Building of Bangladesh",
-        "url": "https://www.archdaily.com/83071/ad-classics-national-assembly-building-of-bangladesh-louis-kahn"
-      },
-      {
-        "name": "Keast & Hood: National Assembly Building, Dhaka",
-        "url": "https://keasthood.com/portfolio-item/national-assembly-building-dhaka/"
-      },
-      {
-        "name": "Dawn",
-        "url": "https://www.dawn.com/news/1428528"
-      }
-    ],
-    "topics": [
-      "Architecture",
-      "History"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Jatiya Sangsad Bhaban, Dhaka",
-      "lat": 23.7626,
-      "lon": 90.3785
-    },
-    "closing_question": null,
-    "short_title": "Kahn's parliament"
+ "bangladesh-parliament-louis-kahn": {
+  "question": "Why is Bangladesh's parliament building so famous?",
+  "answer": "Jatiya Sangsad Bhaban, Bangladesh's parliament in Dhaka, was designed by Louis Kahn from 1962 as nine blocks locked into one, set in a lake. It has no dome and no glass. Its octagonal chamber seats 354. War stopped work in 1971, Kahn died in 1974, and the building opened in 1982 as a symbol of Bangladesh.",
+  "facts": [
+   {
+    "value": "1962",
+    "label": "Louis Kahn designed the building for Pakistan's second capital, Dhaka"
+   },
+   {
+    "value": "354",
+    "label": "Seats in the octagonal assembly chamber at the centre"
+   },
+   {
+    "value": "9",
+    "label": "Blocks locked together to read as one building"
+   },
+   {
+    "value": "1982",
+    "label": "The year it opened, after war in 1971 and Kahn's death in 1974"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Banglapedia: Jatiya Sangsad Bhaban",
+    "url": "https://en.banglapedia.org/index.php/Jatiya_Sangsad_Bhaban"
+   },
+   {
+    "name": "Wikipedia: Jatiya Sangsad Bhaban",
+    "url": "https://en.wikipedia.org/wiki/Jatiya_Sangsad_Bhaban"
+   },
+   {
+    "name": "ArchDaily: AD Classics, National Assembly Building of Bangladesh",
+    "url": "https://www.archdaily.com/83071/ad-classics-national-assembly-building-of-bangladesh-louis-kahn"
+   },
+   {
+    "name": "Keast & Hood: National Assembly Building, Dhaka",
+    "url": "https://keasthood.com/portfolio-item/national-assembly-building-dhaka/"
+   },
+   {
+    "name": "Dawn",
+    "url": "https://www.dawn.com/news/1428528"
+   }
+  ],
+  "topics": [
+   "Architecture",
+   "History"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Jatiya Sangsad Bhaban, Dhaka",
+   "lat": 23.7626,
+   "lon": 90.3785
   },
-  "dhaka-city-of-mosques": {
-    "question": "Why is Dhaka called the City of Mosques?",
-    "answer": "Dhaka, Bangladesh, is called the City of Mosques because it has at least 6,000 of them, more than Istanbul (about 3,500) or Jakarta (3,900). That is around 20 per square kilometre, with a typical gap under 150 metres. It dates to 1610, when the Mughals made Dhaka the capital of Bengal, and to five daily prayers on foot.",
-    "facts": [
-      {
-        "value": "6,000+",
-        "label": "Mosques in Dhaka, against about 3,500 in Istanbul and 3,900 in Jakarta"
-      },
-      {
-        "value": "~20/km²",
-        "label": "Mosques per square kilometre across the city"
-      },
-      {
-        "value": "<150 m",
-        "label": "Typical gap between one mosque and the next in Dhaka"
-      },
-      {
-        "value": "30,000",
-        "label": "Calls to prayer a day: 6,000 mosques, five times a day"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Islamic Foundation Bangladesh",
-        "url": null
-      },
-      {
-        "name": "Ministry of Religious Affairs, Bangladesh",
-        "url": null
-      },
-      {
-        "name": "Diyanet (Turkey)",
-        "url": null
-      },
-      {
-        "name": "Databoks (Jakarta)",
-        "url": null
-      },
-      {
-        "name": "Bangladesh Bureau of Statistics: Census 2022",
-        "url": null
-      },
-      {
-        "name": "OpenStreetMap contributors (ODbL)",
-        "url": null
-      }
-    ],
-    "topics": [
-      "Cities",
-      "Architecture"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Dhaka",
-      "lat": 23.7104,
-      "lon": 90.4074
-    },
-    "closing_question": "How many mosques can you hear from your home?",
-    "short_title": "City of Mosques"
+  "closing_question": null,
+  "short_title": "Kahn's parliament",
+  "category": "Architecture & cities",
+  "sub": "Buildings"
+ },
+ "dhaka-city-of-mosques": {
+  "question": "Why is Dhaka called the City of Mosques?",
+  "answer": "Dhaka, Bangladesh, is called the City of Mosques because it has at least 6,000 of them, more than Istanbul (about 3,500) or Jakarta (3,900). That is around 20 per square kilometre, with a typical gap under 150 metres. It dates to 1610, when the Mughals made Dhaka the capital of Bengal, and to five daily prayers on foot.",
+  "facts": [
+   {
+    "value": "6,000+",
+    "label": "Mosques in Dhaka, against about 3,500 in Istanbul and 3,900 in Jakarta"
+   },
+   {
+    "value": "~20/km²",
+    "label": "Mosques per square kilometre across the city"
+   },
+   {
+    "value": "<150 m",
+    "label": "Typical gap between one mosque and the next in Dhaka"
+   },
+   {
+    "value": "30,000",
+    "label": "Calls to prayer a day: 6,000 mosques, five times a day"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Islamic Foundation Bangladesh",
+    "url": null
+   },
+   {
+    "name": "Ministry of Religious Affairs, Bangladesh",
+    "url": null
+   },
+   {
+    "name": "Diyanet (Turkey)",
+    "url": null
+   },
+   {
+    "name": "Databoks (Jakarta)",
+    "url": null
+   },
+   {
+    "name": "Bangladesh Bureau of Statistics: Census 2022",
+    "url": null
+   },
+   {
+    "name": "OpenStreetMap contributors (ODbL)",
+    "url": null
+   }
+  ],
+  "topics": [
+   "Cities",
+   "Architecture"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Dhaka",
+   "lat": 23.7104,
+   "lon": 90.4074
   },
-  "paharpur-somapura-mahavihara": {
-    "question": "What was hidden inside the hill at Paharpur, Bangladesh?",
-    "answer": "The hill at Paharpur in northern Bangladesh hid Somapura Mahavihara, a Buddhist monastery built about 1,200 years ago under King Dharmapala of the Pala dynasty. Its square runs about 280 metres a side, with 177 cells facing a star-shaped central temple. Digging began in 1923, and it has been a UNESCO World Heritage Site since 1985.",
-    "facts": [
-      {
-        "value": "~280 m",
-        "label": "Length of each side of the monastery's square"
-      },
-      {
-        "value": "177",
-        "label": "Monks' cells, every door facing the central temple"
-      },
-      {
-        "value": "1923",
-        "label": "The year excavation of the 'hill' began"
-      },
-      {
-        "value": "1985",
-        "label": "Listed as a UNESCO World Heritage Site"
-      }
-    ],
-    "sources": [
-      {
-        "name": "UNESCO World Heritage Centre: Ruins of the Buddhist Vihara at Paharpur",
-        "url": "https://whc.unesco.org/en/list/322/"
-      },
-      {
-        "name": "Banglapedia: Paharpur",
-        "url": "https://en.banglapedia.org/index.php/Paharpur"
-      },
-      {
-        "name": "Banglapedia: Somapura Mahavihara",
-        "url": "https://en.banglapedia.org/index.php/Somapura_Mahavihara"
-      },
-      {
-        "name": "K. N. Dikshit, Excavations at Paharpur, Bengal (ASI Memoir 55, 1938)",
-        "url": "https://tamildigitallibrary.in/assets/docs/uploads/primary_files/book/TVA_BOK_0023918_Excavations_at_Paharpur_Bengal.pdf"
-      },
-      {
-        "name": "University of Oxford: history of the university",
-        "url": "https://www.ox.ac.uk/about/organisation/history"
-      }
-    ],
-    "topics": [
-      "History",
-      "Architecture"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Paharpur, Naogaon",
-      "lat": 25.0311,
-      "lon": 88.9769
-    },
-    "closing_question": "Which one crowned Paharpur: the dome, the tower or the five spires?",
-    "short_title": "Paharpur monastery"
+  "closing_question": "How many mosques can you hear from your home?",
+  "short_title": "City of Mosques",
+  "category": "Architecture & cities",
+  "sub": "Cities"
+ },
+ "paharpur-somapura-mahavihara": {
+  "question": "What was hidden inside the hill at Paharpur, Bangladesh?",
+  "answer": "The hill at Paharpur in northern Bangladesh hid Somapura Mahavihara, a Buddhist monastery built about 1,200 years ago under King Dharmapala of the Pala dynasty. Its square runs about 280 metres a side, with 177 cells facing a star-shaped central temple. Digging began in 1923, and it has been a UNESCO World Heritage Site since 1985.",
+  "facts": [
+   {
+    "value": "~280 m",
+    "label": "Length of each side of the monastery's square"
+   },
+   {
+    "value": "177",
+    "label": "Monks' cells, every door facing the central temple"
+   },
+   {
+    "value": "1923",
+    "label": "The year excavation of the 'hill' began"
+   },
+   {
+    "value": "1985",
+    "label": "Listed as a UNESCO World Heritage Site"
+   }
+  ],
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre: Ruins of the Buddhist Vihara at Paharpur",
+    "url": "https://whc.unesco.org/en/list/322/"
+   },
+   {
+    "name": "Banglapedia: Paharpur",
+    "url": "https://en.banglapedia.org/index.php/Paharpur"
+   },
+   {
+    "name": "Banglapedia: Somapura Mahavihara",
+    "url": "https://en.banglapedia.org/index.php/Somapura_Mahavihara"
+   },
+   {
+    "name": "K. N. Dikshit, Excavations at Paharpur, Bengal (ASI Memoir 55, 1938)",
+    "url": "https://tamildigitallibrary.in/assets/docs/uploads/primary_files/book/TVA_BOK_0023918_Excavations_at_Paharpur_Bengal.pdf"
+   },
+   {
+    "name": "University of Oxford: history of the university",
+    "url": "https://www.ox.ac.uk/about/organisation/history"
+   }
+  ],
+  "topics": [
+   "History",
+   "Architecture"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Paharpur, Naogaon",
+   "lat": 25.0311,
+   "lon": 88.9769
   },
-  "sundarbans-largest-mangrove-forest": {
-    "question": "Why does the Sundarbans mangrove forest matter so much?",
-    "answer": "The Sundarbans is the world's largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and its flooded mud stores up to four times more carbon than upland rainforests.",
-    "facts": [
-      {
-        "value": "10,000 km²",
-        "label": "Area of the forest across India and Bangladesh"
-      },
-      {
-        "value": "125",
-        "label": "Adult Royal Bengal tigers in Bangladesh's 2024 census"
-      },
-      {
-        "value": "92%",
-        "label": "Most that mangroves slowed storm-surge flow in Cyclone Sidr, 2007"
-      },
-      {
-        "value": "4×",
-        "label": "Carbon per hectare against upland tropical forests, at most"
-      }
-    ],
-    "sources": [
-      {
-        "name": "UNESCO World Heritage Centre: The Sundarbans",
-        "url": "https://whc.unesco.org/en/list/798"
-      },
-      {
-        "name": "UNESCO World Heritage Centre: Sundarbans National Park",
-        "url": "https://whc.unesco.org/en/list/452"
-      },
-      {
-        "name": "Banglapedia: Sundarbans, The",
-        "url": "https://en.banglapedia.org/index.php/Sundarbans,_The"
-      },
-      {
-        "name": "Dhaka Tribune: Sundarbans tiger population rises to 125",
-        "url": "https://www.dhakatribune.com/bangladesh/environment/360216/sundarbans-tiger-population-rises-to-125"
-      },
-      {
-        "name": "Dasgupta et al. (2019), PLOS ONE: mangroves and storm surges in coastal Bangladesh",
-        "url": "https://doi.org/10.1371/journal.pone.0214079"
-      },
-      {
-        "name": "McIvor et al. (2012): reduction of wind and swell waves by mangroves",
-        "url": "https://library.sprep.org/content/reduction-wind-and-swell-waves-mangroves"
-      },
-      {
-        "name": "Donato et al. (2011), Nature Geoscience: mangroves among the most carbon-rich forests",
-        "url": "https://doi.org/10.1038/ngeo1123"
-      },
-      {
-        "name": "New York Times (5 Sep 1989): face masks and Bengal tigers",
-        "url": "https://www.nytimes.com/1989/09/05/science/face-masks-fool-the-bengal-tigers.html"
-      }
-    ],
-    "topics": [
-      "Geography"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Sundarbans",
-      "lat": 21.95,
-      "lon": 89.18
-    },
-    "closing_question": "To stop deadly cyclones, should coasts bet on concrete seawalls or living mangrove forests?",
-    "short_title": "Sundarbans mangroves"
+  "closing_question": "Which one crowned Paharpur: the dome, the tower or the five spires?",
+  "short_title": "Paharpur monastery",
+  "category": "History",
+  "sub": "Archaeology"
+ },
+ "sundarbans-largest-mangrove-forest": {
+  "question": "Why does the Sundarbans mangrove forest matter so much?",
+  "answer": "The Sundarbans is the world's largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and its flooded mud stores up to four times more carbon than upland rainforests.",
+  "facts": [
+   {
+    "value": "10,000 km²",
+    "label": "Area of the forest across India and Bangladesh"
+   },
+   {
+    "value": "125",
+    "label": "Adult Royal Bengal tigers in Bangladesh's 2024 census"
+   },
+   {
+    "value": "92%",
+    "label": "Most that mangroves slowed storm-surge flow in Cyclone Sidr, 2007"
+   },
+   {
+    "value": "4×",
+    "label": "Carbon per hectare against upland tropical forests, at most"
+   }
+  ],
+  "sources": [
+   {
+    "name": "UNESCO World Heritage Centre: The Sundarbans",
+    "url": "https://whc.unesco.org/en/list/798"
+   },
+   {
+    "name": "UNESCO World Heritage Centre: Sundarbans National Park",
+    "url": "https://whc.unesco.org/en/list/452"
+   },
+   {
+    "name": "Banglapedia: Sundarbans, The",
+    "url": "https://en.banglapedia.org/index.php/Sundarbans,_The"
+   },
+   {
+    "name": "Dhaka Tribune: Sundarbans tiger population rises to 125",
+    "url": "https://www.dhakatribune.com/bangladesh/environment/360216/sundarbans-tiger-population-rises-to-125"
+   },
+   {
+    "name": "Dasgupta et al. (2019), PLOS ONE: mangroves and storm surges in coastal Bangladesh",
+    "url": "https://doi.org/10.1371/journal.pone.0214079"
+   },
+   {
+    "name": "McIvor et al. (2012): reduction of wind and swell waves by mangroves",
+    "url": "https://library.sprep.org/content/reduction-wind-and-swell-waves-mangroves"
+   },
+   {
+    "name": "Donato et al. (2011), Nature Geoscience: mangroves among the most carbon-rich forests",
+    "url": "https://doi.org/10.1038/ngeo1123"
+   },
+   {
+    "name": "New York Times (5 Sep 1989): face masks and Bengal tigers",
+    "url": "https://www.nytimes.com/1989/09/05/science/face-masks-fool-the-bengal-tigers.html"
+   }
+  ],
+  "topics": [
+   "Geography"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Sundarbans",
+   "lat": 21.95,
+   "lon": 89.18
   },
-  "dhaka-muslin-history": {
-    "question": "What was Dhaka muslin, and why did it disappear?",
-    "answer": "Dhaka muslin was a cotton cloth so fine it was called woven air. In an 1846 test one pound of its yarn stretched over 250 miles. It was lost to trade law, not severed thumbs: British duties of 37 to 44% after 1813 and Lancashire mills ended Dhaka's exports by 1817. Researchers found its cotton again in 2014.",
-    "facts": [
-      {
-        "value": "250 mi",
-        "label": "Length of one pound of muslin yarn, in an 1846 test"
-      },
-      {
-        "value": "800–1,200",
-        "label": "Yarn count of Dhaka muslin, against 40 to 80 in shirts today"
-      },
-      {
-        "value": "1817",
-        "label": "The year Dhaka's muslin exports stopped completely"
-      },
-      {
-        "value": "2020",
-        "label": "Dhakai Muslin recognised as a Geographical Indication"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Banglapedia: Muslin",
-        "url": "https://en.banglapedia.org/index.php/Muslin"
-      },
-      {
-        "name": "James Taylor (1851)",
-        "url": null
-      },
-      {
-        "name": "Victoria and Albert Museum collections",
-        "url": "https://collections.vam.ac.uk/"
-      },
-      {
-        "name": "Bangladesh Department of Patents, Designs and Trademarks",
-        "url": "https://dpdt.gov.bd/"
-      },
-      {
-        "name": "UNESCO: Jamdani (2013)",
-        "url": null
-      }
-    ],
-    "topics": [
-      "History"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Dhaka",
-      "lat": 23.8103,
-      "lon": 90.4125
-    },
-    "closing_question": "Should Dhaka muslin come back as a rare museum-grade luxury, or be adapted so everyday weavers and buyers can keep it alive?",
-    "short_title": "Dhaka muslin"
+  "closing_question": "To stop deadly cyclones, should coasts bet on concrete seawalls or living mangrove forests?",
+  "short_title": "Sundarbans mangroves",
+  "category": "Nature",
+  "sub": "Forests & rivers"
+ },
+ "dhaka-muslin-history": {
+  "question": "What was Dhaka muslin, and why did it disappear?",
+  "answer": "Dhaka muslin was a cotton cloth so fine it was called woven air. In an 1846 test one pound of its yarn stretched over 250 miles. It was lost to trade law, not severed thumbs: British duties of 37 to 44% after 1813 and Lancashire mills ended Dhaka's exports by 1817. Researchers found its cotton again in 2014.",
+  "facts": [
+   {
+    "value": "250 mi",
+    "label": "Length of one pound of muslin yarn, in an 1846 test"
+   },
+   {
+    "value": "800–1,200",
+    "label": "Yarn count of Dhaka muslin, against 40 to 80 in shirts today"
+   },
+   {
+    "value": "1817",
+    "label": "The year Dhaka's muslin exports stopped completely"
+   },
+   {
+    "value": "2020",
+    "label": "Dhakai Muslin recognised as a Geographical Indication"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Banglapedia: Muslin",
+    "url": "https://en.banglapedia.org/index.php/Muslin"
+   },
+   {
+    "name": "James Taylor (1851)",
+    "url": null
+   },
+   {
+    "name": "Victoria and Albert Museum collections",
+    "url": "https://collections.vam.ac.uk/"
+   },
+   {
+    "name": "Bangladesh Department of Patents, Designs and Trademarks",
+    "url": "https://dpdt.gov.bd/"
+   },
+   {
+    "name": "UNESCO: Jamdani (2013)",
+    "url": null
+   }
+  ],
+  "topics": [
+   "History"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Dhaka",
+   "lat": 23.8103,
+   "lon": 90.4125
   },
-  "dhaka-rickshaw-history": {
-    "question": "How did the rickshaw become Dhaka's signature vehicle?",
-    "answer": "The rickshaw was invented in Japan around 1869 and reached Chittagong in 1919. Dhaka had 37 cycle rickshaws in 1941 and close to 300,000 by 2000, and in a 2023 survey they made about one trip in four. From the 1950s Dhaka painted them, and in 2023 UNESCO listed rickshaw painting in Dhaka as heritage of humanity.",
-    "facts": [
-      {
-        "value": "~1869",
-        "label": "The jinrikisha, the first rickshaw, appears in Japan"
-      },
-      {
-        "value": "37",
-        "label": "Cycle rickshaws in Dhaka in 1941"
-      },
-      {
-        "value": "~300,000",
-        "label": "Rickshaws in Dhaka by the end of the century"
-      },
-      {
-        "value": "2023",
-        "label": "UNESCO lists Dhaka's rickshaws and rickshaw painting"
-      }
-    ],
-    "sources": [
-      {
-        "name": "URSTP household travel survey 2023, reported by New Age",
-        "url": "https://www.newagebd.net/post/country/265163/share-of-walking-in-trips-doubles-in-greater-dhaka"
-      },
-      {
-        "name": "Banglapedia: Rickshaw",
-        "url": "https://en.banglapedia.org/index.php/Rickshaw"
-      },
-      {
-        "name": "UNESCO Intangible Cultural Heritage: Rickshaws and rickshaw painting in Dhaka",
-        "url": "https://ich.unesco.org/en/RL/rickshaws-and-rickshaw-painting-in-dhaka-01589"
-      },
-      {
-        "name": "Cultural Heritage Hub of Bangladesh",
-        "url": "https://heritagehub.gov.bd/HeritageInfoes/Details/2138"
-      },
-      {
-        "name": "Dawn",
-        "url": "https://www.dawn.com/news/610077"
-      },
-      {
-        "name": "Arab News",
-        "url": "https://www.arabnews.com/node/2472746/world"
-      }
-    ],
-    "topics": [
-      "Cities",
-      "History"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Dhaka",
-      "lat": 23.8103,
-      "lon": 90.4125
-    },
-    "closing_question": "Pedal rickshaw or the battery 'Banglar Tesla': which one do you ride?",
-    "short_title": "Dhaka rickshaw"
+  "closing_question": "Should Dhaka muslin come back as a rare museum-grade luxury, or be adapted so everyday weavers and buyers can keep it alive?",
+  "short_title": "Dhaka muslin",
+  "category": "History",
+  "sub": "Craft & trade"
+ },
+ "dhaka-rickshaw-history": {
+  "question": "How did the rickshaw become Dhaka's signature vehicle?",
+  "answer": "The rickshaw was invented in Japan around 1869 and reached Chittagong in 1919. Dhaka had 37 cycle rickshaws in 1941 and close to 300,000 by 2000, and in a 2023 survey they made about one trip in four. From the 1950s Dhaka painted them, and in 2023 UNESCO listed rickshaw painting in Dhaka as heritage of humanity.",
+  "facts": [
+   {
+    "value": "~1869",
+    "label": "The jinrikisha, the first rickshaw, appears in Japan"
+   },
+   {
+    "value": "37",
+    "label": "Cycle rickshaws in Dhaka in 1941"
+   },
+   {
+    "value": "~300,000",
+    "label": "Rickshaws in Dhaka by the end of the century"
+   },
+   {
+    "value": "2023",
+    "label": "UNESCO lists Dhaka's rickshaws and rickshaw painting"
+   }
+  ],
+  "sources": [
+   {
+    "name": "URSTP household travel survey 2023, reported by New Age",
+    "url": "https://www.newagebd.net/post/country/265163/share-of-walking-in-trips-doubles-in-greater-dhaka"
+   },
+   {
+    "name": "Banglapedia: Rickshaw",
+    "url": "https://en.banglapedia.org/index.php/Rickshaw"
+   },
+   {
+    "name": "UNESCO Intangible Cultural Heritage: Rickshaws and rickshaw painting in Dhaka",
+    "url": "https://ich.unesco.org/en/RL/rickshaws-and-rickshaw-painting-in-dhaka-01589"
+   },
+   {
+    "name": "Cultural Heritage Hub of Bangladesh",
+    "url": "https://heritagehub.gov.bd/HeritageInfoes/Details/2138"
+   },
+   {
+    "name": "Dawn",
+    "url": "https://www.dawn.com/news/610077"
+   },
+   {
+    "name": "Arab News",
+    "url": "https://www.arabnews.com/node/2472746/world"
+   }
+  ],
+  "topics": [
+   "Cities",
+   "History"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Dhaka",
+   "lat": 23.8103,
+   "lon": 90.4125
   },
-  "bangladesh-flag-circle-off-centre": {
-    "question": "Why is the circle on Bangladesh's flag off-centre?",
-    "answer": "The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft flag its centre sits at 4½ ft, nine-twentieths of the length, about 6 inches toward the pole. The law never says why. The usual answer is the wind: a flying flag folds at its loose end, so the shifted circle looks centred.",
-    "facts": [
-      {
-        "value": "1972",
-        "label": "Year of the law that sets the flag's design"
-      },
-      {
-        "value": "9/20",
-        "label": "Point along the flag's length where the circle's centre sits"
-      },
-      {
-        "value": "6 in",
-        "label": "Shift toward the pole on a 10 ft flag"
-      },
-      {
-        "value": "2 Mar 1971",
-        "label": "First flag, with a map in the circle, raised at Dhaka University"
-      }
-    ],
-    "sources": [
-      {
-        "name": "The Bangladesh National Anthem, Flag and Emblem Order, 1972 (President's Order No. 130 of 1972)",
-        "url": "https://bdlaws.minlaw.gov.bd/act-details-418.html"
-      },
-      {
-        "name": "Wikipedia: Flag of Bangladesh",
-        "url": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh"
-      },
-      {
-        "name": "Wikipedia: Flag of Japan",
-        "url": "https://en.wikipedia.org/wiki/Flag_of_Japan"
-      },
-      {
-        "name": "Wikipedia: Flag of Greenland",
-        "url": "https://en.wikipedia.org/wiki/Flag_of_Greenland"
-      },
-      {
-        "name": "Banglapedia: National Flag",
-        "url": "https://en.banglapedia.org/index.php/National_Flag"
-      },
-      {
-        "name": "Flags of the World: Bangladesh",
-        "url": "https://www.crwflags.com/fotw/flags/bd.html"
-      },
-      {
-        "name": "The Daily Star: The man who raised the flag first",
-        "url": "https://www.thedailystar.net/star-weekend/history/the-man-who-raised-the-flag-first-188632"
-      },
-      {
-        "name": "Dhaka Tribune: Shib Narayan Das on the flag redesign",
-        "url": "https://www.dhakatribune.com/amp/arts-and-letters/46644/shib-narayan-das-the-flag-redesign-was"
-      }
-    ],
-    "topics": [
-      "History"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Bangladesh",
-      "lat": 23.685,
-      "lon": 90.3563
-    },
-    "closing_question": "Which is the better flag: the 1971 flag with the map, or today's simple circle?",
-    "short_title": "Flag circle"
+  "closing_question": "Pedal rickshaw or the battery 'Banglar Tesla': which one do you ride?",
+  "short_title": "Dhaka rickshaw",
+  "category": "Architecture & cities",
+  "sub": "Transport"
+ },
+ "bangladesh-flag-circle-off-centre": {
+  "question": "Why is the circle on Bangladesh's flag off-centre?",
+  "answer": "The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft flag its centre sits at 4½ ft, nine-twentieths of the length, about 6 inches toward the pole. The law never says why. The usual answer is the wind: a flying flag folds at its loose end, so the shifted circle looks centred.",
+  "facts": [
+   {
+    "value": "1972",
+    "label": "Year of the law that sets the flag's design"
+   },
+   {
+    "value": "9/20",
+    "label": "Point along the flag's length where the circle's centre sits"
+   },
+   {
+    "value": "6 in",
+    "label": "Shift toward the pole on a 10 ft flag"
+   },
+   {
+    "value": "2 Mar 1971",
+    "label": "First flag, with a map in the circle, raised at Dhaka University"
+   }
+  ],
+  "sources": [
+   {
+    "name": "The Bangladesh National Anthem, Flag and Emblem Order, 1972 (President's Order No. 130 of 1972)",
+    "url": "https://bdlaws.minlaw.gov.bd/act-details-418.html"
+   },
+   {
+    "name": "Wikipedia: Flag of Bangladesh",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Bangladesh"
+   },
+   {
+    "name": "Wikipedia: Flag of Japan",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Japan"
+   },
+   {
+    "name": "Wikipedia: Flag of Greenland",
+    "url": "https://en.wikipedia.org/wiki/Flag_of_Greenland"
+   },
+   {
+    "name": "Banglapedia: National Flag",
+    "url": "https://en.banglapedia.org/index.php/National_Flag"
+   },
+   {
+    "name": "Flags of the World: Bangladesh",
+    "url": "https://www.crwflags.com/fotw/flags/bd.html"
+   },
+   {
+    "name": "The Daily Star: The man who raised the flag first",
+    "url": "https://www.thedailystar.net/star-weekend/history/the-man-who-raised-the-flag-first-188632"
+   },
+   {
+    "name": "Dhaka Tribune: Shib Narayan Das on the flag redesign",
+    "url": "https://www.dhakatribune.com/amp/arts-and-letters/46644/shib-narayan-das-the-flag-redesign-was"
+   }
+  ],
+  "topics": [
+   "History"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Bangladesh",
+   "lat": 23.685,
+   "lon": 90.3563
   },
-  "bangladesh-taka-banknote-design": {
-    "question": "What do the designs on Bangladesh's taka notes mean?",
-    "answer": "Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India. Mosques replaced the portrait in 1976, and a June 2025 series shows heritage sites with no portrait. A Royal Bengal tiger watermark hides in every new note.",
-    "facts": [
-      {
-        "value": "4 Mar 1972",
-        "label": "The first taka notes, a 1 and a 100, are issued"
-      },
-      {
-        "value": "500 M",
-        "label": "Two-taka coins struck by Japan for Bangladesh in 2013"
-      },
-      {
-        "value": "2000",
-        "label": "A plastic 10 taka note arrives; paper returns by 2002"
-      },
-      {
-        "value": "June 2025",
-        "label": "A new series begins with no portrait on any note"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Bangladesh Bank: banknotes",
-        "url": "https://www.bb.org.bd/en/index.php/currency/note"
-      },
-      {
-        "name": "Bangladesh Bank: commemorative notes",
-        "url": "https://www.bb.org.bd/en/index.php/currency/commemnote"
-      },
-      {
-        "name": "Peter Symes, The Bank Notes of Bangladesh: The First Ten Years (IBNS Journal)",
-        "url": "http://www.pjsymes.com.au/articles/Bangladesh-1.htm"
-      },
-      {
-        "name": "Bangladesh Bank: Payment Systems Report, June 2024",
-        "url": null
-      },
-      {
-        "name": "The Japan Times",
-        "url": null
-      },
-      {
-        "name": "Banglapedia",
-        "url": null
-      }
-    ],
-    "topics": [
-      "History"
-    ],
-    "format": "Film",
-    "series": "bangladesh-explained",
-    "place": {
-      "name": "Bangladesh",
-      "lat": 23.685,
-      "lon": 90.3563
-    },
-    "closing_question": "Which taka note was the most beautiful Bangladesh ever made, and why?",
-    "short_title": "Taka design"
+  "closing_question": "Which is the better flag: the 1971 flag with the map, or today's simple circle?",
+  "short_title": "Flag circle",
+  "category": "Design & money",
+  "sub": "Flags"
+ },
+ "bangladesh-taka-banknote-design": {
+  "question": "What do the designs on Bangladesh's taka notes mean?",
+  "answer": "Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India. Mosques replaced the portrait in 1976, and a June 2025 series shows heritage sites with no portrait. A Royal Bengal tiger watermark hides in every new note.",
+  "facts": [
+   {
+    "value": "4 Mar 1972",
+    "label": "The first taka notes, a 1 and a 100, are issued"
+   },
+   {
+    "value": "500 M",
+    "label": "Two-taka coins struck by Japan for Bangladesh in 2013"
+   },
+   {
+    "value": "2000",
+    "label": "A plastic 10 taka note arrives; paper returns by 2002"
+   },
+   {
+    "value": "June 2025",
+    "label": "A new series begins with no portrait on any note"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Bangladesh Bank: banknotes",
+    "url": "https://www.bb.org.bd/en/index.php/currency/note"
+   },
+   {
+    "name": "Bangladesh Bank: commemorative notes",
+    "url": "https://www.bb.org.bd/en/index.php/currency/commemnote"
+   },
+   {
+    "name": "Peter Symes, The Bank Notes of Bangladesh: The First Ten Years (IBNS Journal)",
+    "url": "http://www.pjsymes.com.au/articles/Bangladesh-1.htm"
+   },
+   {
+    "name": "Bangladesh Bank: Payment Systems Report, June 2024",
+    "url": null
+   },
+   {
+    "name": "The Japan Times",
+    "url": null
+   },
+   {
+    "name": "Banglapedia",
+    "url": null
+   }
+  ],
+  "topics": [
+   "History"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Bangladesh",
+   "lat": 23.685,
+   "lon": 90.3563
   },
-  "biggest-cities-in-the-world-1950-2035": {
-    "question": "What is the biggest city in the world, from 1950 to 2035?",
-    "answer": "New York was the biggest city in 1950 with 12.3 million people. Tokyo took No. 1 in 1954 and had 37.0 million in 2026. By the UN's 2018 projection, Delhi passes Tokyo around 2028 and reaches 43.3 million by 2035. The UN's 2025 revision, counted from satellite maps, already puts Jakarta first, with 41.9 million.",
-    "facts": [
-      {
-        "value": "1954",
-        "label": "Tokyo takes No. 1 from New York"
-      },
-      {
-        "value": "2017",
-        "label": "Dhaka enters the world's top 10 biggest cities"
-      },
-      {
-        "value": "~2028",
-        "label": "Delhi passes Tokyo, by the UN's 2018 projection"
-      },
-      {
-        "value": "41.9 M",
-        "label": "Jakarta's population, No. 1 in the UN's 2025 revision"
-      }
-    ],
-    "sources": [
-      {
-        "name": "United Nations, DESA, Population Division: World Urbanization Prospects, The 2018 Revision",
-        "url": "https://population.un.org/wup/assets/Download/Archive/WUP2018-Excel-files.zip"
-      },
-      {
-        "name": "United Nations: World Urbanization Prospects, The 2025 Revision",
-        "url": null
-      },
-      {
-        "name": "Business Standard (PTI): Delhi projected to become world's most populous city around 2028",
-        "url": "https://business-standard.com/amp/article/pti-stories/delhi-projected-to-become-world-s-most-populous-city-around-2028-un-report-118051601376_1.html"
-      }
-    ],
-    "topics": [
-      "Population",
-      "Cities"
-    ],
-    "format": "Data race",
-    "series": "data-races",
-    "place": null,
-    "closing_question": "Which count do you trust: each city's own borders, or the satellite map?",
-    "short_title": "Biggest cities"
-  },
-  "biggest-clothing-exporters-1980-2024": {
-    "question": "Which countries export the most clothing in the world?",
-    "answer": "China has been the world's biggest clothing exporter every year since 1994, with $165.2 billion in 2024. Bangladesh rose from 75th in 1980, with $2 million, to No. 2 in 2015, and had $38.5 billion in 2024, ahead of Vietnam ($33.9 billion). Figures are WTO data in US dollars at current prices.",
-    "facts": [
-      {
-        "value": "1994",
-        "label": "China passes Hong Kong and leads every year since"
-      },
-      {
-        "value": "$165.2B",
-        "label": "China's clothing exports in 2024"
-      },
-      {
-        "value": "75th → 2nd",
-        "label": "Bangladesh's rise, from 1980 to 2015"
-      },
-      {
-        "value": "$38.5B",
-        "label": "Bangladesh's clothing exports in 2024, No. 2 in the world"
-      }
-    ],
-    "sources": [
-      {
-        "name": "World Trade Organization, WTO Stats: merchandise exports by product group, clothing (SITC 84)",
-        "url": "https://stats.wto.org"
-      },
-      {
-        "name": "DBnomics mirror of WTO Stats",
-        "url": "https://db.nomics.world/WTO/ITS_MTV_AX"
-      },
-      {
-        "name": "The Daily Star: Bangladesh's export data revision",
-        "url": "https://www.thedailystar.net/business/economy/news/14b-export-data-puzzle-unnerving-3649186"
-      }
-    ],
-    "topics": [
-      "Geography"
-    ],
-    "format": "Data race",
-    "series": "data-races",
-    "place": null,
-    "closing_question": "Who will be No. 2 in 2030: Bangladesh or Vietnam?",
-    "short_title": "Clothing exporters"
-  },
-  "biggest-empires-in-history": {
-    "question": "What was the biggest empire in history?",
-    "answer": "By land area, the biggest empire in history was the British Empire, at 29.1 million km² in 1918. Only it passed the Mongol Empire, which peaked at 27.4 million km² in 1279. Earlier records belonged to Persia (5.6 million km² in 480 BCE) and the Umayyad Caliphate (9.8 million km² in 718), on Seshat's Cliopatria maps.",
-    "facts": [
-      {
-        "value": "29.1 M km²",
-        "label": "The British Empire at its largest, in 1918"
-      },
-      {
-        "value": "27.4 M km²",
-        "label": "The Mongol Empire at its peak, in 1279"
-      },
-      {
-        "value": "5.6 M km²",
-        "label": "Persia's 480 BCE record, which stood for over 1,000 years"
-      },
-      {
-        "value": "1999",
-        "label": "Macau is handed to China, the last change on the chart"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Seshat Global History Databank: Cliopatria (Bennett et al., Scientific Data, 2025)",
-        "url": "https://doi.org/10.1038/s41597-025-04516-9"
-      },
-      {
-        "name": "Cliopatria data on GitHub",
-        "url": "https://github.com/Seshat-Global-History-Databank/cliopatria"
-      },
-      {
-        "name": "Wikipedia: List of largest empires",
-        "url": null
-      }
-    ],
-    "topics": [
-      "History",
-      "Geography"
-    ],
-    "format": "Data race",
-    "series": "data-races",
-    "place": null,
-    "closing_question": "Which was the greater empire: Britain or the Mongols?",
-    "short_title": "Biggest empires"
-  },
-  "worst-air-pollution-by-country": {
-    "question": "Which countries have the worst air pollution?",
-    "answer": "In 2023 Saudi Arabia had the worst air of any country of 10 million people or more, at 73.5 µg/m³ of PM2.5, ahead of Bangladesh (69.3) and Nigeria (65.7). Bangladesh peaked at 79.3 in 2018 and Niger at 82.6 in 2015. No such country met the WHO guideline of 5 µg/m³ in any year from 1990 to 2023.",
-    "facts": [
-      {
-        "value": "5 µg/m³",
-        "label": "WHO guideline for PM2.5, met by no big country in 1990–2023"
-      },
-      {
-        "value": "82.6",
-        "label": "Niger's level in 2015, the highest of any year"
-      },
-      {
-        "value": "79.3",
-        "label": "Bangladesh's peak in 2018, about 16 times the guideline"
-      },
-      {
-        "value": "14",
-        "label": "Times No. 1 changed hands between 1990 and 2023"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Global Burden of Disease Study 2023, IHME, via World Bank World Development Indicators (EN.ATM.PM25.MC.M3)",
-        "url": "https://api.worldbank.org/v2/indicator/EN.ATM.PM25.MC.M3"
-      },
-      {
-        "name": "Our World in Data: average exposure to PM2.5",
-        "url": "https://ourworldindata.org/grapher/average-exposure-pm25-pollution"
-      },
-      {
-        "name": "UN World Population Prospects via Our World in Data",
-        "url": "https://ourworldindata.org/grapher/population"
-      },
-      {
-        "name": "WHO Global Air Quality Guidelines (2021)",
-        "url": null
-      }
-    ],
-    "topics": [
-      "Geography",
-      "Population"
-    ],
-    "format": "Data race",
-    "series": "data-races",
-    "place": null,
-    "closing_question": "Should desert dust count in an air-pollution ranking: yes or no?",
-    "short_title": "Worst air"
-  },
-  "biggest-religions-1900-2075": {
-    "question": "What are the biggest religions in the world by followers?",
-    "answer": "In 2026 the world's biggest religious groups are Christians (2.67 billion, 32.2%), Muslims (2.11 billion, 25.4%), Hindus (1.15 billion) and people with no religion (912 million), out of 8.3 billion. In 1900 Christians numbered 558 million. Projections for 2075 differ: one keeps Christians ahead, while Pew projects more Muslims than Christians by 2035.",
-    "facts": [
-      {
-        "value": "2.67 B",
-        "label": "Christians in 2026, the largest group"
-      },
-      {
-        "value": "2.11 B",
-        "label": "Muslims in 2026, the second-largest group"
-      },
-      {
-        "value": "3.3 M",
-        "label": "People with no religion in 1900; 912 million by 2026"
-      },
-      {
-        "value": "123 of 201",
-        "label": "Countries and territories where Christians are the largest group (2020)"
-      }
-    ],
-    "sources": [
-      {
-        "name": "World Christian Database (Brill): Status of Global Christianity, 2026, ed. Gina A. Zurlo",
-        "url": "https://worldchristiandatabase.org/faq/"
-      },
-      {
-        "name": "Pew Research Center: How the Global Religious Landscape Changed From 2010 to 2020",
-        "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
-      },
-      {
-        "name": "Our World in Data: Religion",
-        "url": "https://ourworldindata.org/religion"
-      },
-      {
-        "name": "Pew Research Center: The Future of World Religions, 2020–2070 (November 2026)",
-        "url": null
-      }
-    ],
-    "topics": [
-      "Population"
-    ],
-    "format": "Data race",
-    "series": "data-races",
-    "place": null,
-    "closing_question": "What is the biggest religion where you live, and what share of people does it have?",
-    "short_title": "Biggest religions"
-  },
-  "when-every-country-became-independent": {
-    "question": "When did every country in the world become independent?",
-    "answer": "All 193 UN member states have an independence date in the CIA World Factbook. 21 were already their own state before 1776, the year the United States became independent. The busiest years were 1960, with 18 countries, and 1991, with 17. Bangladesh was one of four in 1971, and South Sudan, in 2011, is the youngest.",
-    "facts": [
-      {
-        "value": "193",
-        "label": "UN member states shown on the map"
-      },
-      {
-        "value": "18",
-        "label": "Countries that became independent in 1960, 17 of them in Africa"
-      },
-      {
-        "value": "2011",
-        "label": "South Sudan becomes independent, the youngest country"
-      },
-      {
-        "value": "60",
-        "label": "Today's states that became independent from the United Kingdom"
-      }
-    ],
-    "sources": [
-      {
-        "name": "CIA World Factbook: Independence field (factbook.json mirror)",
-        "url": "https://github.com/factbook/factbook.json"
-      },
-      {
-        "name": "Paul R. Hensel: ICOW Colonial History Data Set 1.1, University of North Texas",
-        "url": "https://paulhensel.org/icowcol.html"
-      },
-      {
-        "name": "Natural Earth",
-        "url": null
-      }
-    ],
-    "topics": [
-      "History",
-      "Geography"
-    ],
-    "format": "Data race",
-    "series": "data-races",
-    "place": null,
-    "closing_question": "When did your country become independent, and which date does it celebrate?",
-    "short_title": "Independence years"
-  },
-  "most-spoken-languages-2026": {
-    "question": "What are the most spoken languages in the world in 2026?",
-    "answer": "Mandarin Chinese has the most native speakers, 988 million, in Ethnologue's 2026 edition. Count everyone who learned a language too, and English is No. 1 with 1.49 billion speakers, ahead of Mandarin (1.18 billion), Hindi (611 million) and Spanish (561 million). About three in four English speakers learned it rather than growing up with it.",
-    "facts": [
-      {
-        "value": "988 M",
-        "label": "Native speakers of Mandarin Chinese, the most of any language"
-      },
-      {
-        "value": "1.49 B",
-        "label": "Total speakers of English, No. 1 when learners count"
-      },
-      {
-        "value": "3 in 4",
-        "label": "English speakers who learned it as a later language"
-      },
-      {
-        "value": "0",
-        "label": "Native speakers of Standard Arabic, learned on top of spoken Arabic"
-      }
-    ],
-    "sources": [
-      {
-        "name": "Ethnologue (SIL International): Ethnologue 200, 2026 edition",
-        "url": "https://www.ethnologue.com/insights/ethnologue200/"
-      },
-      {
-        "name": "Ethnologue: What is the most spoken language?",
-        "url": "https://www.ethnologue.com/insights/most-spoken-language/"
-      },
-      {
-        "name": "Wikipedia: List of languages by total number of speakers",
-        "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers"
-      }
-    ],
-    "topics": [
-      "Population"
-    ],
-    "format": "Data race",
-    "series": "data-races",
-    "place": null,
-    "closing_question": "Which language did you grow up with, and which did you learn?",
-    "short_title": "Spoken languages"
-  }
+  "closing_question": "Which taka note was the most beautiful Bangladesh ever made, and why?",
+  "short_title": "Taka design",
+  "category": "Design & money",
+  "sub": "Money"
+ },
+ "biggest-cities-in-the-world-1950-2035": {
+  "question": "What is the biggest city in the world, from 1950 to 2035?",
+  "answer": "New York was the biggest city in 1950 with 12.3 million people. Tokyo took No. 1 in 1954 and had 37.0 million in 2026. By the UN's 2018 projection, Delhi passes Tokyo around 2028 and reaches 43.3 million by 2035. The UN's 2025 revision, counted from satellite maps, already puts Jakarta first, with 41.9 million.",
+  "facts": [
+   {
+    "value": "1954",
+    "label": "Tokyo takes No. 1 from New York"
+   },
+   {
+    "value": "2017",
+    "label": "Dhaka enters the world's top 10 biggest cities"
+   },
+   {
+    "value": "~2028",
+    "label": "Delhi passes Tokyo, by the UN's 2018 projection"
+   },
+   {
+    "value": "41.9 M",
+    "label": "Jakarta's population, No. 1 in the UN's 2025 revision"
+   }
+  ],
+  "sources": [
+   {
+    "name": "United Nations, DESA, Population Division: World Urbanization Prospects, The 2018 Revision",
+    "url": "https://population.un.org/wup/assets/Download/Archive/WUP2018-Excel-files.zip"
+   },
+   {
+    "name": "United Nations: World Urbanization Prospects, The 2025 Revision",
+    "url": null
+   },
+   {
+    "name": "Business Standard (PTI): Delhi projected to become world's most populous city around 2028",
+    "url": "https://business-standard.com/amp/article/pti-stories/delhi-projected-to-become-world-s-most-populous-city-around-2028-un-report-118051601376_1.html"
+   }
+  ],
+  "topics": [
+   "Population",
+   "Cities"
+  ],
+  "format": "Data race",
+  "series": "data-races",
+  "place": null,
+  "closing_question": "Which count do you trust: each city's own borders, or the satellite map?",
+  "short_title": "Biggest cities",
+  "category": "Architecture & cities",
+  "sub": "Cities"
+ },
+ "biggest-clothing-exporters-1980-2024": {
+  "question": "Which countries export the most clothing in the world?",
+  "answer": "China has been the world's biggest clothing exporter every year since 1994, with $165.2 billion in 2024. Bangladesh rose from 75th in 1980, with $2 million, to No. 2 in 2015, and had $38.5 billion in 2024, ahead of Vietnam ($33.9 billion). Figures are WTO data in US dollars at current prices.",
+  "facts": [
+   {
+    "value": "1994",
+    "label": "China passes Hong Kong and leads every year since"
+   },
+   {
+    "value": "$165.2B",
+    "label": "China's clothing exports in 2024"
+   },
+   {
+    "value": "75th → 2nd",
+    "label": "Bangladesh's rise, from 1980 to 2015"
+   },
+   {
+    "value": "$38.5B",
+    "label": "Bangladesh's clothing exports in 2024, No. 2 in the world"
+   }
+  ],
+  "sources": [
+   {
+    "name": "World Trade Organization, WTO Stats: merchandise exports by product group, clothing (SITC 84)",
+    "url": "https://stats.wto.org"
+   },
+   {
+    "name": "DBnomics mirror of WTO Stats",
+    "url": "https://db.nomics.world/WTO/ITS_MTV_AX"
+   },
+   {
+    "name": "The Daily Star: Bangladesh's export data revision",
+    "url": "https://www.thedailystar.net/business/economy/news/14b-export-data-puzzle-unnerving-3649186"
+   }
+  ],
+  "topics": [
+   "Geography"
+  ],
+  "format": "Data race",
+  "series": "data-races",
+  "place": null,
+  "closing_question": "Who will be No. 2 in 2030: Bangladesh or Vietnam?",
+  "short_title": "Clothing exporters",
+  "category": "Design & money",
+  "sub": "Trade"
+ },
+ "biggest-empires-in-history": {
+  "question": "What was the biggest empire in history?",
+  "answer": "By land area, the biggest empire in history was the British Empire, at 29.1 million km² in 1918. Only it passed the Mongol Empire, which peaked at 27.4 million km² in 1279. Earlier records belonged to Persia (5.6 million km² in 480 BCE) and the Umayyad Caliphate (9.8 million km² in 718), on Seshat's Cliopatria maps.",
+  "facts": [
+   {
+    "value": "29.1 M km²",
+    "label": "The British Empire at its largest, in 1918"
+   },
+   {
+    "value": "27.4 M km²",
+    "label": "The Mongol Empire at its peak, in 1279"
+   },
+   {
+    "value": "5.6 M km²",
+    "label": "Persia's 480 BCE record, which stood for over 1,000 years"
+   },
+   {
+    "value": "1999",
+    "label": "Macau is handed to China, the last change on the chart"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Seshat Global History Databank: Cliopatria (Bennett et al., Scientific Data, 2025)",
+    "url": "https://doi.org/10.1038/s41597-025-04516-9"
+   },
+   {
+    "name": "Cliopatria data on GitHub",
+    "url": "https://github.com/Seshat-Global-History-Databank/cliopatria"
+   },
+   {
+    "name": "Wikipedia: List of largest empires",
+    "url": null
+   }
+  ],
+  "topics": [
+   "History",
+   "Geography"
+  ],
+  "format": "Data race",
+  "series": "data-races",
+  "place": null,
+  "closing_question": "Which was the greater empire: Britain or the Mongols?",
+  "short_title": "Biggest empires",
+  "category": "History",
+  "sub": "Empires"
+ },
+ "worst-air-pollution-by-country": {
+  "question": "Which countries have the worst air pollution?",
+  "answer": "In 2023 Saudi Arabia had the worst air of any country of 10 million people or more, at 73.5 µg/m³ of PM2.5, ahead of Bangladesh (69.3) and Nigeria (65.7). Bangladesh peaked at 79.3 in 2018 and Niger at 82.6 in 2015. No such country met the WHO guideline of 5 µg/m³ in any year from 1990 to 2023.",
+  "facts": [
+   {
+    "value": "5 µg/m³",
+    "label": "WHO guideline for PM2.5, met by no big country in 1990–2023"
+   },
+   {
+    "value": "82.6",
+    "label": "Niger's level in 2015, the highest of any year"
+   },
+   {
+    "value": "79.3",
+    "label": "Bangladesh's peak in 2018, about 16 times the guideline"
+   },
+   {
+    "value": "14",
+    "label": "Times No. 1 changed hands between 1990 and 2023"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Global Burden of Disease Study 2023, IHME, via World Bank World Development Indicators (EN.ATM.PM25.MC.M3)",
+    "url": "https://api.worldbank.org/v2/indicator/EN.ATM.PM25.MC.M3"
+   },
+   {
+    "name": "Our World in Data: average exposure to PM2.5",
+    "url": "https://ourworldindata.org/grapher/average-exposure-pm25-pollution"
+   },
+   {
+    "name": "UN World Population Prospects via Our World in Data",
+    "url": "https://ourworldindata.org/grapher/population"
+   },
+   {
+    "name": "WHO Global Air Quality Guidelines (2021)",
+    "url": null
+   }
+  ],
+  "topics": [
+   "Geography",
+   "Population"
+  ],
+  "format": "Data race",
+  "series": "data-races",
+  "place": null,
+  "closing_question": "Should desert dust count in an air-pollution ranking: yes or no?",
+  "short_title": "Worst air",
+  "category": "Nature",
+  "sub": "Air & health"
+ },
+ "biggest-religions-1900-2075": {
+  "question": "What are the biggest religions in the world by followers?",
+  "answer": "In 2026 the world's biggest religious groups are Christians (2.67 billion, 32.2%), Muslims (2.11 billion, 25.4%), Hindus (1.15 billion) and people with no religion (912 million), out of 8.3 billion. In 1900 Christians numbered 558 million. Projections for 2075 differ: one keeps Christians ahead, while Pew projects more Muslims than Christians by 2035.",
+  "facts": [
+   {
+    "value": "2.67 B",
+    "label": "Christians in 2026, the largest group"
+   },
+   {
+    "value": "2.11 B",
+    "label": "Muslims in 2026, the second-largest group"
+   },
+   {
+    "value": "3.3 M",
+    "label": "People with no religion in 1900; 912 million by 2026"
+   },
+   {
+    "value": "123 of 201",
+    "label": "Countries and territories where Christians are the largest group (2020)"
+   }
+  ],
+  "sources": [
+   {
+    "name": "World Christian Database (Brill): Status of Global Christianity, 2026, ed. Gina A. Zurlo",
+    "url": "https://worldchristiandatabase.org/faq/"
+   },
+   {
+    "name": "Pew Research Center: How the Global Religious Landscape Changed From 2010 to 2020",
+    "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/"
+   },
+   {
+    "name": "Our World in Data: Religion",
+    "url": "https://ourworldindata.org/religion"
+   },
+   {
+    "name": "Pew Research Center: The Future of World Religions, 2020–2070 (November 2026)",
+    "url": null
+   }
+  ],
+  "topics": [
+   "Population"
+  ],
+  "format": "Data race",
+  "series": "data-races",
+  "place": null,
+  "closing_question": "What is the biggest religion where you live, and what share of people does it have?",
+  "short_title": "Biggest religions",
+  "category": "People & culture",
+  "sub": "Religion"
+ },
+ "when-every-country-became-independent": {
+  "question": "When did every country in the world become independent?",
+  "answer": "All 193 UN member states have an independence date in the CIA World Factbook. 21 were already their own state before 1776, the year the United States became independent. The busiest years were 1960, with 18 countries, and 1991, with 17. Bangladesh was one of four in 1971, and South Sudan, in 2011, is the youngest.",
+  "facts": [
+   {
+    "value": "193",
+    "label": "UN member states shown on the map"
+   },
+   {
+    "value": "18",
+    "label": "Countries that became independent in 1960, 17 of them in Africa"
+   },
+   {
+    "value": "2011",
+    "label": "South Sudan becomes independent, the youngest country"
+   },
+   {
+    "value": "60",
+    "label": "Today's states that became independent from the United Kingdom"
+   }
+  ],
+  "sources": [
+   {
+    "name": "CIA World Factbook: Independence field (factbook.json mirror)",
+    "url": "https://github.com/factbook/factbook.json"
+   },
+   {
+    "name": "Paul R. Hensel: ICOW Colonial History Data Set 1.1, University of North Texas",
+    "url": "https://paulhensel.org/icowcol.html"
+   },
+   {
+    "name": "Natural Earth",
+    "url": null
+   }
+  ],
+  "topics": [
+   "History",
+   "Geography"
+  ],
+  "format": "Data race",
+  "series": "data-races",
+  "place": null,
+  "closing_question": "When did your country become independent, and which date does it celebrate?",
+  "short_title": "Independence years",
+  "category": "History",
+  "sub": "Nations"
+ },
+ "most-spoken-languages-2026": {
+  "question": "What are the most spoken languages in the world in 2026?",
+  "answer": "Mandarin Chinese has the most native speakers, 988 million, in Ethnologue's 2026 edition. Count everyone who learned a language too, and English is No. 1 with 1.49 billion speakers, ahead of Mandarin (1.18 billion), Hindi (611 million) and Spanish (561 million). About three in four English speakers learned it rather than growing up with it.",
+  "facts": [
+   {
+    "value": "988 M",
+    "label": "Native speakers of Mandarin Chinese, the most of any language"
+   },
+   {
+    "value": "1.49 B",
+    "label": "Total speakers of English, No. 1 when learners count"
+   },
+   {
+    "value": "3 in 4",
+    "label": "English speakers who learned it as a later language"
+   },
+   {
+    "value": "0",
+    "label": "Native speakers of Standard Arabic, learned on top of spoken Arabic"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Ethnologue (SIL International): Ethnologue 200, 2026 edition",
+    "url": "https://www.ethnologue.com/insights/ethnologue200/"
+   },
+   {
+    "name": "Ethnologue: What is the most spoken language?",
+    "url": "https://www.ethnologue.com/insights/most-spoken-language/"
+   },
+   {
+    "name": "Wikipedia: List of languages by total number of speakers",
+    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers"
+   }
+  ],
+  "topics": [
+   "Population"
+  ],
+  "format": "Data race",
+  "series": "data-races",
+  "place": null,
+  "closing_question": "Which language did you grow up with, and which did you learn?",
+  "short_title": "Spoken languages",
+  "category": "People & culture",
+  "sub": "Languages"
+ }
 }

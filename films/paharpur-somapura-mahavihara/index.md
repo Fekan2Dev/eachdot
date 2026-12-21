@@ -1,6 +1,6 @@
 # What was hidden inside the hill at Paharpur, Bangladesh?
 
-Each Dot film #04: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-21)
+Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=VcLXOfdzdKc
 Page: https://eachdot.org/films/paharpur-somapura-mahavihara/
 
@@ -75,4 +75,4 @@ But the top is gone. One scholar sees a stupa. Another, a tall tower. A third, f
 
 ## How to cite
 
-Each Dot (2026). "What was hidden inside the hill at Paharpur, Bangladesh?" Film #04. https://eachdot.org/films/paharpur-somapura-mahavihara/
+Each Dot (2026). "What was hidden inside the hill at Paharpur, Bangladesh?" https://eachdot.org/films/paharpur-somapura-mahavihara/

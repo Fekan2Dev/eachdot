@@ -1,6 +1,6 @@
 # What are the biggest religions in the world by followers?
 
-Each Dot film #11: "The World's Biggest Religions by Followers, 1900 to 2026 (and 2075 Projections)" (2:16, published 2026-12-15, updated 2026-12-21)
+Each Dot film: "The World's Biggest Religions by Followers, 1900 to 2026 (and 2075 Projections)" (2:16, published 2026-12-15, updated 2026-12-21)
 Video: https://www.youtube.com/watch?v=lZInXTFLip0
 Page: https://eachdot.org/films/biggest-religions-1900-2075/
 
@@ -38,4 +38,4 @@ That was one dot. There are a lot more. Follow and subscribe for more content li
 
 ## How to cite
 
-Each Dot (2026). "What are the biggest religions in the world by followers?" Film #11. https://eachdot.org/films/biggest-religions-1900-2075/
+Each Dot (2026). "What are the biggest religions in the world by followers?" https://eachdot.org/films/biggest-religions-1900-2075/
