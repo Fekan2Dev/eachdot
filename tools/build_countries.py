@@ -1,8 +1,9 @@
 """Which countries each Each Dot film mentions (in its voice-over) or covers (in its data).
 Writes tools/countries.json for the home-page globe. Run from anywhere:  python3 -I tools/build_countries.py
 """
-import json, re, sys, collections
-R = "/Volumes/Antu's SSD/Works/Documentry/"
+import json, re, sys, collections, os
+# workspace root = three folders above this file (website/tools -> Documentry)
+R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..")) + "/"
 ne = json.load(open(R + "Dhaka Rickshaw Explainer/assets/map/ne_50m_countries.geojson"))
 C = {}
 for f in ne["features"]:

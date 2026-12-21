@@ -193,6 +193,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data:; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -206,6 +207,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <link rel="stylesheet" href="{SITE}assets/site.css?v={ver('site.css')}">
 <meta name="theme-color" content="#0D1116">
 <meta name="msvalidate.01" content="EDC5F24C97507216107E9E3C024EDB0F">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Each Dot">
 <meta property="og:title" content="{esc(title)}">
