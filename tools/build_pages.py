@@ -247,11 +247,11 @@ def signup():
     if not NEWSLETTER_ACTION:
         return ""
     return f"""<section class="wrap signup-wrap" aria-labelledby="su-h"><div class="signup">
-<div><span class="kicker">The source pack</span><h2 id="su-h">Get the sources behind every film.</h2>
-<p>One email for each new film: every source we used, what we could not confirm, and one fact we cut. No spam. Unsubscribe any time.</p></div>
+<div><span class="kicker">Free downloads</span><h2 id="su-h">Every carousel, plus the sources behind every film.</h2>
+<p>Enter your email to download all our carousels as PDFs. Then one email for each new film, with its sources and a fact we cut. No spam. Unsubscribe any time.</p></div>
 <form class="su-form" action="{esc(NEWSLETTER_ACTION)}" method="post">
 <label class="vh" for="su-email">Email address</label>
-<div class="su-row"><input id="su-email" type="email" name="email_address" required autocomplete="email" placeholder="Your email address"><button class="btn y" type="submit">Get the pack</button></div>
+<div class="su-row"><input id="su-email" type="email" name="email_address" required autocomplete="email" placeholder="Your email address"><button class="btn y" type="submit">Get the downloads</button></div>
 <p class="fine">Your address is used only for these emails. <a href="{SITE}privacy.html#email">Privacy policy</a></p>
 </form></div></section>
 """
@@ -262,7 +262,7 @@ def footer(scripts=""):
     return signup() + f"""<footer class="site"><div class="wrap">
 <div><a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="28" height="28"><span>Each Dot<b>.</b></span></a>
 <p>{INTRO}</p><p class="mono">Each dot, connected.</p></div>
-<div><h4>Explore</h4><a href="{SITE}films/">All films</a><a href="{SITE}films/#data-races">Data races</a><a href="{SITE}films/#history">History</a></div>
+<div><h4>Explore</h4><a href="{SITE}films/">All films</a><a href="{SITE}films/#data-races">Data races</a><a href="{SITE}films/#history">History</a><a href="{SITE}carousels/">Free carousels</a></div>
 <div><h4>Trust</h4><a href="{SITE}about/">About us</a><a href="{SITE}method/">How we research</a><a href="{SITE}about/#corrections">Corrections</a><a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a></div>
 <div><h4>Follow</h4>{prof}</div>
 <div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a></div>
@@ -640,6 +640,7 @@ def main():
           f"<url><loc>{SITE}</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
           f"<url><loc>{SITE}films/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
           f"<url><loc>{SITE}facts/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>"]
+    sm.append(f"<url><loc>{SITE}carousels/</loc></url>")
     for p in ("about/", "method/"):
         sm.append(f"<url><loc>{SITE}{p}</loc><lastmod>{state['page:' + p]['modified']}</lastmod></url>")
     for b in built:
@@ -752,7 +753,7 @@ def build_packs():
 <span class="kicker">Each Dot source pack</span>
 <h1>{esc(pk["title"])}</h1>
 <p class="lead">{esc(pk["intro"])}</p>
-<div class="actions"><a class="btn y" href="{film}">Watch the film</a><a class="btn" href="{SITE}pack/{slug}/{pk["pdf"]}" download>Download the carousel (PDF, {pk["pdf_pages"]} pages)</a></div>
+<div class="actions"><a class="btn y" href="{film}">Watch the film</a><a class="btn" href="{SITE}downloads/{pk["pdf"]}" download>Download the carousel (PDF, {pk["pdf_pages"]} pages)</a></div>
 <h2>Facts we cut from the film</h2><ol class="cut">{cutf}</ol>
 <h2>What we could not confirm</h2><p>{esc(pk["cnc_intro"])}</p><ul>{li(esc(x) for x in pk["could_not_confirm"])}</ul>
 <h2>Every source we used</h2><ol class="src">{srcs}</ol>
@@ -765,12 +766,45 @@ def build_packs():
             '<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
         (WEB / "pack" / slug).mkdir(parents=True, exist_ok=True)
         (WEB / "pack" / slug / "index.html").write_text(page + nav() + body + footer(), encoding="utf-8")
+    # Carousel downloads: public gallery with the sign-up, unlisted library after confirming.
+    dl = json.loads((WEB / "tools/downloads.json").read_text(encoding="utf-8"))
+    def tile(x, get):
+        btn = (f'<a class="btn y sm" href="{SITE}downloads/{x["pdf"]}" download>Download PDF · {x["mb"]} MB</a>' if get
+               else f'<a class="btn sm" href="{SITE}films/{x["film"]}/">Watch the film</a>')
+        return (f'<li class="dl-card"><img src="{SITE}downloads/{x["cover"]}" alt="Cover of the carousel: {esc(x["title"])}" width="480" height="600" loading="lazy">'
+                f'<h3>{esc(x["title"])}</h3><p class="dl-meta">{x["pages"]} slides · PDF</p>{btn}</li>')
+    gal = f"""<main id="main" class="wrap dl">
+<span class="kicker">Free downloads</span>
+<h1>Every Each Dot carousel, free to <span class="chip">download</span>.</h1>
+<p class="lead">{len(dl)} carousels as high-resolution PDFs, ten slides each, made from our films. Enter your email below and we will send you the link to all of them.</p>
+<p><a class="btn y" href="#su-email">Get all {len(dl)} carousels</a></p>
+<ul class="dl-grid">{"".join(tile(x, False) for x in dl)}</ul>
+</main>
+"""
+    gp = head("Free carousels to download | Each Dot", f"Download all {len(dl)} Each Dot carousels as free PDFs: the parliament, the taka, the flag, muslin, the Sundarbans and more.", SITE + "carousels/",
+              {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Free Each Dot carousels", "url": SITE + "carousels/"})
+    (WEB / "carousels").mkdir(exist_ok=True)
+    (WEB / "carousels" / "index.html").write_text(gp + nav() + gal + footer(), encoding="utf-8")
+    lib = f"""<main id="main" class="wrap dl">
+<span class="kicker">Your downloads</span>
+<h1>Thanks for <span class="chip">joining</span>.</h1>
+<p class="lead">Here is every Each Dot carousel as a PDF. Keep this page: we add each new carousel here, and we will email you when we do.</p>
+<p><a class="btn" href="{SITE}pack/taka/">Open the taka source pack</a></p>
+<ul class="dl-grid">{"".join(tile(x, True) for x in dl)}</ul>
+<p class="fine">Free for personal and classroom use. Please credit Each Dot and link to eachdot.org when you share a slide.</p>
+</main>
+"""
+    lp = head("Your downloads | Each Dot", "Every Each Dot carousel as a PDF.", SITE + "library/",
+              {"@context": "https://schema.org", "@type": "WebPage", "name": "Your downloads", "url": SITE + "library/"}).replace(
+        '<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
+    (WEB / "library").mkdir(exist_ok=True)
+    (WEB / "library" / "index.html").write_text(lp + nav() + lib + footer().replace(signup(), ""), encoding="utf-8")
     # Thank-you page Kit redirects to after a sign-up (instead of Kit's own page).
     thanks = f"""<main id="main" class="narrow thanks">
 <div class="thanks-card"><span class="thanks-dot" aria-hidden="true"></span>
 <span class="kicker">Almost there</span>
 <h1>Check your <span class="chip">inbox</span>.</h1>
-<p class="lead">We just sent you one email from Each Dot. Click the button inside to confirm, and the source pack opens straight away.</p>
+<p class="lead">We just sent you one email from Each Dot. Click the button inside to confirm, and your downloads open straight away.</p>
 <p class="fine">Nothing there after a few minutes? Look in Spam or Promotions, or write to <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a>.</p>
 <div class="actions"><a class="btn y" href="{SITE}films/">Watch a film while you wait</a><a class="btn" href="{SITE}">Back to Each Dot</a></div>
 </div></main>
