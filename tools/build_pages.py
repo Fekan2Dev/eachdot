@@ -39,6 +39,10 @@ COMMUNITY = [("WhatsApp Channel", WHATSAPP), ("Facebook", "https://www.facebook.
 # Email list (Kit). The sign-up box and its CSP entry appear only when this is set to the Kit form's
 # subscribe address, e.g. https://app.kit.com/forms/1234567/subscriptions . EACHDOT_NEWSLETTER overrides it for a preview.
 NEWSLETTER_ACTION = os.environ.get("EACHDOT_NEWSLETTER") or "https://app.kit.com/forms/10366976/subscriptions"
+# Visitor counting (GoatCounter, no cookies; assets/count.js). Script and CSP entry appear only when this is set
+# to the account's address, e.g. https://eachdot.goatcounter.com/count . EACHDOT_COUNTER overrides it for a preview.
+COUNTER = os.environ.get("EACHDOT_COUNTER") or "https://eachdot.goatcounter.com/count"
+COUNTER_ORIGIN = " " + COUNTER if COUNTER else ""
 SEARCH_INDEX = "[]"
 SHORTS_BY_FILM = {}
 esc = html.escape
@@ -200,7 +204,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data: https://app.kit.com; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data: https://app.kit.com{COUNTER_ORIGIN}; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -262,6 +266,7 @@ def signup():
 
 def footer(scripts=""):
     prof = "".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES + [("WhatsApp Channel", WHATSAPP)])
+    counter = f'<script src="{SITE}assets/count.js?v={ver("count.js")}" data-to="{esc(COUNTER)}" defer></script>\n' if COUNTER else ""
     return signup() + f"""<footer class="site"><div class="wrap">
 <div><a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="28" height="28"><span>Each Dot<b>.</b></span></a>
 <p>{INTRO}</p><p class="mono">Each dot, connected.</p></div>
@@ -271,7 +276,7 @@ def footer(scripts=""):
 <div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a></div>
 </div></footer>
 <script type="application/json" id="ed-index">{SEARCH_INDEX}</script>
-<script src="{SITE}assets/site.js?v={ver('site.js')}" defer></script>{scripts}
+{counter}<script src="{SITE}assets/site.js?v={ver('site.js')}" defer></script>{scripts}
 </body>
 </html>
 """
@@ -583,7 +588,7 @@ def main():
 <div class="w reveal"><b>{n_src}</b><span>sources linked on our film pages. Every number is checked against a named source.</span><a href="{SITE}method/">How we research →</a></div>
 <div class="w reveal"><b>{LANGS}</b><span>subtitle languages, from Bangla and Hindi to Arabic, Spanish and Turkish.</span></div>
 <div class="w reveal"><b>{len(built)}/{len(built)}</b><span>films with a short answer, key facts and a full transcript on this site.</span><a href="{SITE}films/">Browse films →</a></div>
-<div class="w reveal"><b>0</b><span>paywalls, sign-ups or trackers. Spot a mistake? We fix it and date the change.</span><a href="{SITE}about/#corrections">Corrections →</a></div>
+<div class="w reveal"><b>0</b><span>paywalls, ads or cookies. Spot a mistake? We fix it and date the change.</span><a href="{SITE}about/#corrections">Corrections →</a></div>
 </div></section>
 <div class="wrap reveal"><div class="follow"><div><span class="kicker">Don't miss a dot</span><h2>Get every new film.</h2><p>One new question, answered in maps, numbers and drawings. New films come out on YouTube first.</p></div>
 <div class="actions"><a class="btn dark lg" href="{SUBSCRIBE}">Subscribe on YouTube</a><a class="btn" href="{PROFILES[1][1]}">Instagram</a><a class="btn" href="{PROFILES[3][1]}">TikTok</a></div></div></div>

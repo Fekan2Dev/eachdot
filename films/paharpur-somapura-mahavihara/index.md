@@ -1,6 +1,6 @@
 # What was hidden inside the hill at Paharpur, Bangladesh?
 
-Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-21)
+Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=VcLXOfdzdKc
 Page: https://eachdot.org/films/paharpur-somapura-mahavihara/
 

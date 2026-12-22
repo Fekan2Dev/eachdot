@@ -1,6 +1,6 @@
 # Why is Bangladesh's parliament building so famous?
 
-Each Dot film: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-21)
+Each Dot film: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=pXHmZOSQNV0
 Page: https://eachdot.org/films/bangladesh-parliament-louis-kahn/
 
