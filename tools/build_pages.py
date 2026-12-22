@@ -33,6 +33,8 @@ CATEGORIES = [("History", ["Archaeology", "Empires", "Nations", "Craft & trade"]
 SERIES = {"bangladesh-explained": ("Bangladesh, explained", "A parliament with no dome, a flag circle off-centre, a cloth like mist, a monastery under a hill: the design stories behind one country."),
           "data-races": ("The Data Races", "Cities, empires, religions, languages, clothes and air: who led, who caught up, and when, year by year.")}
 LANGS = 9
+# Join links shown after a download. Add the WhatsApp Channel link here once it exists.
+COMMUNITY = [("WhatsApp Channel", ""), ("Facebook", "https://www.facebook.com/eachdot"), ("YouTube", "https://www.youtube.com/@eachdot?sub_confirmation=1")]
 # Email list (Kit). The sign-up box and its CSP entry appear only when this is set to the Kit form's
 # subscribe address, e.g. https://app.kit.com/forms/1234567/subscriptions . EACHDOT_NEWSLETTER overrides it for a preview.
 NEWSLETTER_ACTION = os.environ.get("EACHDOT_NEWSLETTER") or "https://app.kit.com/forms/10366976/subscriptions"
@@ -197,7 +199,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data:; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data: https://app.kit.com; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -233,7 +235,7 @@ def nav(active=""):
         return f'<a href="{href}"{cur}>{label}</a>'
     return f"""<nav class="top" aria-label="Main"><div class="wrap">
 <a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="32" height="32"><span>Each Dot<b>.</b></span></a>
-<div class="links">{a(SITE + "films/", "Films", "films")}{a(SITE + "facts/", "Facts", "facts")}{a(SITE + "method/", "How we research", "method")}{a(SITE + "about/", "About", "about")}</div>
+<div class="links">{a(SITE + "films/", "Films", "films")}{a(SITE + "facts/", "Facts", "facts")}{a(SITE + "carousels/", "Free PDFs", "carousels")}{a(SITE + "method/", "How we research", "method")}{a(SITE + "about/", "About", "about")}</div>
 <div class="spacer"></div>
 <button class="nav-search" type="button" data-search aria-label="Search films"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
 <a class="btn nav-cta" href="{SITE}films/" data-random>Random film</a>
@@ -406,7 +408,7 @@ def main():
             where = f'<h2>Where it happens</h2><div class="where">{mini_globe(pl["lat"], pl["lon"])}<div><b>{esc(pl["name"])}</b><p class="mono">{abs(pl["lat"]):.2f}° {"N" if pl["lat"] >= 0 else "S"}, {abs(pl["lon"]):.2f}° {"E" if pl["lon"] >= 0 else "W"}</p></div></div>'
         q = ""
         if b.get("closing_question"):
-            q = f'<div class="q"><span class="kicker">Question for you</span><p>{esc(b["closing_question"])}</p><a class="btn" href="https://www.youtube.com/watch?v={fid}">Answer on YouTube →</a></div>'
+            q = f'<div class="q"><span class="kicker">Question for you</span><p>{esc(b["closing_question"])}</p><a class="btn" data-external href="https://www.youtube.com/watch?v={fid}" target="_blank" rel="noopener">Answer on YouTube →</a></div>'
         main_html = f"""<main id="main" class="narrow fp" data-film="{b['slug']}">
 <div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / <a href="{SITE}films/#{slugify(b['category'])}">{esc(b['category'])}</a> / <a href="{SITE}films/#{slugify(b['sub'])}">{esc(b['sub'])}</a></div>
 <h1>{esc(b['question'])}</h1>
@@ -516,6 +518,8 @@ def main():
         return m.group(1) if m else t
     guess_html = "".join(f"""<details class="guess reveal"><summary><span class="kicker">Guess first · {esc(x['sub'])}</span><span class="gq">{esc(x['question'])}</span><span class="tap">Tap to reveal the answer</span></summary>
 <div class="ga"><p>{esc(first_sentence(x['answer']))}</p><a href="{x['url']}">Watch the film →</a></div></details>""" for x in guesses)
+    _dl = json.loads((WEB / "tools/downloads.json").read_text(encoding="utf-8"))
+    dl_home_html = "".join(f'<a class="dlh" href="{SITE}carousels/#{x["key"]}"><img src="{SITE}downloads/{x["cover"]}" alt="" width="480" height="600" loading="lazy"><span>{esc(x["title"])}</span><b>Download free PDF</b></a>' for x in reversed(_dl))
     shorts_html = "".join(f"""<a class="short" href="https://www.youtube.com/shorts/{x['id']}"><div class="sthumb"><img src="https://i.ytimg.com/vi_webp/{x['id']}/maxresdefault.webp" alt="" loading="lazy" width="405" height="720"><span class="play sm"><i></i></span>{'<span class="views mono">' + short_num(x['views']) + ' views</span>' if x.get('views', 0) >= 1000 else ''}</div><span>{esc(x['title'])}</span></a>""" for x in sorted(shorts, key=lambda y: -y.get('views', 0)))
     n_src = sum(len(x['sources']) for x in built)
     by_slug = {x["slug"]: x for x in built}
@@ -569,8 +573,11 @@ def main():
 <section class="block wrap"><div class="sec-head reveal"><span class="kicker">03 · Play</span><h2>Guess first, then watch</h2></div><div class="guesses">{guess_html}</div></section>
 <section class="block wrap reveal"><div class="sec-head"><span class="kicker">04 · In a minute</span><h2>Shorts</h2><div class="arrows"><button type="button" class="arr" data-scroll="-1" aria-label="Previous Shorts">←</button><button type="button" class="arr" data-scroll="1" aria-label="More Shorts">→</button></div></div>
 <div class="shorts" data-shorts tabindex="0" aria-label="Shorts, scroll sideways">{shorts_html}</div><a class="more" href="{CHANNEL}/shorts">All Shorts on YouTube ↗</a></section>
-<section class="block wrap"><div class="sec-head reveal"><span class="kicker">05 · Binge</span><h2>Watch a series</h2></div><div class="series2">{serie2('data-races', races_sorted)}{serie2('bangladesh-explained', bd_sorted)}</div></section>
-<section class="block wrap"><div class="sec-head reveal"><span class="kicker">06 · Trust</span><h2>Why people trust a dot</h2></div>
+<section class="block wrap" id="downloads"><div class="sec-head reveal"><span class="kicker">05 · Free downloads</span><h2>Take the carousels with you</h2><a href="{SITE}carousels/">All free PDFs →</a></div>
+<p class="dlh-lead">Every carousel from our films as a free PDF. Tap one, and it is yours in seconds.</p>
+<div class="dlh-row" tabindex="0" aria-label="Free carousels, scroll sideways">{dl_home_html}</div></section>
+<section class="block wrap"><div class="sec-head reveal"><span class="kicker">06 · Binge</span><h2>Watch a series</h2></div><div class="series2">{serie2('data-races', races_sorted)}{serie2('bangladesh-explained', bd_sorted)}</div></section>
+<section class="block wrap"><div class="sec-head reveal"><span class="kicker">07 · Trust</span><h2>Why people trust a dot</h2></div>
 <div class="why">
 <div class="w reveal"><b>{n_src}</b><span>sources linked on our film pages. Every number is checked against a named source.</span><a href="{SITE}method/">How we research →</a></div>
 <div class="w reveal"><b>{LANGS}</b><span>subtitle languages, from Bangla and Hindi to Arabic, Spanish and Turkish.</span></div>
@@ -773,18 +780,44 @@ def build_packs():
                else f'<a class="btn sm" href="{SITE}films/{x["film"]}/">Watch the film</a>')
         return (f'<li class="dl-card"><img src="{SITE}downloads/{x["cover"]}" alt="Cover of the carousel: {esc(x["title"])}" width="480" height="600" loading="lazy">'
                 f'<h3>{esc(x["title"])}</h3><p class="dl-meta">{x["pages"]} slides · PDF</p>{btn}</li>')
+    # One card per carousel: swipe preview, own download button, one-field sheet, file starts at once (assets/downloads.js).
+    comm = [(n, u) for n, u in COMMUNITY if u]
+    def card(x):
+        slides = "".join(f'<img src="{SITE}downloads/preview/{f}" alt="Slide {i} of {x["pages"]}: {esc(x["title"])}" width="640" height="800" loading="lazy">' for i, f in enumerate(x["previews"], 1))
+        return (f'<li class="dl-card" id="{x["key"]}"><div class="dl-swipe" tabindex="0" aria-label="Preview slides">{slides}'
+                f'<span class="dl-more">+{x["pages"] - len(x["previews"])} more in the PDF</span></div>'
+                f'<h3>{esc(x["title"])}</h3><p class="dl-meta">{x["pages"]} slides · PDF · {x["mb"]} MB</p>'
+                f'<a class="btn y dl-get" href="{SITE}downloads/{x["pdf"]}" data-pdf="{SITE}downloads/{x["pdf"]}" data-title="{esc(x["title"])}" data-cover="{SITE}downloads/{x["cover"]}">Download free PDF</a>'
+                f'<a class="dl-film" href="{SITE}films/{x["film"]}/">Watch the film</a></li>')
+    joins = "".join(f'<a class="btn sm" href="{u}" target="_blank" rel="noopener">{n}</a>' for n, u in comm)
     gal = f"""<main id="main" class="wrap dl">
 <span class="kicker">Free downloads</span>
-<h1>Every Each Dot carousel, free to <span class="chip">download</span>.</h1>
-<p class="lead">{len(dl)} carousels as high-resolution PDFs, ten slides each, made from our films. Enter your email below and we will send you the link to all of them.</p>
-<p><a class="btn y" href="#su-email">Get all {len(dl)} carousels</a></p>
-<ul class="dl-grid">{"".join(tile(x, False) for x in dl)}</ul>
+<h1>Our carousels, free as <span class="chip">PDFs</span>.</h1>
+<p class="lead">Swipe a preview, tap download, and the PDF is yours in seconds. Use them in class, share them, print them.</p>
+<ul class="dl-grid">{"".join(card(x) for x in dl)}</ul>
+<p class="fine">Free for personal and classroom use. Please credit Each Dot and link to eachdot.org when you share a slide.</p>
 </main>
+<dialog class="dl-sheet" id="dl-sheet" aria-labelledby="dl-h">
+<form class="dl-form" id="dl-form" action="{NEWSLETTER_ACTION}" method="post" novalidate>
+<button class="dl-x" type="button" id="dl-x" aria-label="Close">×</button>
+<div class="dl-step1"><img id="dl-cover" src="" alt="" width="96" height="120">
+<div><p class="kicker">Free PDF</p><h2 id="dl-h">Where should we send new ones?</h2>
+<p class="dl-sub">Your download starts the moment you tap the button.</p></div>
+<label class="vh" for="dl-email">Email address</label>
+<input id="dl-email" name="email_address" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" required>
+<button class="btn y" type="submit" id="dl-go">Download now</button>
+<p class="dl-trust">Free. One email when a new film comes out. Unsubscribe any time. <a href="{SITE}privacy.html#email">Privacy</a></p>
+<button class="dl-skip" type="button" id="dl-skip">Already on our list? Download without email</button></div>
+<div class="dl-step2" hidden><p class="dl-ok">✓ Downloading <b id="dl-name"></b></p>
+<p class="dl-sub">Thanks for joining. Next time it is one tap, no email needed.</p>
+<div id="dl-list"></div>
+{('<p class="dl-join">Get new films first:</p><div class="dl-joins">' + joins + '</div>') if joins else ''}</div>
+</form></dialog>
 """
     gp = head("Free carousels to download | Each Dot", f"Download all {len(dl)} Each Dot carousels as free PDFs: the parliament, the taka, the flag, muslin, the Sundarbans and more.", SITE + "carousels/",
               {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Free Each Dot carousels", "url": SITE + "carousels/"})
     (WEB / "carousels").mkdir(exist_ok=True)
-    (WEB / "carousels" / "index.html").write_text(gp + nav() + gal + footer(), encoding="utf-8")
+    (WEB / "carousels" / "index.html").write_text(gp + nav("carousels") + gal + footer(f'<script src="{SITE}assets/downloads.js?v={ver("downloads.js")}" defer></script>').replace(signup(), ""), encoding="utf-8")
     lib = f"""<main id="main" class="wrap dl">
 <span class="kicker">Your downloads</span>
 <h1>Thanks for <span class="chip">joining</span>.</h1>
