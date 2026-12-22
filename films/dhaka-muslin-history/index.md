@@ -1,6 +1,6 @@
 # What was Dhaka muslin, and why did it disappear?
 
-Each Dot film: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-21)
+Each Dot film: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=FjcmJPLBS4U
 Page: https://eachdot.org/films/dhaka-muslin-history/
 

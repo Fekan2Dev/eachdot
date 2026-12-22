@@ -1,6 +1,6 @@
 # Why is the circle on Bangladesh's flag off-centre?
 
-Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-21)
+Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=ZpmHq37WDw4
 Page: https://eachdot.org/films/bangladesh-flag-circle-off-centre/
 

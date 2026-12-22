@@ -1,6 +1,6 @@
 # How did the rickshaw become Dhaka's signature vehicle?
 
-Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-21)
+Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=JQqL1r8LCjA
 Page: https://eachdot.org/films/dhaka-rickshaw-history/
 

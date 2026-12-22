@@ -63,6 +63,7 @@
       e.preventDefault();
       var f = document.createElement("iframe");
       f.src = "https://www.youtube-nocookie.com/embed/" + v.getAttribute("data-yt") + "?autoplay=1&rel=0";
+      if (window.edCount) window.edCount("play-" + v.getAttribute("data-yt"));
       f.title = v.getAttribute("data-title"); f.width = 1280; f.height = 720;
       f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"; f.allowFullscreen = true;
       v.innerHTML = ""; v.appendChild(f); v.classList.remove("lite");
@@ -184,6 +185,7 @@
   function frame(id, t, title) {
     var f = document.createElement("iframe");
     f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&playsinline=1" + (t ? "&start=" + t : "");
+    if (window.edCount) window.edCount("play-" + id);
     f.title = title || "Each Dot film"; f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"; f.allowFullscreen = true;
     return f;
   }
