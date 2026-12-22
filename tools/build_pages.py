@@ -33,8 +33,8 @@ CATEGORIES = [("History", ["Archaeology", "Empires", "Nations", "Craft & trade"]
 SERIES = {"bangladesh-explained": ("Bangladesh, explained", "A parliament with no dome, a flag circle off-centre, a cloth like mist, a monastery under a hill: the design stories behind one country."),
           "data-races": ("The Data Races", "Cities, empires, religions, languages, clothes and air: who led, who caught up, and when, year by year.")}
 LANGS = 9
-# Join links shown after a download. Add the WhatsApp Channel link here once it exists.
-COMMUNITY = [("WhatsApp Channel", ""), ("Facebook", "https://www.facebook.com/eachdot"), ("YouTube", "https://www.youtube.com/@eachdot?sub_confirmation=1")]
+# Join links shown after a download.
+COMMUNITY = [("WhatsApp Channel", "https://whatsapp.com/channel/0029VbEYF15BPzjWvTL9L82x"), ("Facebook", "https://www.facebook.com/eachdot"), ("YouTube", "https://www.youtube.com/@eachdot?sub_confirmation=1")]
 # Email list (Kit). The sign-up box and its CSP entry appear only when this is set to the Kit form's
 # subscribe address, e.g. https://app.kit.com/forms/1234567/subscriptions . EACHDOT_NEWSLETTER overrides it for a preview.
 NEWSLETTER_ACTION = os.environ.get("EACHDOT_NEWSLETTER") or "https://app.kit.com/forms/10366976/subscriptions"
