@@ -1,0 +1,74 @@
+[
+ {
+  "key": "parliament",
+  "title": "This parliament has no dome and no glass",
+  "film": "bangladesh-parliament-louis-kahn",
+  "pdf": "This-Parliament-Has-No-Dome-and-No-Glass.pdf",
+  "pages": 10,
+  "mb": 3.1,
+  "cover": "parliament-cover.jpg"
+ },
+ {
+  "key": "mosques",
+  "title": "Dhaka has more mosques than Istanbul",
+  "film": "dhaka-city-of-mosques",
+  "pdf": "Dhaka-Has-More-Mosques-Than-Istanbul.pdf",
+  "pages": 10,
+  "mb": 8.8,
+  "cover": "mosques-cover.jpg"
+ },
+ {
+  "key": "rickshaw",
+  "title": "Dhaka's most famous vehicle is not from Dhaka",
+  "film": "dhaka-rickshaw-history",
+  "pdf": "Dhakas-Most-Famous-Vehicle-Is-Not-From-Dhaka.pdf",
+  "pages": 10,
+  "mb": 4.4,
+  "cover": "rickshaw-cover.jpg"
+ },
+ {
+  "key": "paharpur",
+  "title": "This hill in Bangladesh was never a hill",
+  "film": "paharpur-somapura-mahavihara",
+  "pdf": "This-Hill-In-Bangladesh-Was-Never-A-Hill.pdf",
+  "pages": 10,
+  "mb": 9.0,
+  "cover": "paharpur-cover.jpg"
+ },
+ {
+  "key": "sundarbans",
+  "title": "This forest breathes upside down",
+  "film": "sundarbans-largest-mangrove-forest",
+  "pdf": "This-Forest-Breathes-Upside-Down.pdf",
+  "pages": 10,
+  "mb": 7.4,
+  "cover": "sundarbans-cover.jpg"
+ },
+ {
+  "key": "muslin",
+  "title": "Not silk. Cotton. The lost Dhaka muslin",
+  "film": "dhaka-muslin-history",
+  "pdf": "Not-Silk-Cotton-Dhaka-Muslin.pdf",
+  "pages": 10,
+  "mb": 8.1,
+  "cover": "muslin-cover.jpg"
+ },
+ {
+  "key": "flag",
+  "title": "Why the flag's red circle isn't in the middle",
+  "film": "bangladesh-flag-circle-off-centre",
+  "pdf": "Bangladesh-Flag-Not-In-The-Middle.pdf",
+  "pages": 10,
+  "mb": 5.2,
+  "cover": "flag-cover.jpg"
+ },
+ {
+  "key": "taka",
+  "title": "From a map to a tiger: 53 years of the taka",
+  "film": "bangladesh-taka-banknote-design",
+  "pdf": "Bangladesh-Taka-Hidden-Design.pdf",
+  "pages": 10,
+  "mb": 9.1,
+  "cover": "taka-cover.jpg"
+ }
+]
