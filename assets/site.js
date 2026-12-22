@@ -173,3 +173,46 @@
     seg.addEventListener("click", load);
   }
 })();
+// Every YouTube video link plays here, in an overlay or the page's own player. Visitors never leave the site.
+(function () {
+  function parse(href) {
+    var m = href.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/)|youtu\.be\/)([\w-]{11})/);
+    if (!m) return null;
+    var t = href.match(/[?&](?:t|start)=(\d+)/);
+    return { id: m[1], t: t ? +t[1] : 0, short: /\/shorts\//.test(href) };
+  }
+  function frame(id, t, title) {
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&playsinline=1" + (t ? "&start=" + t : "");
+    f.title = title || "Each Dot film"; f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+    return f;
+  }
+  var modal;
+  function overlay(v, title) {
+    if (!modal) {
+      modal = document.createElement("dialog"); modal.className = "yt-modal";
+      modal.innerHTML = '<button class="yt-x" type="button" aria-label="Close video">×</button><div class="yt-box"></div>';
+      document.body.appendChild(modal);
+      modal.querySelector(".yt-x").addEventListener("click", function () { modal.close(); });
+      modal.addEventListener("click", function (e) { if (e.target === modal) modal.close(); });
+      modal.addEventListener("close", function () { modal.querySelector(".yt-box").innerHTML = ""; });
+    }
+    var box = modal.querySelector(".yt-box");
+    box.className = "yt-box" + (v.short ? " short" : "");
+    box.innerHTML = ""; box.appendChild(frame(v.id, v.t, title)); modal.showModal();
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (!a || a.hasAttribute("data-external") || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    var v = parse(a.href);
+    if (!v) return;
+    e.preventDefault();
+    // A chapter link on the film's own page plays in that page's player, from that moment.
+    var own = document.querySelector('.video[data-yt="' + v.id + '"]');
+    if (own && !v.short) {
+      own.innerHTML = ""; own.classList.remove("lite"); own.appendChild(frame(v.id, v.t, own.getAttribute("data-title")));
+      own.scrollIntoView({ behavior: "smooth", block: "center" }); return;
+    }
+    overlay(v, a.getAttribute("aria-label") || a.textContent.trim());
+  });
+})();

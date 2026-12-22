@@ -6,7 +6,13 @@
   "pdf": "This-Parliament-Has-No-Dome-and-No-Glass.pdf",
   "pages": 10,
   "mb": 3.1,
-  "cover": "parliament-cover.jpg"
+  "cover": "parliament-cover.jpg",
+  "previews": [
+   "parliament-1.jpg",
+   "parliament-2.jpg",
+   "parliament-3.jpg",
+   "parliament-4.jpg"
+  ]
  },
  {
   "key": "mosques",
@@ -15,7 +21,13 @@
   "pdf": "Dhaka-Has-More-Mosques-Than-Istanbul.pdf",
   "pages": 10,
   "mb": 8.8,
-  "cover": "mosques-cover.jpg"
+  "cover": "mosques-cover.jpg",
+  "previews": [
+   "mosques-1.jpg",
+   "mosques-2.jpg",
+   "mosques-3.jpg",
+   "mosques-4.jpg"
+  ]
  },
  {
   "key": "rickshaw",
@@ -24,7 +36,13 @@
   "pdf": "Dhakas-Most-Famous-Vehicle-Is-Not-From-Dhaka.pdf",
   "pages": 10,
   "mb": 4.4,
-  "cover": "rickshaw-cover.jpg"
+  "cover": "rickshaw-cover.jpg",
+  "previews": [
+   "rickshaw-1.jpg",
+   "rickshaw-2.jpg",
+   "rickshaw-3.jpg",
+   "rickshaw-4.jpg"
+  ]
  },
  {
   "key": "paharpur",
@@ -33,7 +51,13 @@
   "pdf": "This-Hill-In-Bangladesh-Was-Never-A-Hill.pdf",
   "pages": 10,
   "mb": 9.0,
-  "cover": "paharpur-cover.jpg"
+  "cover": "paharpur-cover.jpg",
+  "previews": [
+   "paharpur-1.jpg",
+   "paharpur-2.jpg",
+   "paharpur-3.jpg",
+   "paharpur-4.jpg"
+  ]
  },
  {
   "key": "sundarbans",
@@ -42,7 +66,13 @@
   "pdf": "This-Forest-Breathes-Upside-Down.pdf",
   "pages": 10,
   "mb": 7.4,
-  "cover": "sundarbans-cover.jpg"
+  "cover": "sundarbans-cover.jpg",
+  "previews": [
+   "sundarbans-1.jpg",
+   "sundarbans-2.jpg",
+   "sundarbans-3.jpg",
+   "sundarbans-4.jpg"
+  ]
  },
  {
   "key": "muslin",
@@ -51,7 +81,13 @@
   "pdf": "Not-Silk-Cotton-Dhaka-Muslin.pdf",
   "pages": 10,
   "mb": 8.1,
-  "cover": "muslin-cover.jpg"
+  "cover": "muslin-cover.jpg",
+  "previews": [
+   "muslin-1.jpg",
+   "muslin-2.jpg",
+   "muslin-3.jpg",
+   "muslin-4.jpg"
+  ]
  },
  {
   "key": "flag",
@@ -60,7 +96,13 @@
   "pdf": "Bangladesh-Flag-Not-In-The-Middle.pdf",
   "pages": 10,
   "mb": 5.2,
-  "cover": "flag-cover.jpg"
+  "cover": "flag-cover.jpg",
+  "previews": [
+   "flag-1.jpg",
+   "flag-2.jpg",
+   "flag-3.jpg",
+   "flag-4.jpg"
+  ]
  },
  {
   "key": "taka",
@@ -69,6 +111,12 @@
   "pdf": "Bangladesh-Taka-Hidden-Design.pdf",
   "pages": 10,
   "mb": 9.1,
-  "cover": "taka-cover.jpg"
+  "cover": "taka-cover.jpg",
+  "previews": [
+   "taka-1.jpg",
+   "taka-2.jpg",
+   "taka-3.jpg",
+   "taka-4.jpg"
+  ]
  }
 ]
