@@ -33,8 +33,9 @@ CATEGORIES = [("History", ["Archaeology", "Empires", "Nations", "Craft & trade"]
 SERIES = {"bangladesh-explained": ("Bangladesh, explained", "A parliament with no dome, a flag circle off-centre, a cloth like mist, a monastery under a hill: the design stories behind one country."),
           "data-races": ("The Data Races", "Cities, empires, religions, languages, clothes and air: who led, who caught up, and when, year by year.")}
 LANGS = 9
+WHATSAPP = "https://whatsapp.com/channel/0029VbEYF15BPzjWvTL9L82x"
 # Join links shown after a download.
-COMMUNITY = [("WhatsApp Channel", "https://whatsapp.com/channel/0029VbEYF15BPzjWvTL9L82x"), ("Facebook", "https://www.facebook.com/eachdot"), ("YouTube", "https://www.youtube.com/@eachdot?sub_confirmation=1")]
+COMMUNITY = [("WhatsApp Channel", WHATSAPP), ("Facebook", "https://www.facebook.com/eachdot"), ("YouTube", "https://www.youtube.com/@eachdot?sub_confirmation=1")]
 # Email list (Kit). The sign-up box and its CSP entry appear only when this is set to the Kit form's
 # subscribe address, e.g. https://app.kit.com/forms/1234567/subscriptions . EACHDOT_NEWSLETTER overrides it for a preview.
 NEWSLETTER_ACTION = os.environ.get("EACHDOT_NEWSLETTER") or "https://app.kit.com/forms/10366976/subscriptions"
@@ -260,7 +261,7 @@ def signup():
 
 
 def footer(scripts=""):
-    prof = "".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES)
+    prof = "".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES + [("WhatsApp Channel", WHATSAPP)])
     return signup() + f"""<footer class="site"><div class="wrap">
 <div><a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="28" height="28"><span>Each Dot<b>.</b></span></a>
 <p>{INTRO}</p><p class="mono">Each dot, connected.</p></div>
