@@ -219,15 +219,28 @@
   });
 })();
 
-/* Coming soon: tap a card to see when it comes out. Once the time passes, the card plays the video. */
+/* Release tags: Coming soon, then Out now for 2 days, New until day 7, then no tag. */
+(function () {
+  var tags = document.querySelectorAll("[data-tag]");
+  function run() {
+    tags.forEach(function (t) {
+      var age = (Date.now() - Date.parse(t.getAttribute("data-at"))) / 864e5, soon = t.hasAttribute("data-held") || age < 0.0007;
+      t.textContent = soon ? "Coming soon" : age < 2 ? "Out now" : "New";
+      t.hidden = !soon && age >= 7;
+    });
+  }
+  if (tags.length) { run(); setInterval(run, 30000); }
+})();
+
+/* Coming-soon cards: tap one to see when it comes out. Once the time passes, the card plays the video. */
 (function () {
   var cards = document.querySelectorAll("[data-soon]");
   if (!cards.length) return;
   var dlg;
-  function out(c) { return Date.now() >= Date.parse(c.getAttribute("data-at")) + 60000; }
+  function out(c) { return !c.hasAttribute("data-held") && Date.now() >= Date.parse(c.getAttribute("data-at")) + 60000; }
   function refresh() {
     cards.forEach(function (c) {
-      if (out(c)) { c.querySelector("[data-soon-tag]").textContent = "Out now"; c.querySelector(".soon-when").textContent = "Tap to watch"; }
+      if (out(c)) c.querySelector("[data-when]").textContent = "Tap to watch";
     });
   }
   function left(ms) {
@@ -244,11 +257,12 @@
       dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
     }
     var at = new Date(c.getAttribute("data-at"));
-    dlg.className = "soon-dlg" + (c.classList.contains("k-short") ? " tall" : "");
+    dlg.className = "soon-dlg" + (c.classList.contains("tall") ? " tall" : "");
     dlg.querySelector("img").src = c.querySelector("img").src;
-    dlg.querySelector("h3").textContent = c.querySelector("b").textContent;
-    dlg.querySelector(".big").textContent = "Comes out in " + left(at - Date.now());
+    dlg.querySelector("h3").textContent = c.getAttribute("data-title");
+    dlg.querySelector(".big").textContent = c.hasAttribute("data-held") ? "Coming very soon" : "Comes out in " + left(at - Date.now());
     var local = at.toLocaleString("en-GB", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit", hour12: true });
+    dlg.querySelector(".loc").hidden = c.hasAttribute("data-held");
     dlg.querySelector(".loc").textContent = local + (at.getTimezoneOffset() === -360 ? "" : " your time");
     dlg.querySelector(".blurb").textContent = c.getAttribute("data-blurb");
     dlg.showModal();
@@ -256,7 +270,7 @@
   cards.forEach(function (c) {
     c.addEventListener("click", function () {
       if (!out(c)) return open(c);
-      var a = document.createElement("a"); a.href = c.getAttribute("data-href"); a.setAttribute("aria-label", c.querySelector("b").textContent);
+      var a = document.createElement("a"); a.href = c.getAttribute("data-href"); a.setAttribute("aria-label", c.getAttribute("data-title"));
       a.hidden = true; document.body.appendChild(a); a.click(); a.remove();
     });
   });

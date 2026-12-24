@@ -285,7 +285,7 @@ def footer(scripts=""):
 def card(f, lazy=True, big=False):
     img = f["thumb"] if big else f["thumb_hq"]
     return f"""<a class="card{' big' if big else ''}" href="{f['url']}" data-topics="{slugify(f['category'])} {slugify(f['sub'])} {slugify(f['format'])}s {f.get('series','')}">
-<div class="thumb"><img src="{img}" alt="" width="{1280 if big else 480}" height="{720 if big else 270}"{' loading="lazy"' if lazy else ''}>{'<span class="play"><i></i></span>' if big else ''}</div>
+<div class="thumb"><img src="{img}" alt="" width="{1280 if big else 480}" height="{720 if big else 270}"{' loading="lazy"' if lazy else ''}>{'<span class="play"><i></i></span>' if big else ''}</div>{tag(f['date'])}
 <h3>{esc(f['question'])}</h3>
 <div class="meta"><span class="t">{esc(f['sub'])}</span><span><time datetime="{f['date'][:10]}">{nice_date(f['date'])}</time></span><span>{mmss(f['secs'])}</span></div></a>"""
 
@@ -297,34 +297,61 @@ def chip_last(q, words=2):
     return esc(" ".join(w[:-words])) + ' <span class="chip">' + esc(" ".join(w[-words:])) + "</span>"
 
 
-# ---------- coming soon ----------
-def coming_soon():
-    """Films and Shorts with a release date, from tools/upcoming.json. Shown only once "approved" is true
-    (or with EACHDOT_SOON=1 for a preview). site.js opens the details and switches a card to "Out now"."""
+# ---------- release tags ----------
+def tag(at, cls="tag", held=False):
+    """The yellow tag on a film or Short: Coming soon, then Out now for 2 days, New until day 7, then nothing.
+    site.js works it out again from data-at in the visitor's browser, so it changes on time without a rebuild.
+    held = the release time has passed but YouTube is not public yet, so it stays on Coming soon."""
+    t = datetime.datetime.fromisoformat(at.replace("Z", "+00:00"))
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=datetime.timezone.utc)
+    age = (datetime.datetime.now(datetime.timezone.utc) - t).total_seconds() / 86400
+    if age >= 7:
+        return ""
+    word = "Coming soon" if age < 0 or held else "Out now" if age < 2 else "New"
+    return f'<span class="{cls}" data-tag{" data-held" if held else ""} data-at="{esc(at)}">{word}</span>'
+
+
+def when(at):
+    t = datetime.datetime.fromisoformat(at)
+    return f"{t:%a} {t.day} {t:%b}, {t.hour % 12 or 12}:{t:%M} {'pm' if t.hour > 11 else 'am'} Dhaka\u00a0time"
+
+
+def upcoming(cache):
+    """Dated films and Shorts from tools/upcoming.json. They sit among the normal cards, not in their own section.
+    state: soon = not out yet, held = late, out = public on YouTube."""
     p = WEB / "tools/upcoming.json"
-    if not p.exists():
-        return ""
-    d = json.loads(p.read_text(encoding="utf-8"))
-    if not d.get("approved") and not os.environ.get("EACHDOT_SOON"):
-        return ""
+    items = json.loads(p.read_text(encoding="utf-8"))["items"] if p.exists() else []
     now = datetime.datetime.now(datetime.timezone.utc)
-    rows = ""
-    for x in sorted(d["items"], key=lambda y: y["at"]):
-        t = datetime.datetime.fromisoformat(x["at"])
-        if not x.get("id") or now > t + datetime.timedelta(hours=12):
-            continue
-        day, clock = f"{t:%a} {t.day} {t:%b}", f"{t.hour % 12 or 12}:{t:%M} {'pm' if t.hour > 11 else 'am'}"
-        kind = "Film" if x["kind"] == "film" else "Short"
-        href = f"https://www.youtube.com/{'watch?v=' if x['kind'] == 'film' else 'shorts/'}{x['id']}"
-        label = kind + (" · " + x["part"] if x.get("part") else "")
-        rows += (f'<button type="button" class="soon k-{x["kind"]}" data-soon data-at="{x["at"]}" data-href="{href}" data-blurb="{esc(x["blurb"])}">'
-                 f'<span class="soon-img"><img src="{SITE}assets/soon/{x["img"]}" alt="" loading="lazy"></span>'
-                 f'<span class="soon-t"><span class="kicker"><span class="new" data-soon-tag>Coming soon</span> {esc(label)}</span><b>{esc(x["title"])}</b>'
-                 f'<span class="soon-when"><time datetime="{x["at"]}">{day}, {clock}</time> Dhaka time</span></span></button>')
-    if not rows:
-        return ""
-    return (f'<section class="block wrap" id="coming-soon"><div class="sec-head"><span class="kicker">Next up</span><h2>Coming soon</h2></div>'
-            f'<div class="soon-row">{rows}</div></section>\n')
+    for x in items:
+        if now < datetime.datetime.fromisoformat(x["at"]):
+            x["state"] = "soon"
+        else:
+            info = fetch(x["id"], cache) or cache.get(x["id"])
+            x["state"] = "out" if info else "held"
+            x["views"] = (info or {}).get("views", 0)
+    return sorted(items, key=lambda y: y["at"])
+
+
+def soon_attrs(x):
+    path = "watch?v=" if x["kind"] == "film" else "shorts/"
+    return (f'type="button" data-soon data-at="{x["at"]}" data-title="{esc(x["title"])}" data-blurb="{esc(x["blurb"])}" '
+            f'data-href="https://www.youtube.com/{path}{x["id"]}"' + (" data-held" if x["state"] == "held" else ""))
+
+
+def soon_when(x):
+    return "Very soon" if x["state"] == "held" else f'<time datetime="{x["at"]}">{when(x["at"])}</time>'
+
+
+def soon_film(x):
+    return f"""<button class="card soon-card" {soon_attrs(x)} data-topics="{x.get('topics', '')}">
+<span class="thumb"><img src="{SITE}assets/soon/{x['img']}" alt="" width="480" height="270"></span>{tag(x['at'], held=x['state'] == 'held')}
+<span class="ct">{esc(x['title'])}</span>
+<span class="meta"><span data-when>{soon_when(x)}</span></span></button>"""
+
+
+def soon_short(x):
+    return f"""<button class="short soon-card tall" {soon_attrs(x)}><span class="sthumb"><img src="{SITE}assets/soon/{x['img']}" alt="" width="405" height="720"></span>{tag(x['at'], held=x['state'] == 'held')}<span>{esc(x['title'])}</span><span class="when" data-when>{soon_when(x)}</span></button>"""
 
 
 # ---------- schema ----------
@@ -374,6 +401,7 @@ def main():
     shorts = json.loads((WEB / "tools/shorts.json").read_text()) if (WEB / "tools/shorts.json").exists() else []
     for x in shorts:
         x["views"] = (fetch(x["id"], cache) or {}).get("views", 0)
+    ups = upcoming(cache)
     CHAN = fetch_channel(cache)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
     SHORTS_BY_FILM = {x["film"]: x for x in shorts}
@@ -556,7 +584,19 @@ def main():
 <div class="ga"><p>{esc(first_sentence(x['answer']))}</p><a href="{x['url']}">Watch the film →</a></div></details>""" for x in guesses)
     _dl = json.loads((WEB / "tools/downloads.json").read_text(encoding="utf-8"))
     dl_home_html = "".join(f'<a class="dlh" href="{SITE}carousels/#{x["key"]}"><img src="{SITE}downloads/{x["cover"]}" alt="" width="480" height="600" loading="lazy"><span>{esc(x["title"])}</span><b>Download free PDF</b></a>' for x in reversed(_dl))
-    shorts_html = "".join(f"""<a class="short" href="https://www.youtube.com/shorts/{x['id']}"><div class="sthumb"><img src="https://i.ytimg.com/vi_webp/{x['id']}/maxresdefault.webp" alt="" loading="lazy" width="405" height="720"><span class="play sm"><i></i></span>{'<span class="views mono">' + short_num(x['views']) + ' views</span>' if x.get('views', 0) >= 1000 else ''}</div><span>{esc(x['title'])}</span></a>""" for x in sorted(shorts, key=lambda y: -y.get('views', 0)))
+    # Shorts: coming soon first, then this week's releases, then by views. Films: coming soon ones lead the film cards.
+    def short_card(x):
+        t = tag(x["at"]) if x.get("at") else ""
+        views = f'<span class="views mono">{short_num(x["views"])} views</span>' if not t and x.get("views", 0) >= 1000 else ""
+        return f"""<a class="short" href="https://www.youtube.com/shorts/{x['id']}"><div class="sthumb"><img src="https://i.ytimg.com/vi_webp/{x['id']}/maxresdefault.webp" alt="" loading="lazy" width="405" height="720"><span class="play sm"><i></i></span></div>{views}{t}<span>{esc(x['title'])}</span></a>"""
+    up_shorts = [x for x in ups if x["kind"] == "short"]
+    out_shorts = [x for x in up_shorts if x["state"] == "out"]
+    fresh = [x for x in reversed(out_shorts) if tag(x["at"])]
+    rest = sorted(shorts + [x for x in out_shorts if x not in fresh], key=lambda y: -y.get("views", 0))
+    shorts_html = "".join(soon_short(x) for x in up_shorts if x["state"] != "out") + "".join(short_card(x) for x in fresh + rest)
+    have = {x["id"] for x in built}
+    soon_films = "".join(soon_film(x) for x in ups if x["kind"] == "film" and x["id"] not in have)
+    n_soon = soon_films.count("data-soon ")
     n_src = sum(len(x['sources']) for x in built)
     by_slug = {x["slug"]: x for x in built}
     MODELS = [
@@ -588,7 +628,6 @@ def main():
 <div class="lab-status mono"></div></div>
 <div class="lab-side"><ol class="lab-list">{lab_items}</ol></div></div></section>
 """
-    soon_html = coming_soon()
     home_main = f"""<main id="main">
 <header class="hero2" data-spot><div class="wrap hero2-grid">
 <div class="hero2-text">
@@ -599,13 +638,13 @@ def main():
 <ul class="pills">{'<li><b>' + short_num(CHAN['views']) + '</b> views on YouTube</li><li><b>' + short_num(CHAN['subs']) + '</b> subscribers</li>' if CHAN else ''}<li><b>{len(built)}</b> films</li><li><b>{LANGS}</b> languages</li></ul>
 </div>
 <div class="hero2-globe"><div class="globe-box"><canvas class="globe" data-src="{SITE}assets/globe.json" data-pins='{esc(json.dumps(gpins, ensure_ascii=False, separators=(",", ":")))}' aria-label="Globe with the {len(gpins["c"])} countries our films cover. Tap a country to see its films." role="img"></canvas><span class="globe-hint mono">Drag · tap a country</span></div>
-<a class="float-card" href="{latest['url']}"><img src="{latest['thumb_hq']}" alt="" width="160" height="90"><span><span class="kicker"><span class="new">New</span> {nice_date(latest['date'])} · {mmss(latest['secs'])}</span><b>{esc(latest['question'])}</b></span></a>
+<a class="float-card" href="{latest['url']}"><img src="{latest['thumb_hq']}" alt="" width="160" height="90"><span><span class="kicker">{tag(latest['date'], "new")} {nice_date(latest['date'])} · {mmss(latest['secs'])}</span><b>{esc(latest['question'])}</b></span></a>
 </div></div></header>
 <div class="ticker" aria-label="Numbers from our films"><a class="ticker-all mono" href="{SITE}facts/">All facts →</a><div class="ticker-track">{ticker}{ticker.replace('<a ', '<a aria-hidden="true" tabindex="-1" ')}</div></div>
-{soon_html}<section class="block wrap reveal"><div class="sec-head"><span class="kicker">01 · Latest</span><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
+<section class="block wrap reveal"><div class="sec-head"><span class="kicker">01 · Latest</span><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
 <a class="feature" href="{newest[0]['url']}"><div class="thumb"><img src="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{newest[0]['id']}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 560px" alt="" width="1280" height="720"><span class="play"><i></i></span></div>
-<div class="feature-t"><div class="kicker"><span class="new">New</span> {esc(newest[0]['sub'])} · {nice_date(newest[0]['date'])} · {mmss(newest[0]['secs'])}</div><h3>{esc(newest[0]['question'])}</h3><p>{esc(cut(newest[0]['answer'], 190))}</p><span class="btn y">▶ Watch the film</span></div></a>
-<div class="cards four">{''.join(card(x) for x in newest[1:5])}</div></section>
+<div class="feature-t"><div class="kicker">{tag(newest[0]['date'], "new")} {esc(newest[0]['sub'])} · {nice_date(newest[0]['date'])} · {mmss(newest[0]['secs'])}</div><h3>{esc(newest[0]['question'])}</h3><p>{esc(cut(newest[0]['answer'], 190))}</p><span class="btn y">▶ Watch the film</span></div></a>
+<div class="cards four">{soon_films}{''.join(card(x) for x in newest[1:max(1, 5 - n_soon)])}</div></section>
 {lab_html}
 <section class="block wrap"><div class="sec-head reveal"><span class="kicker">03 · Play</span><h2>Guess first, then watch</h2></div><div class="guesses">{guess_html}</div></section>
 <section class="block wrap reveal"><div class="sec-head"><span class="kicker">04 · In a minute</span><h2>Shorts</h2><div class="arrows"><button type="button" class="arr" data-scroll="-1" aria-label="Previous Shorts">←</button><button type="button" class="arr" data-scroll="1" aria-label="More Shorts">→</button></div></div>
@@ -645,7 +684,7 @@ def main():
 <div class="find"><input type="search" placeholder="Search {len(built)} films: flag, empires, Dhaka…" aria-label="Search films" data-find><span class="mono" data-find-count></span></div>
 <div class="filters mono" role="group" aria-label="Filter films by category">{chips}</div>
 <div class="filters sub mono" role="group" aria-label="Filter films by subject">{subchips}</div>
-<div class="cards" data-grid>{''.join(card(x) for x in newest)}</div></main>
+<div class="cards" data-grid>{soon_films}{''.join(card(x) for x in newest)}</div></main>
 """
     films_ld = {"@context": "https://schema.org", "@graph": [org(), website(),
         {"@type": "CollectionPage", "@id": SITE + "films/", "url": SITE + "films/", "name": "All Each Dot films", "isPartOf": {"@id": SITE + "#site"},
