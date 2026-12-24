@@ -1,6 +1,6 @@
 # Which countries export the most clothing in the world?
 
-Each Dot film: "Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024" (1:34, published 2026-12-12, updated 2026-12-21)
+Each Dot film: "Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024" (1:34, published 2026-12-12, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=AV2bYk91A1A
 Page: https://eachdot.org/films/biggest-clothing-exporters-1980-2024/
 

@@ -218,3 +218,47 @@
     overlay(v, a.getAttribute("aria-label") || a.textContent.trim());
   });
 })();
+
+/* Coming soon: tap a card to see when it comes out. Once the time passes, the card plays the video. */
+(function () {
+  var cards = document.querySelectorAll("[data-soon]");
+  if (!cards.length) return;
+  var dlg;
+  function out(c) { return Date.now() >= Date.parse(c.getAttribute("data-at")) + 60000; }
+  function refresh() {
+    cards.forEach(function (c) {
+      if (out(c)) { c.querySelector("[data-soon-tag]").textContent = "Out now"; c.querySelector(".soon-when").textContent = "Tap to watch"; }
+    });
+  }
+  function left(ms) {
+    var m = Math.max(1, Math.round(ms / 60000)), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60);
+    function n(x, w) { return x + " " + w + (x === 1 ? "" : "s"); }
+    return d ? n(d, "day") + (h ? " " + n(h, "hour") : "") : h ? n(h, "hour") + (m % 60 ? " " + n(m % 60, "minute") : "") : n(m, "minute");
+  }
+  function open(c) {
+    if (!dlg) {
+      dlg = document.createElement("dialog"); dlg.className = "soon-dlg"; dlg.setAttribute("aria-labelledby", "soon-h");
+      dlg.innerHTML = '<img alt=""><div class="in"><h3 id="soon-h"></h3><p class="big"></p><p class="loc"></p><p class="blurb"></p><div class="actions"><a class="btn y" data-external target="_blank" rel="noopener" href="https://www.youtube.com/@EachDot?sub_confirmation=1">Subscribe on YouTube</a><button class="btn" type="button">Close</button></div></div>';
+      document.body.appendChild(dlg);
+      dlg.querySelector("button").addEventListener("click", function () { dlg.close(); });
+      dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+    }
+    var at = new Date(c.getAttribute("data-at"));
+    dlg.className = "soon-dlg" + (c.classList.contains("k-short") ? " tall" : "");
+    dlg.querySelector("img").src = c.querySelector("img").src;
+    dlg.querySelector("h3").textContent = c.querySelector("b").textContent;
+    dlg.querySelector(".big").textContent = "Comes out in " + left(at - Date.now());
+    var local = at.toLocaleString("en-GB", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit", hour12: true });
+    dlg.querySelector(".loc").textContent = local + (at.getTimezoneOffset() === -360 ? "" : " your time");
+    dlg.querySelector(".blurb").textContent = c.getAttribute("data-blurb");
+    dlg.showModal();
+  }
+  cards.forEach(function (c) {
+    c.addEventListener("click", function () {
+      if (!out(c)) return open(c);
+      var a = document.createElement("a"); a.href = c.getAttribute("data-href"); a.setAttribute("aria-label", c.querySelector("b").textContent);
+      a.hidden = true; document.body.appendChild(a); a.click(); a.remove();
+    });
+  });
+  refresh(); setInterval(refresh, 30000);
+})();

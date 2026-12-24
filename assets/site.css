@@ -686,3 +686,25 @@ footer.site a,footer.site .legal{overflow-wrap:anywhere;min-width:0}footer.site 
 nav.top .links a{white-space:nowrap}
 @media (max-width:1100px) and (min-width:761px){nav.top .nav-cta[data-random]{display:none}}
 @media (max-width:480px){nav.top .links{gap:12px;font-size:13px}}@media (max-width:380px){nav.top .links{gap:9px;font-size:12.5px}}
+
+/* Coming soon */
+.soon-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
+.soon{display:flex;align-items:center;gap:20px;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--night2);border:1px solid var(--rule2);border-radius:18px;padding:14px;transition:border-color .2s}
+.soon:hover{border-color:var(--yellow)}
+.soon-img{flex:none;border-radius:12px;overflow:hidden;background:var(--night3);width:96px;aspect-ratio:9/16}
+.soon.k-film{flex-direction:column;align-items:stretch;gap:14px}
+.soon.k-film .soon-img{width:100%;aspect-ratio:16/9}
+.soon-img img{display:block;width:100%;height:100%;object-fit:cover}
+.soon-t{display:flex;flex-direction:column;gap:8px;min-width:0}
+.soon-t b{font-size:19px;line-height:1.25;font-weight:700;text-wrap:balance}
+.soon-when{font-size:15px;color:var(--line)}
+.soon-when time{font-weight:600}
+.soon-dlg{border:1px solid var(--rule2);border-radius:20px;background:var(--night2);color:var(--line);padding:0;width:min(440px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;margin:auto}
+.soon-dlg::backdrop{background:rgba(5,8,12,.8)}
+.soon-dlg img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.soon-dlg.tall img{aspect-ratio:auto;height:min(46dvh,400px);object-fit:contain;background:var(--night);padding:16px 0;box-sizing:border-box}
+.soon-dlg .in{padding:22px 24px 24px}
+.soon-dlg h3{font-size:24px;line-height:1.2;margin:0 0 10px;text-wrap:balance}
+.soon-dlg p{margin:0 0 14px;text-wrap:pretty}
+.soon-dlg .big{font-size:18px;font-weight:700;color:var(--yellow);margin-bottom:4px}
+.soon-dlg .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
