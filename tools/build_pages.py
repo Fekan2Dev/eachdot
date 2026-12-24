@@ -297,6 +297,36 @@ def chip_last(q, words=2):
     return esc(" ".join(w[:-words])) + ' <span class="chip">' + esc(" ".join(w[-words:])) + "</span>"
 
 
+# ---------- coming soon ----------
+def coming_soon():
+    """Films and Shorts with a release date, from tools/upcoming.json. Shown only once "approved" is true
+    (or with EACHDOT_SOON=1 for a preview). site.js opens the details and switches a card to "Out now"."""
+    p = WEB / "tools/upcoming.json"
+    if not p.exists():
+        return ""
+    d = json.loads(p.read_text(encoding="utf-8"))
+    if not d.get("approved") and not os.environ.get("EACHDOT_SOON"):
+        return ""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    rows = ""
+    for x in sorted(d["items"], key=lambda y: y["at"]):
+        t = datetime.datetime.fromisoformat(x["at"])
+        if not x.get("id") or now > t + datetime.timedelta(hours=12):
+            continue
+        day, clock = f"{t:%a} {t.day} {t:%b}", f"{t.hour % 12 or 12}:{t:%M} {'pm' if t.hour > 11 else 'am'}"
+        kind = "Film" if x["kind"] == "film" else "Short"
+        href = f"https://www.youtube.com/{'watch?v=' if x['kind'] == 'film' else 'shorts/'}{x['id']}"
+        label = kind + (" · " + x["part"] if x.get("part") else "")
+        rows += (f'<button type="button" class="soon k-{x["kind"]}" data-soon data-at="{x["at"]}" data-href="{href}" data-blurb="{esc(x["blurb"])}">'
+                 f'<span class="soon-img"><img src="{SITE}assets/soon/{x["img"]}" alt="" loading="lazy"></span>'
+                 f'<span class="soon-t"><span class="kicker"><span class="new" data-soon-tag>Coming soon</span> {esc(label)}</span><b>{esc(x["title"])}</b>'
+                 f'<span class="soon-when"><time datetime="{x["at"]}">{day}, {clock}</time> Dhaka time</span></span></button>')
+    if not rows:
+        return ""
+    return (f'<section class="block wrap" id="coming-soon"><div class="sec-head"><span class="kicker">Next up</span><h2>Coming soon</h2></div>'
+            f'<div class="soon-row">{rows}</div></section>\n')
+
+
 # ---------- schema ----------
 def org():
     return {"@type": "Organization", "@id": SITE + "#org", "name": "Each Dot", "url": SITE,
@@ -558,6 +588,7 @@ def main():
 <div class="lab-status mono"></div></div>
 <div class="lab-side"><ol class="lab-list">{lab_items}</ol></div></div></section>
 """
+    soon_html = coming_soon()
     home_main = f"""<main id="main">
 <header class="hero2" data-spot><div class="wrap hero2-grid">
 <div class="hero2-text">
@@ -571,7 +602,7 @@ def main():
 <a class="float-card" href="{latest['url']}"><img src="{latest['thumb_hq']}" alt="" width="160" height="90"><span><span class="kicker"><span class="new">New</span> {nice_date(latest['date'])} · {mmss(latest['secs'])}</span><b>{esc(latest['question'])}</b></span></a>
 </div></div></header>
 <div class="ticker" aria-label="Numbers from our films"><a class="ticker-all mono" href="{SITE}facts/">All facts →</a><div class="ticker-track">{ticker}{ticker.replace('<a ', '<a aria-hidden="true" tabindex="-1" ')}</div></div>
-<section class="block wrap reveal"><div class="sec-head"><span class="kicker">01 · Latest</span><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
+{soon_html}<section class="block wrap reveal"><div class="sec-head"><span class="kicker">01 · Latest</span><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
 <a class="feature" href="{newest[0]['url']}"><div class="thumb"><img src="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{newest[0]['id']}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 560px" alt="" width="1280" height="720"><span class="play"><i></i></span></div>
 <div class="feature-t"><div class="kicker"><span class="new">New</span> {esc(newest[0]['sub'])} · {nice_date(newest[0]['date'])} · {mmss(newest[0]['secs'])}</div><h3>{esc(newest[0]['question'])}</h3><p>{esc(cut(newest[0]['answer'], 190))}</p><span class="btn y">▶ Watch the film</span></div></a>
 <div class="cards four">{''.join(card(x) for x in newest[1:5])}</div></section>

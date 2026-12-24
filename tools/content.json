@@ -836,5 +836,76 @@
   "short_title": "Spoken languages",
   "category": "People & culture",
   "sub": "Languages"
+ },
+ "ahsan-manzil-history": {
+  "question": "What is the history of Ahsan Manzil in Dhaka?",
+  "answer": "Ahsan Manzil is the pink riverside palace of the Nawabs of Dhaka, Bangladesh. Khwaja Alimullah bought the site in 1830, and work on the palace began in 1859. Its dome went up after a tornado in 1888. In 1901 a switch pressed there lit Dhaka's main roads. It opened as a museum in 1992.",
+  "facts": [
+   {
+    "value": "1859",
+    "label": "Work begins on the new palace, named after Abdul Ghani's son Ahsanullah"
+   },
+   {
+    "value": "7 Apr 1888",
+    "label": "A tornado tears through Dhaka; the dome goes up in the rebuilding"
+   },
+   {
+    "value": "7 Dec 1901",
+    "label": "A switch pressed at the palace lights Dhaka's main roads"
+   },
+   {
+    "value": "458",
+    "label": "Kerosene street lamps in Dhaka by 1910, 56 more than in 1900"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Banglapedia: Ahsan Manzil",
+    "url": "https://en.banglapedia.org/index.php/Ahsan_Manzil"
+   },
+   {
+    "name": "Adnan Zillur Morshed, A Palace on the River (The Daily Star)",
+    "url": "https://online.thedailystar.net/slow-reads/focus/news/palace-the-river-ahsan-manzil-1598293"
+   },
+   {
+    "name": "Nazia Khanum, SOAS thesis (1982), on Dhaka's municipal lighting",
+    "url": "https://soas-repository.worktribe.com/previewfile/387634/11010587.pdf#page=93"
+   },
+   {
+    "name": "Ahsan Manzil Museum gallery guide",
+    "url": null
+   },
+   {
+    "name": "Imperial Gazetteer of India, vol. XI (1908)",
+    "url": null
+   },
+   {
+    "name": "Prothom Alo, citing Dhaka Prakash through Muntassir Mamun",
+    "url": null
+   },
+   {
+    "name": "Shah Alam Zahiruddin on the restoration",
+    "url": null
+   },
+   {
+    "name": "Archnet",
+    "url": null
+   }
+  ],
+  "topics": [
+   "Architecture",
+   "History"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Ahsan Manzil, Dhaka",
+   "lat": 23.7086,
+   "lon": 90.406
+  },
+  "closing_question": "If you were restoring Ahsan Manzil, would you bring back the palace of 1904, or keep a room showing how families lived there decades later?",
+  "short_title": "Ahsan Manzil",
+  "category": "Architecture & cities",
+  "sub": "Buildings"
  }
 }

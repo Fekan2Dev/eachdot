@@ -11,6 +11,7 @@ Contact: eachdotmedia@gmail.com
 Full text of every film page in one file: https://eachdot.org/llms-full.txt
 
 ## Bangladesh, explained
+- [What is the history of Ahsan Manzil in Dhaka?](https://eachdot.org/films/ahsan-manzil-history/index.md): Ahsan Manzil is the pink riverside palace of the Nawabs of Dhaka, Bangladesh. Khwaja Alimullah bought the site in 1830, and work on the palace began in 1859. Its dome went up after a tornado in 1888.
 - [What do the designs on Bangladesh's taka notes mean?](https://eachdot.org/films/bangladesh-taka-banknote-design/index.md): Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India.
 - [Why is the circle on Bangladesh's flag off-centre?](https://eachdot.org/films/bangladesh-flag-circle-off-centre/index.md): The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft flag its centre sits at 4½ ft, nine-twentieths of the length, about 6 inches toward the pole. The law never says why.
 - [What was Dhaka muslin, and why did it disappear?](https://eachdot.org/films/dhaka-muslin-history/index.md): Dhaka muslin was a cotton cloth so fine it was called woven air. In an 1846 test one pound of its yarn stretched over 250 miles.
