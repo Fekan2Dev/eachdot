@@ -687,18 +687,25 @@ nav.top .links a{white-space:nowrap}
 @media (max-width:1100px) and (min-width:761px){nav.top .nav-cta[data-random]{display:none}}
 @media (max-width:480px){nav.top .links{gap:12px;font-size:13px}}@media (max-width:380px){nav.top .links{gap:9px;font-size:12.5px}}
 
-/* Coming soon */
-.soon-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px}
-.soon{display:flex;align-items:center;gap:20px;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer;background:var(--night2);border:1px solid var(--rule2);border-radius:18px;padding:14px;transition:border-color .2s}
-.soon:hover{border-color:var(--yellow)}
-.soon-img{flex:none;border-radius:12px;overflow:hidden;background:var(--night3);width:96px;aspect-ratio:9/16}
-.soon.k-film{flex-direction:column;align-items:stretch;gap:14px}
-.soon.k-film .soon-img{width:100%;aspect-ratio:16/9}
-.soon-img img{display:block;width:100%;height:100%;object-fit:cover}
-.soon-t{display:flex;flex-direction:column;gap:8px;min-width:0}
-.soon-t b{font-size:19px;line-height:1.25;font-weight:700;text-wrap:balance}
-.soon-when{font-size:15px;color:var(--line)}
-.soon-when time{font-weight:600}
+/* Release tags and coming-soon cards */
+.tag{position:absolute;top:12px;left:12px;background:var(--yellow);color:var(--night);font:600 13px/1 var(--mono);padding:7px 10px;border-radius:7px}
+/* Tags and view counts are tabs above the picture. They never sit on a thumbnail (user rule). */
+.cards[data-grid]{margin-top:52px;row-gap:64px}
+.cards.four{row-gap:64px}
+.cards.next{margin-top:44px;row-gap:52px}
+.card,.short{position:relative}
+.card>.tag,.short>.tag,.short>.views{position:absolute;top:auto;bottom:100%;left:0;border-radius:7px 7px 0 0;font:600 13px/1 var(--mono);padding:7px 10px;color:var(--night)}
+.short>.tag,.short>.views{bottom:auto;top:-27px}
+.short:hover>.tag,.short:hover>.views{color:var(--night)}
+.shorts{padding-top:28px}
+.card:has(>.tag:not([hidden])) .thumb,.short:has(>.tag:not([hidden]),>.views) .sthumb{border-top-left-radius:0}
+.card>.tag{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.card:hover>.tag{transform:translateY(-4px)}
+.soon-card{appearance:none;border:0;padding:0;margin:0;background:none;color:inherit;font-family:inherit;text-align:left;cursor:pointer;width:100%;justify-content:flex-start}
+.soon-card .thumb,.soon-card .sthumb{display:block;width:100%}
+.soon-card .ct{font-size:18px;line-height:1.32;margin:14px 0 8px;font-weight:700}
+.soon-card:hover .ct{color:var(--yellow)}
+.soon-card .when{font:500 12px/1.4 var(--mono);color:var(--muted)}
 .soon-dlg{border:1px solid var(--rule2);border-radius:20px;background:var(--night2);color:var(--line);padding:0;width:min(440px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;margin:auto}
 .soon-dlg::backdrop{background:rgba(5,8,12,.8)}
 .soon-dlg img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}

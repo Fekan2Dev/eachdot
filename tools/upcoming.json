@@ -1,7 +1,6 @@
 {
- "approved": true,
  "items": [
-  {"kind": "film", "id": "1vcj7ED1TGc", "title": "What Lit Up Beyond Ahsan Manzil?", "blurb": "One switch at Dhaka's pink palace lit the city's main roads in 1901. So why did Dhaka add more oil lamps?", "img": "ahsan-manzil-film.jpg", "at": "2026-12-24T21:45:00+06:00"},
+  {"kind": "short", "id": "mkoKH9Mae80", "title": "The Palace Where Guests Came by Boat", "part": "Part 1 of 3", "blurb": "", "img": "ahsan-manzil-part1.jpg", "at": "2026-12-24T21:30:00+06:00"},
   {"kind": "short", "id": "EmOvwqCxhJg", "title": "A Tornado Changed Dhaka's Pink Palace", "part": "Part 2 of 3", "blurb": "On 7 April 1888 a tornado tore through Dhaka. The dome you see today went up in the rebuilding.", "img": "ahsan-manzil-part2.jpg", "at": "2026-12-25T21:30:00+06:00"},
   {"kind": "short", "id": "V1_Hglr_3mI", "title": "Who Lit Up Dhaka's Streets in 1901?", "part": "Part 3 of 3", "blurb": "A switch at Ahsan Manzil lit Dhaka's main roads. No account we've read says exactly where it was.", "img": "ahsan-manzil-part3.jpg", "at": "2026-12-26T21:30:00+06:00"}
  ]
