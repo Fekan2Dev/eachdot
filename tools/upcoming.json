@@ -2,6 +2,8 @@
  "items": [
   {"kind": "short", "id": "mkoKH9Mae80", "title": "The Palace Where Guests Came by Boat", "part": "Part 1 of 3", "blurb": "", "img": "ahsan-manzil-part1.jpg", "at": "2026-12-24T21:30:00+06:00"},
   {"kind": "short", "id": "EmOvwqCxhJg", "title": "A Tornado Changed Dhaka's Pink Palace", "part": "Part 2 of 3", "blurb": "On 7 April 1888 a tornado tore through Dhaka. The dome you see today went up in the rebuilding.", "img": "ahsan-manzil-part2.jpg", "at": "2026-12-25T21:30:00+06:00"},
-  {"kind": "short", "id": "V1_Hglr_3mI", "title": "Who Lit Up Dhaka's Streets in 1901?", "part": "Part 3 of 3", "blurb": "A switch at Ahsan Manzil lit Dhaka's main roads. No account we've read says exactly where it was.", "img": "ahsan-manzil-part3.jpg", "at": "2026-12-26T21:30:00+06:00"}
+  {"kind": "short", "id": "V1_Hglr_3mI", "title": "Who Lit Up Dhaka's Streets in 1901?", "part": "Part 3 of 3", "blurb": "A switch at Ahsan Manzil lit Dhaka's main roads. No account we've read says exactly where it was.", "img": "ahsan-manzil-part3.jpg", "at": "2026-12-26T21:30:00+06:00"},
+  {"kind": "short", "id": "KTNau1Yb7Lw", "title": "This City Once Kept Up to 300 Elephants", "part": "", "blurb": "Dhaka has an Elephant Road, but where are the elephants? Two hundred years ago, the city kept up to 300 of them.", "img": "elephants-of-dhaka-reel.jpg", "at": "2026-12-27T21:30:00+06:00"},
+  {"kind": "film", "id": "94XyCq2ZqsM", "title": "Why Does Dhaka Have an Elephant Road?", "blurb": "Dhaka has an Elephant Road, an Elephant's Bridge and an Elephant's Lake. So where are the elephants?", "img": "elephants-of-dhaka-film.jpg", "topics": "architecture-cities cities films bangladesh-explained", "at": "2026-12-27T21:45:00+06:00"}
  ]
 }

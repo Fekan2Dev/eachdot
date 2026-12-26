@@ -907,5 +907,80 @@
   "short_title": "Ahsan Manzil",
   "category": "Architecture & cities",
   "sub": "Buildings"
+ },
+ "dhaka-elephant-road-history": {
+  "question": "Why does Dhaka have an Elephant Road?",
+  "answer": "Dhaka, the capital of Bangladesh, once kept elephants in the city. In 1824 a visitor recorded a stud of up to 300. By the 1860s, people in town were complaining about them. The story goes that the elephants were then sent out to graze, and the way they walked became Elephant Road.",
+  "facts": [
+   {
+    "value": "Up to 300",
+    "label": "Elephants kept at Dhaka in 1824, as recorded by Reginald Heber"
+   },
+   {
+    "value": "About 130",
+    "label": "Elephants that arrived in May 1876 from hills 200 miles away"
+   },
+   {
+    "value": "500 horses",
+    "label": "What experienced men in the Mughal Empire valued a good elephant at"
+   },
+   {
+    "value": "About 5 kg",
+    "label": "An elephant's brain, the heaviest of any land animal"
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reginald Heber, Narrative of a Journey, vol. 1 (1824 visit)",
+    "url": "https://archive.org/details/narrativeofjourn01hebe"
+   },
+   {
+    "name": "G. P. Sanderson, Thirteen Years Among the Wild Beasts of India",
+    "url": "https://archive.org/details/thirteenyearsamo029922mbp"
+   },
+   {
+    "name": "C. J. C. Davidson, Diary of Travels and Adventures in Upper India, vol. 2",
+    "url": "https://archive.org/details/india.history.resource.40180"
+   },
+   {
+    "name": "Abul Fazl, Ain-i-Akbari, tr. Blochmann, vol. 1",
+    "url": "https://archive.org/details/india.history.resource.117529"
+   },
+   {
+    "name": "Banglapedia: Kheda",
+    "url": "https://en.banglapedia.org/index.php/Kheda"
+   },
+   {
+    "name": "Dhaka Tribune: Dhaka's storied roads",
+    "url": "https://www.dhakatribune.com/feature/52996/dhaka%E2%80%99s-storied-roads"
+   },
+   {
+    "name": "The Business Standard: Dhaka elephants now exist only in place names",
+    "url": "https://www.tbsnews.net/bangladesh/dhaka-elephants-now-exist-only-place-names-521606"
+   },
+   {
+    "name": "Shoshani et al. (2006), on elephant brains",
+    "url": "https://doi.org/10.1016/j.brainresbull.2006.03.016"
+   },
+   {
+    "name": "Hutchinson et al. (2006), on how elephants move",
+    "url": "https://doi.org/10.1242/jeb.02443"
+   }
+  ],
+  "topics": [
+   "History",
+   "Cities"
+  ],
+  "format": "Film",
+  "series": "bangladesh-explained",
+  "place": {
+   "name": "Elephant Road, Dhaka",
+   "lat": 23.739,
+   "lon": 90.3872
+  },
+  "closing_question": "Which would you rather be stuck behind: a bus, or an elephant?",
+  "short_title": "Elephant Road",
+  "category": "Architecture & cities",
+  "sub": "Cities"
  }
 }
