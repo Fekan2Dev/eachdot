@@ -122,7 +122,9 @@ def fetch_channel(cache):
     try:
         req = urllib.request.Request(CHANNEL + "/about?hl=en", headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en"})
         s = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore")
-        num = lambda k: int(re.sub(r"[^0-9]", "", re.search(r'"' + k + r'":"([0-9,.]+)', s).group(1)))
+        def num(k):   # "28,411 views" or "1.2K subscribers"
+            m = re.search(r'"' + k + r'":"([0-9][0-9,.]*)\s*([KMB]?)', s)
+            return round(float(m.group(1).replace(",", "")) * {"": 1, "K": 1e3, "M": 1e6, "B": 1e9}[m.group(2)])
         cache["_channel"] = {"views": num("viewCountText"), "subs": num("subscriberCountText"), "date": TODAY}
     except Exception as e:
         print("  channel totals not read:", type(e).__name__)
