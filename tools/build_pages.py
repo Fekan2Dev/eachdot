@@ -10,7 +10,7 @@ The site address comes from the CNAME file (https://<domain>/) or else the GitHu
 A film gets a page only once YouTube shows it as public. Page text for each film
 (question, short answer, key facts, sources) lives in tools/content.json.
 """
-import datetime, hashlib, html, json, math, os, re, urllib.request
+import datetime, hashlib, html, json, math, os, re, time, urllib.request
 from urllib.parse import quote
 from pathlib import Path
 
@@ -87,6 +87,19 @@ CACHE = WEB / "tools/yt-cache.json"
 
 
 def fetch(vid, cache):
+    """One video's public details, or None. YouTube sometimes gives one bad answer for a public film,
+    so a film seen as public before is asked again before it is dropped from the site."""
+    for n in range(6 if vid in cache else 1):
+        if n:
+            print("  asking again:", vid)
+            time.sleep(2)
+        info = fetch_once(vid, cache)
+        if info:
+            return info
+    return None
+
+
+def fetch_once(vid, cache):
     if os.environ.get("OFFLINE") and vid in cache:
         return cache[vid]
     req = urllib.request.Request("https://www.youtube.com/watch?v=" + vid + "&hl=en",
