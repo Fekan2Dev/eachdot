@@ -30,19 +30,25 @@
   if (grid) {
     var btns = document.querySelectorAll("[data-filter]");
     function apply(f) {
-      var fb = document.querySelector('[data-filter="' + f + '"]'), par = fb && fb.getAttribute("data-parent");
       btns.forEach(function (b) {
-        var bf = b.getAttribute("data-filter"), bp = b.getAttribute("data-parent");
-        b.classList.toggle("on", bf === f || bf === par);
-        if (bp) b.hidden = f === "all" || (bp !== f && bp !== par);
+        var on = b.getAttribute("data-filter") === f;
+        b.classList.toggle("on", on); b.setAttribute("aria-pressed", String(on));
+        // the chosen genre always shows, even when the longer list is closed
+        if (b.hasAttribute("data-single")) b.hidden = !on;
+        if (b.hasAttribute("data-extra")) b.hidden = !on && !wide;
       });
       cur = f; run();
     }
+    var wide = false, more = document.querySelector("[data-more]");
+    if (more) more.addEventListener("click", function () {
+      wide = !wide; more.setAttribute("aria-expanded", String(wide));
+      more.textContent = wide ? "Fewer genres" : "+ " + more.getAttribute("data-more") + " more genres"; apply(cur);
+    });
     var cur = "all", findIn = document.querySelector("[data-find]"), findN = document.querySelector("[data-find-count]");
     function run() {
       var q = findIn ? findIn.value.trim().toLowerCase() : "", n = 0;
       grid.querySelectorAll("[data-topics]").forEach(function (c) {
-        var ok = (cur === "all" || (" " + c.getAttribute("data-topics") + " ").indexOf(" " + cur + " ") >= 0) && (!q || c.textContent.toLowerCase().indexOf(q) >= 0);
+        var ok = (cur === "all" || (" " + c.getAttribute("data-topics") + " ").indexOf(" " + cur + " ") >= 0) && (!q || (c.textContent + " " + c.getAttribute("data-topics").replace(/-/g, " ")).toLowerCase().indexOf(q) >= 0);
         c.hidden = !ok; if (ok) n++;
       });
       if (findN) findN.textContent = q || cur !== "all" ? n + " found" : "";

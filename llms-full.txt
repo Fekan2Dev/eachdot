@@ -13,6 +13,7 @@ Website: https://eachdot.org/
 Each Dot film: "What Lit Up Beyond Ahsan Manzil?" (7:36, published 2026-12-24, updated 2026-12-24)
 Video: https://www.youtube.com/watch?v=1vcj7ED1TGc
 Page: https://eachdot.org/films/ahsan-manzil-history/
+Genres: Architecture, History, Technology, Engineering, Weather & disasters, Biography, Investigation
 
 ## Short answer
 
@@ -117,6 +118,7 @@ Each Dot (2026). "What is the history of Ahsan Manzil in Dhaka?" https://eachdot
 Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=ujnVVQRCIrY
 Page: https://eachdot.org/films/bangladesh-taka-banknote-design/
+Genres: Money, Design, History, Art, Architecture, Animals, Technology
 
 ## Short answer
 
@@ -214,6 +216,7 @@ Each Dot (2026). "What do the designs on Bangladesh's taka notes mean?" https://
 Each Dot film: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=FoNPA2Exqfk
 Page: https://eachdot.org/films/worst-air-pollution-by-country/
+Genres: Environment, Health, Science, Geography
 
 ## Short answer
 
@@ -262,6 +265,7 @@ Each Dot (2026). "Which countries have the worst air pollution?" https://eachdot
 Each Dot film: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=gIS3s-5TFOk
 Page: https://eachdot.org/films/most-spoken-languages-2026/
+Genres: Language, Population, Education
 
 ## Short answer
 
@@ -321,6 +325,7 @@ Each Dot (2026). "What are the most spoken languages in the world in 2026?" http
 Each Dot film: "When Every Country Became Independent: All 193 UN Members on a Map" (4:06, published 2026-12-16, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=eR63udM9Gx8
 Page: https://eachdot.org/films/when-every-country-became-independent/
+Genres: History, Maps, Geography
 
 ## Short answer
 
@@ -368,6 +373,7 @@ Each Dot (2026). "When did every country in the world become independent?" https
 Each Dot film: "The World's Biggest Religions by Followers, 1900 to 2026 (and 2075 Projections)" (2:16, published 2026-12-15, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=lZInXTFLip0
 Page: https://eachdot.org/films/biggest-religions-1900-2075/
+Genres: Religion, Population, History, Geography
 
 ## Short answer
 
@@ -412,6 +418,7 @@ Each Dot (2026). "What are the biggest religions in the world by followers?" htt
 Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=ZpmHq37WDw4
 Page: https://eachdot.org/films/bangladesh-flag-circle-off-centre/
+Genres: Design, History, Law, Maths, Science, Maps
 
 ## Short answer
 
@@ -486,6 +493,7 @@ Each Dot (2026). "Why is the circle on Bangladesh's flag off-centre?" https://ea
 Each Dot film: "Only One Empire Was Bigger Than the Mongols | Biggest Empires in History" (8:16, published 2026-12-13, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=YfO9fTFVJ1k
 Page: https://eachdot.org/films/biggest-empires-in-history/
+Genres: History, Ancient history, Maps, Geography
 
 ## Short answer
 
@@ -534,6 +542,7 @@ Each Dot (2026). "What was the biggest empire in history?" https://eachdot.org/f
 Each Dot film: "Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024" (1:34, published 2026-12-12, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=AV2bYk91A1A
 Page: https://eachdot.org/films/biggest-clothing-exporters-1980-2024/
+Genres: Trade, Fashion & textiles, Money, History
 
 ## Short answer
 
@@ -578,6 +587,7 @@ Each Dot (2026). "Which countries export the most clothing in the world?" https:
 Each Dot film: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=FjcmJPLBS4U
 Page: https://eachdot.org/films/dhaka-muslin-history/
+Genres: Fashion & textiles, History, Trade, Craft, Plants, Law, Science, Investigation
 
 ## Short answer
 
@@ -654,6 +664,7 @@ Each Dot (2026). "What was Dhaka muslin, and why did it disappear?" https://each
 Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=GlmSFq8MGQA
 Page: https://eachdot.org/films/sundarbans-largest-mangrove-forest/
+Genres: Nature, Animals, Plants, Geography, Weather & disasters, Environment, Science
 
 ## Short answer
 
@@ -738,6 +749,7 @@ Each Dot (2026). "Why does the Sundarbans mangrove forest matter so much?" https
 Each Dot film: "Biggest City in the World, 1950 to 2035: Delhi Passes Tokyo" (1:55, published 2026-12-09, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=FAH1SO4FiFs
 Page: https://eachdot.org/films/biggest-cities-in-the-world-1950-2035/
+Genres: Cities, Population, Geography, History
 
 ## Short answer
 
@@ -783,6 +795,7 @@ Each Dot (2026). "What is the biggest city in the world, from 1950 to 2035?" htt
 Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=VcLXOfdzdKc
 Page: https://eachdot.org/films/paharpur-somapura-mahavihara/
+Genres: Archaeology, History, Ancient history, Architecture, Religion, Art, Geography, Education, Investigation
 
 ## Short answer
 
@@ -864,6 +877,7 @@ Each Dot (2026). "What was hidden inside the hill at Paharpur, Bangladesh?" http
 Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=JQqL1r8LCjA
 Page: https://eachdot.org/films/dhaka-rickshaw-history/
+Genres: Transport, Art, History, Cities, Craft, Engineering, Law
 
 ## Short answer
 
@@ -946,6 +960,7 @@ Each Dot (2026). "How did the rickshaw become Dhaka's signature vehicle?" https:
 Each Dot film: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-24)
 Video: https://www.youtube.com/watch?v=ffpTtFiKHxc
 Page: https://eachdot.org/films/dhaka-city-of-mosques/
+Genres: Religion, Architecture, Cities, Maps, History, Sound
 
 ## Short answer
 
@@ -1023,6 +1038,7 @@ Each Dot (2026). "Why is Dhaka called the City of Mosques?" https://eachdot.org/
 Each Dot film: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=pXHmZOSQNV0
 Page: https://eachdot.org/films/bangladesh-parliament-louis-kahn/
+Genres: Architecture, Design, History, Engineering, Maths, Biography
 
 ## Short answer
 

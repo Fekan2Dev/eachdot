@@ -3,6 +3,7 @@
 Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=ujnVVQRCIrY
 Page: https://eachdot.org/films/bangladesh-taka-banknote-design/
+Genres: Money, Design, History, Art, Architecture, Animals, Technology
 
 ## Short answer
 

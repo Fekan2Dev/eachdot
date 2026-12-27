@@ -9,6 +9,8 @@ Env:  EACHDOT_SITE=http://localhost:8776/  build for a local preview (do not com
 The site address comes from the CNAME file (https://<domain>/) or else the GitHub Pages URL.
 A film gets a page only once YouTube shows it as public. Page text for each film
 (question, short answer, key facts, sources) lives in tools/content.json.
+Every film there needs "genres": all the subjects it covers, main one first. The Films page buttons, the tags on
+each film page and the search all come from that list. A genre gets a button once two films have it.
 """
 import datetime, hashlib, html, json, math, os, re, time, urllib.request
 from urllib.parse import quote
@@ -44,6 +46,7 @@ NEWSLETTER_ACTION = os.environ.get("EACHDOT_NEWSLETTER") or "https://app.kit.com
 COUNTER = os.environ.get("EACHDOT_COUNTER") or "https://eachdot.goatcounter.com/count"
 COUNTER_ORIGIN = " " + COUNTER if COUNTER else ""
 SEARCH_INDEX = "[]"
+GENRE_SLUGS = set()
 SHORTS_BY_FILM = {}
 esc = html.escape
 TODAY = datetime.date.today().isoformat()
@@ -297,12 +300,42 @@ def footer(scripts=""):
 """
 
 
+def genre_slugs(c):
+    """Filter words for a card: its genres, plus the old category names so earlier links (films/#buildings) still work.
+    An old name that is now also a genre is left out, so a genre never shows a film that lacks the tag."""
+    old = [slugify(c["category"]), slugify(c["sub"]), slugify(c["format"]) + "s", c.get("series") or ""]
+    return " ".join([slugify(g) for g in c["genres"]] + [o for o in old if o and o not in GENRE_SLUGS])
+
+
+def genre_tags(b):
+    return '<div class="genres"><span class="mono" id="genres-l">Genres</span><ul aria-labelledby="genres-l">' + "".join(
+        f'<li><a href="{SITE}films/#{slugify(g)}">{esc(g)}</a></li>' for g in b["genres"]) + "</ul></div>"
+
+
+def genre_buttons(cards, first=10):
+    """All, the ten genres with most films, then the rest behind "More genres". A one-film genre has no button of its
+    own; it appears only when someone arrives from that film's tag."""
+    n = {}
+    for c in cards:
+        for g in c["genres"]:
+            n[g] = n.get(g, 0) + 1
+    order = sorted(n, key=lambda g: (-n[g], g))
+    main = [g for g in order if n[g] > 1]
+    out = '<button class="on" data-filter="all" aria-pressed="true">All</button>'
+    for i, g in enumerate(main + [g for g in order if n[g] == 1]):
+        extra = " data-single hidden" if n[g] == 1 else " data-extra hidden" if i >= first else ""
+        out += f'<button data-filter="{slugify(g)}" aria-pressed="false"{extra}>{esc(g)} <span>{n[g]}</span></button>'
+    if len(main) > first:
+        out += f'<button class="more-genres" type="button" data-more="{len(main) - first}" aria-expanded="false">+ {len(main) - first} more genres</button>'
+    return out
+
+
 def card(f, lazy=True, big=False):
     img = f["thumb"] if big else f["thumb_hq"]
-    return f"""<a class="card{' big' if big else ''}" href="{f['url']}" data-topics="{slugify(f['category'])} {slugify(f['sub'])} {slugify(f['format'])}s {f.get('series','')}">
+    return f"""<a class="card{' big' if big else ''}" href="{f['url']}" data-topics="{genre_slugs(f)}">
 <div class="thumb"><img src="{img}" alt="" width="{1280 if big else 480}" height="{720 if big else 270}"{' loading="lazy"' if lazy else ''}>{'<span class="play"><i></i></span>' if big else ''}</div>{tag(f['date'])}
 <h3>{esc(f['question'])}</h3>
-<div class="meta"><span class="t">{esc(f['sub'])}</span><span><time datetime="{f['date'][:10]}">{nice_date(f['date'])}</time></span><span>{mmss(f['secs'])}</span></div></a>"""
+<div class="meta"><span class="t">{esc(f['genres'][0])}</span><span><time datetime="{f['date'][:10]}">{nice_date(f['date'])}</time></span><span>{mmss(f['secs'])}</span></div></a>"""
 
 
 def chip_last(q, words=2):
@@ -397,6 +430,10 @@ def main():
     state_p = WEB / "tools/state.json"
     state = json.loads(state_p.read_text()) if state_p.exists() else {}
 
+    GENRE_SLUGS.update(slugify(g) for c in content.values() for g in c.get("genres", []))
+    for f in films:
+        if f["slug"] in content and not content[f["slug"]].get("genres"):
+            raise SystemExit("no genres in content.json for " + f["slug"])
     built = []
     for f in films:
         info = fetch(f["id"], cache)
@@ -417,12 +454,17 @@ def main():
     for x in shorts:
         x["views"] = (fetch(x["id"], cache) or {}).get("views", 0)
     ups = upcoming(cache)
+    by_id = {f["id"]: content[f["slug"]] for f in films if f["slug"] in content}
+    for x in ups:  # an announced film uses its own genres from content.json
+        if x["id"] in by_id:
+            x["genres"] = by_id[x["id"]]["genres"]
+            x["topics"] = genre_slugs(by_id[x["id"]])
     CHAN = fetch_channel(cache)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
     SHORTS_BY_FILM = {x["film"]: x for x in shorts}
     for i, b in enumerate(built):
         b["n"] = i + 1
-    SEARCH_INDEX = json.dumps([{"q": b["question"], "u": b["url"], "t": b["category"] + " · " + b["sub"], "f": b["format"], "n": b["n"], "k": b["short_title"]} for b in built], ensure_ascii=False).replace("</", "<\\/")
+    SEARCH_INDEX = json.dumps([{"q": b["question"], "u": b["url"], "t": " · ".join(b["genres"]), "f": b["format"], "n": b["n"], "k": b["short_title"]} for b in built], ensure_ascii=False).replace("</", "<\\/")
     newest = list(reversed(built))
 
     def changed(key, text):
@@ -456,7 +498,8 @@ def main():
                  "embedUrl": f"https://www.youtube-nocookie.com/embed/{fid}", "contentUrl": f"https://www.youtube.com/watch?v={fid}",
                  "url": f"https://www.youtube.com/watch?v={fid}", "inLanguage": "en", "isFamilyFriendly": True,
                  "publisher": {"@id": SITE + "#org"}, "creator": {"@id": SITE + "#org"},
-                 "keywords": ", ".join(b["topics"] + [b["short_title"], b["format"]]),
+                 "genre": b["genres"],
+                 "keywords": ", ".join(list(dict.fromkeys(b["genres"] + b["topics"])) + [b["short_title"], b["format"]]),
                  "citation": [{"@type": "CreativeWork", "name": s["name"], **({"url": s["url"]} if s.get("url") else {})} for s in b["sources"]],
                  "transcript": " ".join(t for _, t in cues)}
         if clips:
@@ -489,10 +532,11 @@ def main():
         if b.get("closing_question"):
             q = f'<div class="q"><span class="kicker">Question for you</span><p>{esc(b["closing_question"])}</p><a class="btn" data-external href="https://www.youtube.com/watch?v={fid}" target="_blank" rel="noopener">Answer on YouTube →</a></div>'
         main_html = f"""<main id="main" class="narrow fp" data-film="{b['slug']}">
-<div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / <a href="{SITE}films/#{slugify(b['category'])}">{esc(b['category'])}</a> / <a href="{SITE}films/#{slugify(b['sub'])}">{esc(b['sub'])}</a></div>
+<div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / <a href="{SITE}films/#{slugify(b['genres'][0])}">{esc(b['genres'][0])}</a></div>
 <h1>{esc(b['question'])}</h1>
 <p class="sub">&ldquo;{esc(b['title'])}&rdquo;</p>
 <p class="updated">{mmss(b['secs'])} · {esc(b['format'])} · Published <time datetime="{b['date'][:10]}">{nice_date(b['date'])}</time>{' · Updated <time datetime="' + modified + '">' + nice_date(modified) + '</time>' if modified != b['date'][:10] else ''}</p>
+{genre_tags(b)}
 <div class="answer"><span class="kicker">Short answer</span><p>{esc(b['answer'])}</p></div>
 <div class="video lite" data-yt="{fid}" data-title="{esc(b['title'])}"><img src="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{fid}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 760px" alt="" width="1280" height="720" fetchpriority="high"><a class="lite-play" href="https://www.youtube.com/watch?v={fid}" aria-label="Play the film: {esc(b['title'])}"><i></i></a></div>
 <div class="share-row"><span class="mono">Share</span><button class="pill" type="button" data-share="{url}">Copy link</button><a class="pill" href="https://wa.me/?text={quote(b['question'] + ' ' + url)}">WhatsApp</a><a class="pill" href="https://x.com/intent/post?text={quote(b['question'])}&amp;url={quote(url)}">X</a><a class="pill" href="https://www.facebook.com/sharer/sharer.php?u={quote(url)}">Facebook</a><a class="pill" href="https://www.linkedin.com/sharing/share-offsite/?url={quote(url)}">LinkedIn</a><span class="spacer"></span><a class="yt-out" href="https://www.youtube.com/watch?v={fid}">Watch on YouTube ↗</a></div>
@@ -514,7 +558,7 @@ def main():
         (out / "index.html").write_text(head(f"{b['question']} | Each Dot", cut(b["answer"], 158), url, ld, b["thumb"], "video.other", extra)
                                        + nav("films") + main_html + footer(), encoding="utf-8")
         md = [f"# {b['question']}", "", f"Each Dot film: \"{b['title']}\" ({mmss(b['secs'])}, published {b['date'][:10]}, updated {modified})",
-              f"Video: https://www.youtube.com/watch?v={fid}", f"Page: {url}", "", "## Short answer", "", b["answer"], "", "## Key facts", ""]
+              f"Video: https://www.youtube.com/watch?v={fid}", f"Page: {url}", f"Genres: {', '.join(b['genres'])}", "", "## Short answer", "", b["answer"], "", "## Key facts", ""]
         md += [f"- **{x['value']}**: {x['label']}" for x in b["facts"]]
         if b["chapters"]:
             md += ["", "## Chapters", ""] + [f"- {l} {n}" for _, l, n in b["chapters"]]
@@ -580,7 +624,7 @@ def main():
         name, blurb = SERIES[key]
         dots = "".join(f'<a href="{x["url"]}" data-slug="{x["slug"]}" title="{esc(x["short_title"])}" aria-label="{esc(x["short_title"])}"></a>' for x in items)
         mosaic = "".join(f'<img src="{x["thumb_hq"]}" alt="" loading="lazy" width="480" height="270">' for x in items[-4:])
-        rows = "".join(f'<li><a href="{x["url"]}"><span class="mono">{esc(x["sub"])}</span>{esc(x["question"])}</a></li>' for x in items)
+        rows = "".join(f'<li><a href="{x["url"]}"><span class="mono">{esc(x["genres"][0])}</span>{esc(x["question"])}</a></li>' for x in items)
         return f"""<div class="serie2 reveal" id="{key}"><div class="mosaic" aria-hidden="true">{mosaic}</div><div class="serie2-body">
 <div class="kicker">Series · {len(items)} films</div><h3>{name}</h3><p>{blurb}</p>
 <div class="dots" data-series>{dots}<span data-count>{len(items)} films</span></div>
@@ -595,7 +639,7 @@ def main():
     def first_sentence(t):
         m = re.match(r"(.+?[.!?])(\s|$)", t)
         return m.group(1) if m else t
-    guess_html = "".join(f"""<details class="guess reveal"><summary><span class="kicker">Guess first · {esc(x['sub'])}</span><span class="gq">{esc(x['question'])}</span><span class="tap">Tap to reveal the answer</span></summary>
+    guess_html = "".join(f"""<details class="guess reveal"><summary><span class="kicker">Guess first · {esc(x['genres'][0])}</span><span class="gq">{esc(x['question'])}</span><span class="tap">Tap to reveal the answer</span></summary>
 <div class="ga"><p>{esc(first_sentence(x['answer']))}</p><a href="{x['url']}">Watch the film →</a></div></details>""" for x in guesses)
     _dl = json.loads((WEB / "tools/downloads.json").read_text(encoding="utf-8"))
     dl_home_html = "".join(f'<a class="dlh" href="{SITE}carousels/#{x["key"]}"><img src="{SITE}downloads/{x["cover"]}" alt="" width="480" height="600" loading="lazy"><span>{esc(x["title"])}</span><b>Download free PDF</b></a>' for x in reversed(_dl))
@@ -658,7 +702,7 @@ def main():
 <div class="ticker" aria-label="Numbers from our films"><a class="ticker-all mono" href="{SITE}facts/">All facts →</a><div class="ticker-track">{ticker}{ticker.replace('<a ', '<a aria-hidden="true" tabindex="-1" ')}</div></div>
 <section class="block wrap reveal"><div class="sec-head"><span class="kicker">01 · Latest</span><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
 <a class="feature" href="{newest[0]['url']}"><div class="thumb"><img src="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{newest[0]['id']}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 560px" alt="" width="1280" height="720"><span class="play"><i></i></span></div>
-<div class="feature-t"><div class="kicker">{tag(newest[0]['date'], "new")} {esc(newest[0]['sub'])} · {nice_date(newest[0]['date'])} · {mmss(newest[0]['secs'])}</div><h3>{esc(newest[0]['question'])}</h3><p>{esc(cut(newest[0]['answer'], 190))}</p><span class="btn y">▶ Watch the film</span></div></a>
+<div class="feature-t"><div class="kicker">{tag(newest[0]['date'], "new")} {esc(newest[0]['genres'][0])} · {nice_date(newest[0]['date'])} · {mmss(newest[0]['secs'])}</div><h3>{esc(newest[0]['question'])}</h3><p>{esc(cut(newest[0]['answer'], 190))}</p><span class="btn y">▶ Watch the film</span></div></a>
 <div class="cards four">{soon_films}{''.join(card(x) for x in newest[1:max(1, 5 - n_soon)])}</div></section>
 {lab_html}
 <section class="block wrap"><div class="sec-head reveal"><span class="kicker">03 · Play</span><h2>Guess first, then watch</h2></div><div class="guesses">{guess_html}</div></section>
@@ -689,16 +733,13 @@ def main():
                                     + nav() + home_main + footer(f'\n<script src="{SITE}assets/globe.js?v={ver("globe.js")}" defer></script>'), encoding="utf-8")
 
     # ----- all films -----
-    chips = '<button class="on" data-filter="all">All</button>' + "".join(
-        f'<button data-filter="{slugify(cat)}">{cat} <span>{sum(b["category"] == cat for b in built)}</span></button>' for cat, _ in CATEGORIES if any(b["category"] == cat for b in built))
-    subchips = "".join(f'<button data-filter="{slugify(sb)}" data-parent="{slugify(cat)}" hidden>{sb}</button>' for cat, subs in CATEGORIES for sb in subs if any(b["sub"] == sb for b in built))
+    chips = genre_buttons(built + [x for x in ups if x["kind"] == "film" and x["id"] not in have and x.get("genres")])
     films_main = f"""<main id="main" class="wrap" style="padding-top:44px">
 <div class="crumb"><a href="{SITE}">Each Dot</a> / Films</div>
 <h1 style="font-size:clamp(34px,4.4vw,48px);font-weight:800;margin:14px 0 10px">All films</h1>
-<p class="lead" style="margin:0 0 28px;max-width:720px">{len(built)} films so far, each answering one question. Pick a category, or search.</p>
+<p class="lead" style="margin:0 0 28px;max-width:720px">{len(built)} films so far, each answering one question. Pick a genre, or search.</p>
 <div class="find"><input type="search" placeholder="Search {len(built)} films: flag, empires, Dhaka…" aria-label="Search films" data-find><span class="mono" data-find-count></span></div>
-<div class="filters mono" role="group" aria-label="Filter films by category">{chips}</div>
-<div class="filters sub mono" role="group" aria-label="Filter films by subject">{subchips}</div>
+<div class="filters mono" role="group" aria-label="Filter films by genre">{chips}</div>
 <div class="cards" data-grid>{soon_films}{''.join(card(x) for x in newest)}</div></main>
 """
     films_ld = {"@context": "https://schema.org", "@graph": [org(), website(),

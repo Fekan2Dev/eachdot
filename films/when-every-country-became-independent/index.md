@@ -3,6 +3,7 @@
 Each Dot film: "When Every Country Became Independent: All 193 UN Members on a Map" (4:06, published 2026-12-16, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=eR63udM9Gx8
 Page: https://eachdot.org/films/when-every-country-became-independent/
+Genres: History, Maps, Geography
 
 ## Short answer
 

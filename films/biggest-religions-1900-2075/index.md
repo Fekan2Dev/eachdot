@@ -3,6 +3,7 @@
 Each Dot film: "The World's Biggest Religions by Followers, 1900 to 2026 (and 2075 Projections)" (2:16, published 2026-12-15, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=lZInXTFLip0
 Page: https://eachdot.org/films/biggest-religions-1900-2075/
+Genres: Religion, Population, History, Geography
 
 ## Short answer
 

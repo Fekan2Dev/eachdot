@@ -3,6 +3,7 @@
 Each Dot film: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=FoNPA2Exqfk
 Page: https://eachdot.org/films/worst-air-pollution-by-country/
+Genres: Environment, Health, Science, Geography
 
 ## Short answer
 

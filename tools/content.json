@@ -56,7 +56,15 @@
   "closing_question": null,
   "short_title": "Kahn's parliament",
   "category": "Architecture & cities",
-  "sub": "Buildings"
+  "sub": "Buildings",
+  "genres": [
+   "Architecture",
+   "Design",
+   "History",
+   "Engineering",
+   "Maths",
+   "Biography"
+  ]
  },
  "dhaka-city-of-mosques": {
   "question": "Why is Dhaka called the City of Mosques?",
@@ -119,7 +127,15 @@
   "closing_question": "How many mosques can you hear from your home?",
   "short_title": "City of Mosques",
   "category": "Architecture & cities",
-  "sub": "Cities"
+  "sub": "Cities",
+  "genres": [
+   "Religion",
+   "Architecture",
+   "Cities",
+   "Maps",
+   "History",
+   "Sound"
+  ]
  },
  "paharpur-somapura-mahavihara": {
   "question": "What was hidden inside the hill at Paharpur, Bangladesh?",
@@ -178,7 +194,18 @@
   "closing_question": "Which one crowned Paharpur: the dome, the tower or the five spires?",
   "short_title": "Paharpur monastery",
   "category": "History",
-  "sub": "Archaeology"
+  "sub": "Archaeology",
+  "genres": [
+   "Archaeology",
+   "History",
+   "Ancient history",
+   "Architecture",
+   "Religion",
+   "Art",
+   "Geography",
+   "Education",
+   "Investigation"
+  ]
  },
  "sundarbans-largest-mangrove-forest": {
   "question": "Why does the Sundarbans mangrove forest matter so much?",
@@ -248,7 +275,16 @@
   "closing_question": "To stop deadly cyclones, should coasts bet on concrete seawalls or living mangrove forests?",
   "short_title": "Sundarbans mangroves",
   "category": "Nature",
-  "sub": "Forests & rivers"
+  "sub": "Forests & rivers",
+  "genres": [
+   "Nature",
+   "Animals",
+   "Plants",
+   "Geography",
+   "Weather & disasters",
+   "Environment",
+   "Science"
+  ]
  },
  "dhaka-muslin-history": {
   "question": "What was Dhaka muslin, and why did it disappear?",
@@ -306,7 +342,17 @@
   "closing_question": "Should Dhaka muslin come back as a rare museum-grade luxury, or be adapted so everyday weavers and buyers can keep it alive?",
   "short_title": "Dhaka muslin",
   "category": "History",
-  "sub": "Craft & trade"
+  "sub": "Craft & trade",
+  "genres": [
+   "Fashion & textiles",
+   "History",
+   "Trade",
+   "Craft",
+   "Plants",
+   "Law",
+   "Science",
+   "Investigation"
+  ]
  },
  "dhaka-rickshaw-history": {
   "question": "How did the rickshaw become Dhaka's signature vehicle?",
@@ -369,7 +415,16 @@
   "closing_question": "Pedal rickshaw or the battery 'Banglar Tesla': which one do you ride?",
   "short_title": "Dhaka rickshaw",
   "category": "Architecture & cities",
-  "sub": "Transport"
+  "sub": "Transport",
+  "genres": [
+   "Transport",
+   "Art",
+   "History",
+   "Cities",
+   "Craft",
+   "Engineering",
+   "Law"
+  ]
  },
  "bangladesh-flag-circle-off-centre": {
   "question": "Why is the circle on Bangladesh's flag off-centre?",
@@ -439,7 +494,15 @@
   "closing_question": "Which is the better flag: the 1971 flag with the map, or today's simple circle?",
   "short_title": "Flag circle",
   "category": "Design & money",
-  "sub": "Flags"
+  "sub": "Flags",
+  "genres": [
+   "Design",
+   "History",
+   "Law",
+   "Maths",
+   "Science",
+   "Maps"
+  ]
  },
  "bangladesh-taka-banknote-design": {
   "question": "What do the designs on Bangladesh's taka notes mean?",
@@ -501,7 +564,16 @@
   "closing_question": "Which taka note was the most beautiful Bangladesh ever made, and why?",
   "short_title": "Taka design",
   "category": "Design & money",
-  "sub": "Money"
+  "sub": "Money",
+  "genres": [
+   "Money",
+   "Design",
+   "History",
+   "Art",
+   "Architecture",
+   "Animals",
+   "Technology"
+  ]
  },
  "biggest-cities-in-the-world-1950-2035": {
   "question": "What is the biggest city in the world, from 1950 to 2035?",
@@ -548,7 +620,13 @@
   "closing_question": "Which count do you trust: each city's own borders, or the satellite map?",
   "short_title": "Biggest cities",
   "category": "Architecture & cities",
-  "sub": "Cities"
+  "sub": "Cities",
+  "genres": [
+   "Cities",
+   "Population",
+   "Geography",
+   "History"
+  ]
  },
  "biggest-clothing-exporters-1980-2024": {
   "question": "Which countries export the most clothing in the world?",
@@ -594,7 +672,13 @@
   "closing_question": "Who will be No. 2 in 2030: Bangladesh or Vietnam?",
   "short_title": "Clothing exporters",
   "category": "Design & money",
-  "sub": "Trade"
+  "sub": "Trade",
+  "genres": [
+   "Trade",
+   "Fashion & textiles",
+   "Money",
+   "History"
+  ]
  },
  "biggest-empires-in-history": {
   "question": "What was the biggest empire in history?",
@@ -641,7 +725,13 @@
   "closing_question": "Which was the greater empire: Britain or the Mongols?",
   "short_title": "Biggest empires",
   "category": "History",
-  "sub": "Empires"
+  "sub": "Empires",
+  "genres": [
+   "History",
+   "Ancient history",
+   "Maps",
+   "Geography"
+  ]
  },
  "worst-air-pollution-by-country": {
   "question": "Which countries have the worst air pollution?",
@@ -692,7 +782,13 @@
   "closing_question": "Should desert dust count in an air-pollution ranking: yes or no?",
   "short_title": "Worst air",
   "category": "Nature",
-  "sub": "Air & health"
+  "sub": "Air & health",
+  "genres": [
+   "Environment",
+   "Health",
+   "Science",
+   "Geography"
+  ]
  },
  "biggest-religions-1900-2075": {
   "question": "What are the biggest religions in the world by followers?",
@@ -742,7 +838,13 @@
   "closing_question": "What is the biggest religion where you live, and what share of people does it have?",
   "short_title": "Biggest religions",
   "category": "People & culture",
-  "sub": "Religion"
+  "sub": "Religion",
+  "genres": [
+   "Religion",
+   "Population",
+   "History",
+   "Geography"
+  ]
  },
  "when-every-country-became-independent": {
   "question": "When did every country in the world become independent?",
@@ -789,7 +891,12 @@
   "closing_question": "When did your country become independent, and which date does it celebrate?",
   "short_title": "Independence years",
   "category": "History",
-  "sub": "Nations"
+  "sub": "Nations",
+  "genres": [
+   "History",
+   "Maps",
+   "Geography"
+  ]
  },
  "most-spoken-languages-2026": {
   "question": "What are the most spoken languages in the world in 2026?",
@@ -835,7 +942,12 @@
   "closing_question": "Which language did you grow up with, and which did you learn?",
   "short_title": "Spoken languages",
   "category": "People & culture",
-  "sub": "Languages"
+  "sub": "Languages",
+  "genres": [
+   "Language",
+   "Population",
+   "Education"
+  ]
  },
  "ahsan-manzil-history": {
   "question": "What is the history of Ahsan Manzil in Dhaka?",
@@ -906,7 +1018,16 @@
   "closing_question": "If you were restoring Ahsan Manzil, would you bring back the palace of 1904, or keep a room showing how families lived there decades later?",
   "short_title": "Ahsan Manzil",
   "category": "Architecture & cities",
-  "sub": "Buildings"
+  "sub": "Buildings",
+  "genres": [
+   "Architecture",
+   "History",
+   "Technology",
+   "Engineering",
+   "Weather & disasters",
+   "Biography",
+   "Investigation"
+  ]
  },
  "dhaka-elephant-road-history": {
   "question": "Why does Dhaka have an Elephant Road?",
@@ -981,6 +1102,14 @@
   "closing_question": "Which would you rather be stuck behind: a bus, or an elephant?",
   "short_title": "Elephant Road",
   "category": "Architecture & cities",
-  "sub": "Cities"
+  "sub": "Cities",
+  "genres": [
+   "Animals",
+   "History",
+   "Language",
+   "Cities",
+   "Transport",
+   "Science"
+  ]
  }
 }

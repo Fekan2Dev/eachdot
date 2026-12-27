@@ -3,6 +3,7 @@
 Each Dot film: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-22)
 Video: https://www.youtube.com/watch?v=gIS3s-5TFOk
 Page: https://eachdot.org/films/most-spoken-languages-2026/
+Genres: Language, Population, Education
 
 ## Short answer
 

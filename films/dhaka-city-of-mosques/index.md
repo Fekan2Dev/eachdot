@@ -3,6 +3,7 @@
 Each Dot film: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-24)
 Video: https://www.youtube.com/watch?v=ffpTtFiKHxc
 Page: https://eachdot.org/films/dhaka-city-of-mosques/
+Genres: Religion, Architecture, Cities, Maps, History, Sound
 
 ## Short answer
 
