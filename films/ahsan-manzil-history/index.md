@@ -1,6 +1,6 @@
 # What is the history of Ahsan Manzil in Dhaka?
 
-Each Dot film: "What Lit Up Beyond Ahsan Manzil?" (7:36, published 2026-12-24, updated 2026-12-24)
+Each Dot film: "What Lit Up Beyond Ahsan Manzil?" (7:36, published 2026-12-24, updated 2026-12-27)
 Video: https://www.youtube.com/watch?v=1vcj7ED1TGc
 Page: https://eachdot.org/films/ahsan-manzil-history/
 Genres: Architecture, History, Technology, Engineering, Weather & disasters, Biography, Investigation

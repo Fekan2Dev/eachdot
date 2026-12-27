@@ -461,7 +461,7 @@ def main():
             x["topics"] = genre_slugs(by_id[x["id"]])
     CHAN = fetch_channel(cache)
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1))
-    SHORTS_BY_FILM = {x["film"]: x for x in shorts}
+    SHORTS_BY_FILM = {x["film"]: x for x in reversed(shorts)}  # first listed wins: Part 1
     for i, b in enumerate(built):
         b["n"] = i + 1
     SEARCH_INDEX = json.dumps([{"q": b["question"], "u": b["url"], "t": " · ".join(b["genres"]), "f": b["format"], "n": b["n"], "k": b["short_title"]} for b in built], ensure_ascii=False).replace("</", "<\\/")
@@ -523,7 +523,7 @@ def main():
         cite = f'Each Dot ({b["date"][:4]}). &ldquo;{esc(b["question"])}&rdquo; {url}'
         sh = SHORTS_BY_FILM.get(b["slug"])
         short_html = (f'<a class="short-link" href="https://www.youtube.com/shorts/{sh["id"]}"><img src="https://i.ytimg.com/vi/{sh["id"]}/hqdefault.jpg" alt="" width="64" height="114" loading="lazy">'
-                      f'<span><span class="kicker">In a hurry?</span><b>Watch the 1-minute Short</b><span class="muted">{esc(sh["title"])}</span></span><span class="arrow">→</span></a>') if sh else ""
+                      f'<span><span class="kicker">In a hurry?</span><b>Watch the Short</b><span class="muted">{esc(sh["title"])}</span></span><span class="arrow">→</span></a>') if sh else ""
         where = ""
         if b.get("place"):
             pl = b["place"]
