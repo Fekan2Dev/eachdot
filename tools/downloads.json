@@ -118,5 +118,20 @@
    "taka-3.jpg",
    "taka-4.jpg"
   ]
+ },
+ {
+  "key": "ahsan-manzil",
+  "title": "A tornado gave this palace its dome",
+  "film": "ahsan-manzil-history",
+  "pdf": "Ahsan-Manzil-Five-Things-To-Find.pdf",
+  "pages": 10,
+  "mb": 7.9,
+  "cover": "ahsan-manzil-cover.jpg",
+  "previews": [
+   "ahsan-manzil-1.jpg",
+   "ahsan-manzil-2.jpg",
+   "ahsan-manzil-3.jpg",
+   "ahsan-manzil-4.jpg"
+  ]
  }
 ]
