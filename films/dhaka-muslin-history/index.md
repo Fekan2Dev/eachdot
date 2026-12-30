@@ -1,6 +1,6 @@
 # What was Dhaka muslin, and why did it disappear?
 
-Each Dot film: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-22)
+Each Dot film: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=FjcmJPLBS4U
 Page: https://eachdot.org/films/dhaka-muslin-history/
 Genres: Fashion & textiles, History, Trade, Craft, Plants, Law, Science, Investigation
@@ -15,6 +15,24 @@ Dhaka muslin was a cotton cloth so fine it was called woven air. In an 1846 test
 - **800–1,200**: Yarn count of Dhaka muslin, against 40 to 80 in shirts today
 - **1817**: The year Dhaka's muslin exports stopped completely
 - **2020**: Dhakai Muslin recognised as a Geographical Indication
+
+## Quick answers
+
+### Why was Dhaka muslin so fine?
+
+It was spun from Phuti Karpas, a cotton that grew only along local rivers, before dawn and at dusk when the air was damp enough to keep the thread from snapping. Its yarn count reached 800 to 1,200, against 40 to 80 in shirts today.
+
+### Were weavers' thumbs cut off?
+
+That is an online myth. The records point to trade law: the Calico Acts of 1700 and 1721, then British duties of 37 to 44% on muslin after 1813.
+
+### Is Dhaka muslin still made?
+
+It is being revived. In 2014 researchers matched wild river cotton to museum samples by DNA and brought back 300 to 500 count hand spinning. One piece still takes months.
+
+### What is the difference between muslin and Jamdani?
+
+Jamdani is the patterned weaving that survived near Dhaka and joined UNESCO's heritage list in 2013. Plain Dhaka muslin was lost in the 1800s.
 
 ## Chapters
 

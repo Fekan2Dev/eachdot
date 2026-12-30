@@ -1,0 +1,2065 @@
+city,country,year,population_thousands,type
+Buenos Aires,Argentina,1950,5166,estimate
+Buenos Aires,Argentina,1951,5307,estimate
+Buenos Aires,Argentina,1952,5452,estimate
+Buenos Aires,Argentina,1953,5601,estimate
+Buenos Aires,Argentina,1954,5753,estimate
+Buenos Aires,Argentina,1955,5910,estimate
+Buenos Aires,Argentina,1956,6072,estimate
+Buenos Aires,Argentina,1957,6237,estimate
+Buenos Aires,Argentina,1958,6407,estimate
+Buenos Aires,Argentina,1959,6582,estimate
+Buenos Aires,Argentina,1960,6762,estimate
+Buenos Aires,Argentina,1961,6919,estimate
+Buenos Aires,Argentina,1962,7071,estimate
+Buenos Aires,Argentina,1963,7227,estimate
+Buenos Aires,Argentina,1964,7386,estimate
+Buenos Aires,Argentina,1965,7549,estimate
+Buenos Aires,Argentina,1966,7715,estimate
+Buenos Aires,Argentina,1967,7884,estimate
+Buenos Aires,Argentina,1968,8058,estimate
+Buenos Aires,Argentina,1969,8235,estimate
+Buenos Aires,Argentina,1970,8416,estimate
+Buenos Aires,Argentina,1971,8566,estimate
+Buenos Aires,Argentina,1972,8707,estimate
+Buenos Aires,Argentina,1973,8850,estimate
+Buenos Aires,Argentina,1974,8995,estimate
+Buenos Aires,Argentina,1975,9143,estimate
+Buenos Aires,Argentina,1976,9294,estimate
+Buenos Aires,Argentina,1977,9446,estimate
+Buenos Aires,Argentina,1978,9601,estimate
+Buenos Aires,Argentina,1979,9759,estimate
+Buenos Aires,Argentina,1980,9920,estimate
+Buenos Aires,Argentina,1981,10049,estimate
+Buenos Aires,Argentina,1982,10166,estimate
+Buenos Aires,Argentina,1983,10284,estimate
+Buenos Aires,Argentina,1984,10403,estimate
+Buenos Aires,Argentina,1985,10523,estimate
+Buenos Aires,Argentina,1986,10645,estimate
+Buenos Aires,Argentina,1987,10769,estimate
+Buenos Aires,Argentina,1988,10894,estimate
+Buenos Aires,Argentina,1989,11020,estimate
+Buenos Aires,Argentina,1990,11148,estimate
+Buenos Aires,Argentina,1991,11277,estimate
+Buenos Aires,Argentina,1992,11407,estimate
+Buenos Aires,Argentina,1993,11539,estimate
+Buenos Aires,Argentina,1994,11672,estimate
+Buenos Aires,Argentina,1995,11806,estimate
+Buenos Aires,Argentina,1996,11943,estimate
+Buenos Aires,Argentina,1997,12081,estimate
+Buenos Aires,Argentina,1998,12220,estimate
+Buenos Aires,Argentina,1999,12361,estimate
+Buenos Aires,Argentina,2000,12504,estimate
+Buenos Aires,Argentina,2001,12648,estimate
+Buenos Aires,Argentina,2002,12808,estimate
+Buenos Aires,Argentina,2003,12980,estimate
+Buenos Aires,Argentina,2004,13154,estimate
+Buenos Aires,Argentina,2005,13330,estimate
+Buenos Aires,Argentina,2006,13508,estimate
+Buenos Aires,Argentina,2007,13689,estimate
+Buenos Aires,Argentina,2008,13872,estimate
+Buenos Aires,Argentina,2009,14058,estimate
+Buenos Aires,Argentina,2010,14246,estimate
+Buenos Aires,Argentina,2011,14364,estimate
+Buenos Aires,Argentina,2012,14449,estimate
+Buenos Aires,Argentina,2013,14534,estimate
+Buenos Aires,Argentina,2014,14620,estimate
+Buenos Aires,Argentina,2015,14706,estimate
+Buenos Aires,Argentina,2016,14792,estimate
+Buenos Aires,Argentina,2017,14879,estimate
+Buenos Aires,Argentina,2018,14967,estimate
+Buenos Aires,Argentina,2019,15057,projection
+Buenos Aires,Argentina,2020,15154,projection
+Buenos Aires,Argentina,2021,15258,projection
+Buenos Aires,Argentina,2022,15370,projection
+Buenos Aires,Argentina,2023,15490,projection
+Buenos Aires,Argentina,2024,15618,projection
+Buenos Aires,Argentina,2025,15752,projection
+Buenos Aires,Argentina,2026,15891,projection
+Buenos Aires,Argentina,2027,16032,projection
+Buenos Aires,Argentina,2028,16174,projection
+Buenos Aires,Argentina,2029,16316,projection
+Buenos Aires,Argentina,2030,16456,projection
+Buenos Aires,Argentina,2031,16594,projection
+Buenos Aires,Argentina,2032,16730,projection
+Buenos Aires,Argentina,2033,16865,projection
+Buenos Aires,Argentina,2034,16997,projection
+Buenos Aires,Argentina,2035,17128,projection
+Dhaka,Bangladesh,1950,336,estimate
+Dhaka,Bangladesh,1951,344,estimate
+Dhaka,Bangladesh,1952,359,estimate
+Dhaka,Bangladesh,1953,375,estimate
+Dhaka,Bangladesh,1954,392,estimate
+Dhaka,Bangladesh,1955,409,estimate
+Dhaka,Bangladesh,1956,427,estimate
+Dhaka,Bangladesh,1957,446,estimate
+Dhaka,Bangladesh,1958,466,estimate
+Dhaka,Bangladesh,1959,486,estimate
+Dhaka,Bangladesh,1960,508,estimate
+Dhaka,Bangladesh,1961,544,estimate
+Dhaka,Bangladesh,1962,603,estimate
+Dhaka,Bangladesh,1963,668,estimate
+Dhaka,Bangladesh,1964,741,estimate
+Dhaka,Bangladesh,1965,821,estimate
+Dhaka,Bangladesh,1966,910,estimate
+Dhaka,Bangladesh,1967,1009,estimate
+Dhaka,Bangladesh,1968,1118,estimate
+Dhaka,Bangladesh,1969,1239,estimate
+Dhaka,Bangladesh,1970,1374,estimate
+Dhaka,Bangladesh,1971,1523,estimate
+Dhaka,Bangladesh,1972,1688,estimate
+Dhaka,Bangladesh,1973,1871,estimate
+Dhaka,Bangladesh,1974,2056,estimate
+Dhaka,Bangladesh,1975,2221,estimate
+Dhaka,Bangladesh,1976,2399,estimate
+Dhaka,Bangladesh,1977,2591,estimate
+Dhaka,Bangladesh,1978,2799,estimate
+Dhaka,Bangladesh,1979,3023,estimate
+Dhaka,Bangladesh,1980,3266,estimate
+Dhaka,Bangladesh,1981,3519,estimate
+Dhaka,Bangladesh,1982,3775,estimate
+Dhaka,Bangladesh,1983,4050,estimate
+Dhaka,Bangladesh,1984,4345,estimate
+Dhaka,Bangladesh,1985,4660,estimate
+Dhaka,Bangladesh,1986,4999,estimate
+Dhaka,Bangladesh,1987,5363,estimate
+Dhaka,Bangladesh,1988,5754,estimate
+Dhaka,Bangladesh,1989,6172,estimate
+Dhaka,Bangladesh,1990,6621,estimate
+Dhaka,Bangladesh,1991,7041,estimate
+Dhaka,Bangladesh,1992,7344,estimate
+Dhaka,Bangladesh,1993,7660,estimate
+Dhaka,Bangladesh,1994,7989,estimate
+Dhaka,Bangladesh,1995,8332,estimate
+Dhaka,Bangladesh,1996,8691,estimate
+Dhaka,Bangladesh,1997,9064,estimate
+Dhaka,Bangladesh,1998,9454,estimate
+Dhaka,Bangladesh,1999,9860,estimate
+Dhaka,Bangladesh,2000,10285,estimate
+Dhaka,Bangladesh,2001,10696,estimate
+Dhaka,Bangladesh,2002,11083,estimate
+Dhaka,Bangladesh,2003,11484,estimate
+Dhaka,Bangladesh,2004,11901,estimate
+Dhaka,Bangladesh,2005,12331,estimate
+Dhaka,Bangladesh,2006,12777,estimate
+Dhaka,Bangladesh,2007,13240,estimate
+Dhaka,Bangladesh,2008,13720,estimate
+Dhaka,Bangladesh,2009,14216,estimate
+Dhaka,Bangladesh,2010,14731,estimate
+Dhaka,Bangladesh,2011,15264,estimate
+Dhaka,Bangladesh,2012,15816,estimate
+Dhaka,Bangladesh,2013,16389,estimate
+Dhaka,Bangladesh,2014,16982,estimate
+Dhaka,Bangladesh,2015,17597,estimate
+Dhaka,Bangladesh,2016,18234,estimate
+Dhaka,Bangladesh,2017,18894,estimate
+Dhaka,Bangladesh,2018,19578,estimate
+Dhaka,Bangladesh,2019,20284,projection
+Dhaka,Bangladesh,2020,21006,projection
+Dhaka,Bangladesh,2021,21741,projection
+Dhaka,Bangladesh,2022,22478,projection
+Dhaka,Bangladesh,2023,23210,projection
+Dhaka,Bangladesh,2024,23936,projection
+Dhaka,Bangladesh,2025,24653,projection
+Dhaka,Bangladesh,2026,25359,projection
+Dhaka,Bangladesh,2027,26054,projection
+Dhaka,Bangladesh,2028,26738,projection
+Dhaka,Bangladesh,2029,27412,projection
+Dhaka,Bangladesh,2030,28076,projection
+Dhaka,Bangladesh,2031,28730,projection
+Dhaka,Bangladesh,2032,29373,projection
+Dhaka,Bangladesh,2033,30006,projection
+Dhaka,Bangladesh,2034,30627,projection
+Dhaka,Bangladesh,2035,31234,projection
+Rio de Janeiro,Brazil,1950,3026,estimate
+Rio de Janeiro,Brazil,1951,3148,estimate
+Rio de Janeiro,Brazil,1952,3275,estimate
+Rio de Janeiro,Brazil,1953,3407,estimate
+Rio de Janeiro,Brazil,1954,3544,estimate
+Rio de Janeiro,Brazil,1955,3687,estimate
+Rio de Janeiro,Brazil,1956,3836,estimate
+Rio de Janeiro,Brazil,1957,3991,estimate
+Rio de Janeiro,Brazil,1958,4151,estimate
+Rio de Janeiro,Brazil,1959,4319,estimate
+Rio de Janeiro,Brazil,1960,4493,estimate
+Rio de Janeiro,Brazil,1961,4681,estimate
+Rio de Janeiro,Brazil,1962,4879,estimate
+Rio de Janeiro,Brazil,1963,5084,estimate
+Rio de Janeiro,Brazil,1964,5299,estimate
+Rio de Janeiro,Brazil,1965,5523,estimate
+Rio de Janeiro,Brazil,1966,5756,estimate
+Rio de Janeiro,Brazil,1967,5999,estimate
+Rio de Janeiro,Brazil,1968,6252,estimate
+Rio de Janeiro,Brazil,1969,6516,estimate
+Rio de Janeiro,Brazil,1970,6791,estimate
+Rio de Janeiro,Brazil,1971,6984,estimate
+Rio de Janeiro,Brazil,1972,7165,estimate
+Rio de Janeiro,Brazil,1973,7349,estimate
+Rio de Janeiro,Brazil,1974,7539,estimate
+Rio de Janeiro,Brazil,1975,7733,estimate
+Rio de Janeiro,Brazil,1976,7933,estimate
+Rio de Janeiro,Brazil,1977,8138,estimate
+Rio de Janeiro,Brazil,1978,8347,estimate
+Rio de Janeiro,Brazil,1979,8563,estimate
+Rio de Janeiro,Brazil,1980,8784,estimate
+Rio de Janeiro,Brazil,1981,8893,estimate
+Rio de Janeiro,Brazil,1982,8979,estimate
+Rio de Janeiro,Brazil,1983,9065,estimate
+Rio de Janeiro,Brazil,1984,9153,estimate
+Rio de Janeiro,Brazil,1985,9242,estimate
+Rio de Janeiro,Brazil,1986,9331,estimate
+Rio de Janeiro,Brazil,1987,9421,estimate
+Rio de Janeiro,Brazil,1988,9513,estimate
+Rio de Janeiro,Brazil,1989,9605,estimate
+Rio de Janeiro,Brazil,1990,9697,estimate
+Rio de Janeiro,Brazil,1991,9791,estimate
+Rio de Janeiro,Brazil,1992,9940,estimate
+Rio de Janeiro,Brazil,1993,10101,estimate
+Rio de Janeiro,Brazil,1994,10265,estimate
+Rio de Janeiro,Brazil,1995,10432,estimate
+Rio de Janeiro,Brazil,1996,10601,estimate
+Rio de Janeiro,Brazil,1997,10773,estimate
+Rio de Janeiro,Brazil,1998,10948,estimate
+Rio de Janeiro,Brazil,1999,11126,estimate
+Rio de Janeiro,Brazil,2000,11307,estimate
+Rio de Janeiro,Brazil,2001,11415,estimate
+Rio de Janeiro,Brazil,2002,11518,estimate
+Rio de Janeiro,Brazil,2003,11622,estimate
+Rio de Janeiro,Brazil,2004,11726,estimate
+Rio de Janeiro,Brazil,2005,11832,estimate
+Rio de Janeiro,Brazil,2006,11938,estimate
+Rio de Janeiro,Brazil,2007,12046,estimate
+Rio de Janeiro,Brazil,2008,12154,estimate
+Rio de Janeiro,Brazil,2009,12264,estimate
+Rio de Janeiro,Brazil,2010,12374,estimate
+Rio de Janeiro,Brazil,2011,12485,estimate
+Rio de Janeiro,Brazil,2012,12598,estimate
+Rio de Janeiro,Brazil,2013,12711,estimate
+Rio de Janeiro,Brazil,2014,12825,estimate
+Rio de Janeiro,Brazil,2015,12941,estimate
+Rio de Janeiro,Brazil,2016,13057,estimate
+Rio de Janeiro,Brazil,2017,13175,estimate
+Rio de Janeiro,Brazil,2018,13293,estimate
+Rio de Janeiro,Brazil,2019,13374,projection
+Rio de Janeiro,Brazil,2020,13458,projection
+Rio de Janeiro,Brazil,2021,13544,projection
+Rio de Janeiro,Brazil,2022,13634,projection
+Rio de Janeiro,Brazil,2023,13728,projection
+Rio de Janeiro,Brazil,2024,13824,projection
+Rio de Janeiro,Brazil,2025,13923,projection
+Rio de Janeiro,Brazil,2026,14023,projection
+Rio de Janeiro,Brazil,2027,14123,projection
+Rio de Janeiro,Brazil,2028,14221,projection
+Rio de Janeiro,Brazil,2029,14316,projection
+Rio de Janeiro,Brazil,2030,14408,projection
+Rio de Janeiro,Brazil,2031,14497,projection
+Rio de Janeiro,Brazil,2032,14581,projection
+Rio de Janeiro,Brazil,2033,14662,projection
+Rio de Janeiro,Brazil,2034,14738,projection
+Rio de Janeiro,Brazil,2035,14810,projection
+São Paulo,Brazil,1950,2334,estimate
+São Paulo,Brazil,1951,2461,estimate
+São Paulo,Brazil,1952,2596,estimate
+São Paulo,Brazil,1953,2737,estimate
+São Paulo,Brazil,1954,2886,estimate
+São Paulo,Brazil,1955,3044,estimate
+São Paulo,Brazil,1956,3210,estimate
+São Paulo,Brazil,1957,3385,estimate
+São Paulo,Brazil,1958,3570,estimate
+São Paulo,Brazil,1959,3764,estimate
+São Paulo,Brazil,1960,3970,estimate
+São Paulo,Brazil,1961,4229,estimate
+São Paulo,Brazil,1962,4515,estimate
+São Paulo,Brazil,1963,4820,estimate
+São Paulo,Brazil,1964,5147,estimate
+São Paulo,Brazil,1965,5494,estimate
+São Paulo,Brazil,1966,5866,estimate
+São Paulo,Brazil,1967,6262,estimate
+São Paulo,Brazil,1968,6686,estimate
+São Paulo,Brazil,1969,7138,estimate
+São Paulo,Brazil,1970,7620,estimate
+São Paulo,Brazil,1971,8004,estimate
+São Paulo,Brazil,1972,8380,estimate
+São Paulo,Brazil,1973,8772,estimate
+São Paulo,Brazil,1974,9184,estimate
+São Paulo,Brazil,1975,9614,estimate
+São Paulo,Brazil,1976,10065,estimate
+São Paulo,Brazil,1977,10536,estimate
+São Paulo,Brazil,1978,11030,estimate
+São Paulo,Brazil,1979,11547,estimate
+São Paulo,Brazil,1980,12089,estimate
+São Paulo,Brazil,1981,12384,estimate
+São Paulo,Brazil,1982,12629,estimate
+São Paulo,Brazil,1983,12879,estimate
+São Paulo,Brazil,1984,13135,estimate
+São Paulo,Brazil,1985,13395,estimate
+São Paulo,Brazil,1986,13660,estimate
+São Paulo,Brazil,1987,13931,estimate
+São Paulo,Brazil,1988,14208,estimate
+São Paulo,Brazil,1989,14489,estimate
+São Paulo,Brazil,1990,14776,estimate
+São Paulo,Brazil,1991,15069,estimate
+São Paulo,Brazil,1992,15288,estimate
+São Paulo,Brazil,1993,15494,estimate
+São Paulo,Brazil,1994,15702,estimate
+São Paulo,Brazil,1995,15913,estimate
+São Paulo,Brazil,1996,16128,estimate
+São Paulo,Brazil,1997,16345,estimate
+São Paulo,Brazil,1998,16565,estimate
+São Paulo,Brazil,1999,16788,estimate
+São Paulo,Brazil,2000,17014,estimate
+São Paulo,Brazil,2001,17260,estimate
+São Paulo,Brazil,2002,17512,estimate
+São Paulo,Brazil,2003,17767,estimate
+São Paulo,Brazil,2004,18026,estimate
+São Paulo,Brazil,2005,18288,estimate
+São Paulo,Brazil,2006,18555,estimate
+São Paulo,Brazil,2007,18825,estimate
+São Paulo,Brazil,2008,19100,estimate
+São Paulo,Brazil,2009,19377,estimate
+São Paulo,Brazil,2010,19660,estimate
+São Paulo,Brazil,2011,19902,estimate
+São Paulo,Brazil,2012,20143,estimate
+São Paulo,Brazil,2013,20387,estimate
+São Paulo,Brazil,2014,20633,estimate
+São Paulo,Brazil,2015,20883,estimate
+São Paulo,Brazil,2016,21136,estimate
+São Paulo,Brazil,2017,21392,estimate
+São Paulo,Brazil,2018,21650,estimate
+São Paulo,Brazil,2019,21847,projection
+São Paulo,Brazil,2020,22043,projection
+São Paulo,Brazil,2021,22237,projection
+São Paulo,Brazil,2022,22430,projection
+São Paulo,Brazil,2023,22620,projection
+São Paulo,Brazil,2024,22807,projection
+São Paulo,Brazil,2025,22990,projection
+São Paulo,Brazil,2026,23169,projection
+São Paulo,Brazil,2027,23342,projection
+São Paulo,Brazil,2028,23509,projection
+São Paulo,Brazil,2029,23670,projection
+São Paulo,Brazil,2030,23824,projection
+São Paulo,Brazil,2031,23971,projection
+São Paulo,Brazil,2032,24111,projection
+São Paulo,Brazil,2033,24245,projection
+São Paulo,Brazil,2034,24371,projection
+São Paulo,Brazil,2035,24490,projection
+Beijing,China,1950,1671,estimate
+Beijing,China,1951,1791,estimate
+Beijing,China,1952,1920,estimate
+Beijing,China,1953,2058,estimate
+Beijing,China,1954,2206,estimate
+Beijing,China,1955,2365,estimate
+Beijing,China,1956,2535,estimate
+Beijing,China,1957,2717,estimate
+Beijing,China,1958,2912,estimate
+Beijing,China,1959,3284,estimate
+Beijing,China,1960,3900,estimate
+Beijing,China,1961,4249,estimate
+Beijing,China,1962,4246,estimate
+Beijing,China,1963,4244,estimate
+Beijing,China,1964,4242,estimate
+Beijing,China,1965,4582,estimate
+Beijing,China,1966,4724,estimate
+Beijing,China,1967,4648,estimate
+Beijing,China,1968,4573,estimate
+Beijing,China,1969,4499,estimate
+Beijing,China,1970,4426,estimate
+Beijing,China,1971,4437,estimate
+Beijing,China,1972,4531,estimate
+Beijing,China,1973,4628,estimate
+Beijing,China,1974,4727,estimate
+Beijing,China,1975,4828,estimate
+Beijing,China,1976,4931,estimate
+Beijing,China,1977,5036,estimate
+Beijing,China,1978,5144,estimate
+Beijing,China,1979,5254,estimate
+Beijing,China,1980,5366,estimate
+Beijing,China,1981,5481,estimate
+Beijing,China,1982,5598,estimate
+Beijing,China,1983,5734,estimate
+Beijing,China,1984,5874,estimate
+Beijing,China,1985,6017,estimate
+Beijing,China,1986,6164,estimate
+Beijing,China,1987,6315,estimate
+Beijing,China,1988,6469,estimate
+Beijing,China,1989,6626,estimate
+Beijing,China,1990,6788,estimate
+Beijing,China,1991,7076,estimate
+Beijing,China,1992,7376,estimate
+Beijing,China,1993,7689,estimate
+Beijing,China,1994,8015,estimate
+Beijing,China,1995,8355,estimate
+Beijing,China,1996,8710,estimate
+Beijing,China,1997,9079,estimate
+Beijing,China,1998,9464,estimate
+Beijing,China,1999,9866,estimate
+Beijing,China,2000,10285,estimate
+Beijing,China,2001,10760,estimate
+Beijing,China,2002,11279,estimate
+Beijing,China,2003,11823,estimate
+Beijing,China,2004,12394,estimate
+Beijing,China,2005,12991,estimate
+Beijing,China,2006,13618,estimate
+Beijing,China,2007,14275,estimate
+Beijing,China,2008,14964,estimate
+Beijing,China,2009,15685,estimate
+Beijing,China,2010,16441,estimate
+Beijing,China,2011,16938,estimate
+Beijing,China,2012,17298,estimate
+Beijing,China,2013,17664,estimate
+Beijing,China,2014,18039,estimate
+Beijing,China,2015,18421,estimate
+Beijing,China,2016,18812,estimate
+Beijing,China,2017,19211,estimate
+Beijing,China,2018,19618,estimate
+Beijing,China,2019,20035,projection
+Beijing,China,2020,20463,projection
+Beijing,China,2021,20897,projection
+Beijing,China,2022,21333,projection
+Beijing,China,2023,21766,projection
+Beijing,China,2024,22189,projection
+Beijing,China,2025,22596,projection
+Beijing,China,2026,22983,projection
+Beijing,China,2027,23347,projection
+Beijing,China,2028,23684,projection
+Beijing,China,2029,23996,projection
+Beijing,China,2030,24282,projection
+Beijing,China,2031,24543,projection
+Beijing,China,2032,24781,projection
+Beijing,China,2033,24997,projection
+Beijing,China,2034,25192,projection
+Beijing,China,2035,25366,projection
+Chongqing,China,1950,1567,estimate
+Chongqing,China,1951,1631,estimate
+Chongqing,China,1952,1697,estimate
+Chongqing,China,1953,1766,estimate
+Chongqing,China,1954,1838,estimate
+Chongqing,China,1955,1913,estimate
+Chongqing,China,1956,1991,estimate
+Chongqing,China,1957,2072,estimate
+Chongqing,China,1958,2157,estimate
+Chongqing,China,1959,2245,estimate
+Chongqing,China,1960,2275,estimate
+Chongqing,China,1961,2246,estimate
+Chongqing,China,1962,2217,estimate
+Chongqing,China,1963,2188,estimate
+Chongqing,China,1964,2160,estimate
+Chongqing,China,1965,2188,estimate
+Chongqing,China,1966,2217,estimate
+Chongqing,China,1967,2246,estimate
+Chongqing,China,1968,2275,estimate
+Chongqing,China,1969,2272,estimate
+Chongqing,China,1970,2237,estimate
+Chongqing,China,1971,2254,estimate
+Chongqing,China,1972,2323,estimate
+Chongqing,China,1973,2395,estimate
+Chongqing,China,1974,2469,estimate
+Chongqing,China,1975,2545,estimate
+Chongqing,China,1976,2623,estimate
+Chongqing,China,1977,2704,estimate
+Chongqing,China,1978,2787,estimate
+Chongqing,China,1979,2873,estimate
+Chongqing,China,1980,2961,estimate
+Chongqing,China,1981,3052,estimate
+Chongqing,China,1982,3146,estimate
+Chongqing,China,1983,3243,estimate
+Chongqing,China,1984,3343,estimate
+Chongqing,China,1985,3446,estimate
+Chongqing,China,1986,3552,estimate
+Chongqing,China,1987,3662,estimate
+Chongqing,China,1988,3775,estimate
+Chongqing,China,1989,3891,estimate
+Chongqing,China,1990,4011,estimate
+Chongqing,China,1991,4290,estimate
+Chongqing,China,1992,4589,estimate
+Chongqing,China,1993,4908,estimate
+Chongqing,China,1994,5250,estimate
+Chongqing,China,1995,5615,estimate
+Chongqing,China,1996,6007,estimate
+Chongqing,China,1997,6425,estimate
+Chongqing,China,1998,6872,estimate
+Chongqing,China,1999,7350,estimate
+Chongqing,China,2000,7863,estimate
+Chongqing,China,2001,8230,estimate
+Chongqing,China,2002,8520,estimate
+Chongqing,China,2003,8821,estimate
+Chongqing,China,2004,9132,estimate
+Chongqing,China,2005,9454,estimate
+Chongqing,China,2006,9788,estimate
+Chongqing,China,2007,10133,estimate
+Chongqing,China,2008,10491,estimate
+Chongqing,China,2009,10861,estimate
+Chongqing,China,2010,11244,estimate
+Chongqing,China,2011,11640,estimate
+Chongqing,China,2012,12052,estimate
+Chongqing,China,2013,12476,estimate
+Chongqing,China,2014,12916,estimate
+Chongqing,China,2015,13372,estimate
+Chongqing,China,2016,13844,estimate
+Chongqing,China,2017,14332,estimate
+Chongqing,China,2018,14838,estimate
+Chongqing,China,2019,15354,projection
+Chongqing,China,2020,15872,projection
+Chongqing,China,2021,16382,projection
+Chongqing,China,2022,16875,projection
+Chongqing,China,2023,17341,projection
+Chongqing,China,2024,17774,projection
+Chongqing,China,2025,18171,projection
+Chongqing,China,2026,18532,projection
+Chongqing,China,2027,18857,projection
+Chongqing,China,2028,19149,projection
+Chongqing,China,2029,19412,projection
+Chongqing,China,2030,19649,projection
+Chongqing,China,2031,19863,projection
+Chongqing,China,2032,20057,projection
+Chongqing,China,2033,20232,projection
+Chongqing,China,2034,20390,projection
+Chongqing,China,2035,20531,projection
+Shanghai,China,1950,4288,estimate
+Shanghai,China,1951,4590,estimate
+Shanghai,China,1952,4913,estimate
+Shanghai,China,1953,5258,estimate
+Shanghai,China,1954,5481,estimate
+Shanghai,China,1955,5713,estimate
+Shanghai,China,1956,5955,estimate
+Shanghai,China,1957,6207,estimate
+Shanghai,China,1958,6478,estimate
+Shanghai,China,1959,6771,estimate
+Shanghai,China,1960,6865,estimate
+Shanghai,China,1961,6752,estimate
+Shanghai,China,1962,6641,estimate
+Shanghai,China,1963,6531,estimate
+Shanghai,China,1964,6423,estimate
+Shanghai,China,1965,6428,estimate
+Shanghai,China,1966,6388,estimate
+Shanghai,China,1967,6302,estimate
+Shanghai,China,1968,6218,estimate
+Shanghai,China,1969,6135,estimate
+Shanghai,China,1970,6052,estimate
+Shanghai,China,1971,5971,estimate
+Shanghai,China,1972,5891,estimate
+Shanghai,China,1973,5813,estimate
+Shanghai,China,1974,5735,estimate
+Shanghai,China,1975,5658,estimate
+Shanghai,China,1976,5582,estimate
+Shanghai,China,1977,5508,estimate
+Shanghai,China,1978,5559,estimate
+Shanghai,China,1979,5740,estimate
+Shanghai,China,1980,5928,estimate
+Shanghai,China,1981,6121,estimate
+Shanghai,China,1982,6321,estimate
+Shanghai,China,1983,6569,estimate
+Shanghai,China,1984,6828,estimate
+Shanghai,China,1985,7096,estimate
+Shanghai,China,1986,7375,estimate
+Shanghai,China,1987,7665,estimate
+Shanghai,China,1988,7967,estimate
+Shanghai,China,1989,8280,estimate
+Shanghai,China,1990,8606,estimate
+Shanghai,China,1991,9050,estimate
+Shanghai,China,1992,9519,estimate
+Shanghai,China,1993,10010,estimate
+Shanghai,China,1994,10528,estimate
+Shanghai,China,1995,11072,estimate
+Shanghai,China,1996,11645,estimate
+Shanghai,China,1997,12246,estimate
+Shanghai,China,1998,12879,estimate
+Shanghai,China,1999,13545,estimate
+Shanghai,China,2000,14247,estimate
+Shanghai,China,2001,14830,estimate
+Shanghai,China,2002,15357,estimate
+Shanghai,China,2003,15904,estimate
+Shanghai,China,2004,16470,estimate
+Shanghai,China,2005,17056,estimate
+Shanghai,China,2006,17663,estimate
+Shanghai,China,2007,18291,estimate
+Shanghai,China,2008,18943,estimate
+Shanghai,China,2009,19616,estimate
+Shanghai,China,2010,20314,estimate
+Shanghai,China,2011,20948,estimate
+Shanghai,China,2012,21555,estimate
+Shanghai,China,2013,22179,estimate
+Shanghai,China,2014,22821,estimate
+Shanghai,China,2015,23482,estimate
+Shanghai,China,2016,24163,estimate
+Shanghai,China,2017,24862,estimate
+Shanghai,China,2018,25582,estimate
+Shanghai,China,2019,26317,projection
+Shanghai,China,2020,27058,projection
+Shanghai,China,2021,27796,projection
+Shanghai,China,2022,28517,projection
+Shanghai,China,2023,29211,projection
+Shanghai,China,2024,29868,projection
+Shanghai,China,2025,30482,projection
+Shanghai,China,2026,31050,projection
+Shanghai,China,2027,31570,projection
+Shanghai,China,2028,32045,projection
+Shanghai,China,2029,32477,projection
+Shanghai,China,2030,32869,projection
+Shanghai,China,2031,33226,projection
+Shanghai,China,2032,33549,projection
+Shanghai,China,2033,33841,projection
+Shanghai,China,2034,34105,projection
+Shanghai,China,2035,34341,projection
+Kinshasa,DR Congo,1950,202,estimate
+Kinshasa,DR Congo,1951,217,estimate
+Kinshasa,DR Congo,1952,234,estimate
+Kinshasa,DR Congo,1953,252,estimate
+Kinshasa,DR Congo,1954,272,estimate
+Kinshasa,DR Congo,1955,292,estimate
+Kinshasa,DR Congo,1956,315,estimate
+Kinshasa,DR Congo,1957,339,estimate
+Kinshasa,DR Congo,1958,365,estimate
+Kinshasa,DR Congo,1959,402,estimate
+Kinshasa,DR Congo,1960,443,estimate
+Kinshasa,DR Congo,1961,488,estimate
+Kinshasa,DR Congo,1962,537,estimate
+Kinshasa,DR Congo,1963,591,estimate
+Kinshasa,DR Congo,1964,651,estimate
+Kinshasa,DR Congo,1965,717,estimate
+Kinshasa,DR Congo,1966,790,estimate
+Kinshasa,DR Congo,1967,869,estimate
+Kinshasa,DR Congo,1968,939,estimate
+Kinshasa,DR Congo,1969,1002,estimate
+Kinshasa,DR Congo,1970,1070,estimate
+Kinshasa,DR Congo,1971,1142,estimate
+Kinshasa,DR Congo,1972,1219,estimate
+Kinshasa,DR Congo,1973,1301,estimate
+Kinshasa,DR Congo,1974,1388,estimate
+Kinshasa,DR Congo,1975,1482,estimate
+Kinshasa,DR Congo,1976,1582,estimate
+Kinshasa,DR Congo,1977,1688,estimate
+Kinshasa,DR Congo,1978,1802,estimate
+Kinshasa,DR Congo,1979,1923,estimate
+Kinshasa,DR Congo,1980,2053,estimate
+Kinshasa,DR Congo,1981,2191,estimate
+Kinshasa,DR Congo,1982,2338,estimate
+Kinshasa,DR Congo,1983,2496,estimate
+Kinshasa,DR Congo,1984,2664,estimate
+Kinshasa,DR Congo,1985,2812,estimate
+Kinshasa,DR Congo,1986,2968,estimate
+Kinshasa,DR Congo,1987,3133,estimate
+Kinshasa,DR Congo,1988,3307,estimate
+Kinshasa,DR Congo,1989,3490,estimate
+Kinshasa,DR Congo,1990,3683,estimate
+Kinshasa,DR Congo,1991,3888,estimate
+Kinshasa,DR Congo,1992,4104,estimate
+Kinshasa,DR Congo,1993,4331,estimate
+Kinshasa,DR Congo,1994,4571,estimate
+Kinshasa,DR Congo,1995,4825,estimate
+Kinshasa,DR Congo,1996,5093,estimate
+Kinshasa,DR Congo,1997,5375,estimate
+Kinshasa,DR Congo,1998,5641,estimate
+Kinshasa,DR Congo,1999,5885,estimate
+Kinshasa,DR Congo,2000,6140,estimate
+Kinshasa,DR Congo,2001,6406,estimate
+Kinshasa,DR Congo,2002,6683,estimate
+Kinshasa,DR Congo,2003,6972,estimate
+Kinshasa,DR Congo,2004,7274,estimate
+Kinshasa,DR Congo,2005,7589,estimate
+Kinshasa,DR Congo,2006,7918,estimate
+Kinshasa,DR Congo,2007,8261,estimate
+Kinshasa,DR Congo,2008,8619,estimate
+Kinshasa,DR Congo,2009,8992,estimate
+Kinshasa,DR Congo,2010,9382,estimate
+Kinshasa,DR Congo,2011,9788,estimate
+Kinshasa,DR Congo,2012,10212,estimate
+Kinshasa,DR Congo,2013,10655,estimate
+Kinshasa,DR Congo,2014,11116,estimate
+Kinshasa,DR Congo,2015,11598,estimate
+Kinshasa,DR Congo,2016,12100,estimate
+Kinshasa,DR Congo,2017,12624,estimate
+Kinshasa,DR Congo,2018,13171,estimate
+Kinshasa,DR Congo,2019,13743,projection
+Kinshasa,DR Congo,2020,14342,projection
+Kinshasa,DR Congo,2021,14970,projection
+Kinshasa,DR Congo,2022,15628,projection
+Kinshasa,DR Congo,2023,16316,projection
+Kinshasa,DR Congo,2024,17032,projection
+Kinshasa,DR Congo,2025,17778,projection
+Kinshasa,DR Congo,2026,18553,projection
+Kinshasa,DR Congo,2027,19354,projection
+Kinshasa,DR Congo,2028,20182,projection
+Kinshasa,DR Congo,2029,21036,projection
+Kinshasa,DR Congo,2030,21914,projection
+Kinshasa,DR Congo,2031,22818,projection
+Kinshasa,DR Congo,2032,23746,projection
+Kinshasa,DR Congo,2033,24700,projection
+Kinshasa,DR Congo,2034,25679,projection
+Kinshasa,DR Congo,2035,26682,projection
+Cairo,Egypt,1950,2494,estimate
+Cairo,Egypt,1951,2592,estimate
+Cairo,Egypt,1952,2696,estimate
+Cairo,Egypt,1953,2802,estimate
+Cairo,Egypt,1954,2914,estimate
+Cairo,Egypt,1955,3029,estimate
+Cairo,Egypt,1956,3150,estimate
+Cairo,Egypt,1957,3274,estimate
+Cairo,Egypt,1958,3404,estimate
+Cairo,Egypt,1959,3539,estimate
+Cairo,Egypt,1960,3680,estimate
+Cairo,Egypt,1961,3862,estimate
+Cairo,Egypt,1962,4065,estimate
+Cairo,Egypt,1963,4278,estimate
+Cairo,Egypt,1964,4502,estimate
+Cairo,Egypt,1965,4738,estimate
+Cairo,Egypt,1966,4977,estimate
+Cairo,Egypt,1967,5122,estimate
+Cairo,Egypt,1968,5272,estimate
+Cairo,Egypt,1969,5426,estimate
+Cairo,Egypt,1970,5585,estimate
+Cairo,Egypt,1971,5748,estimate
+Cairo,Egypt,1972,5916,estimate
+Cairo,Egypt,1973,6089,estimate
+Cairo,Egypt,1974,6267,estimate
+Cairo,Egypt,1975,6450,estimate
+Cairo,Egypt,1976,6639,estimate
+Cairo,Egypt,1977,6817,estimate
+Cairo,Egypt,1978,6990,estimate
+Cairo,Egypt,1979,7167,estimate
+Cairo,Egypt,1980,7349,estimate
+Cairo,Egypt,1981,7535,estimate
+Cairo,Egypt,1982,7726,estimate
+Cairo,Egypt,1983,7922,estimate
+Cairo,Egypt,1984,8123,estimate
+Cairo,Egypt,1985,8328,estimate
+Cairo,Egypt,1986,8539,estimate
+Cairo,Egypt,1987,8826,estimate
+Cairo,Egypt,1988,9169,estimate
+Cairo,Egypt,1989,9523,estimate
+Cairo,Egypt,1990,9892,estimate
+Cairo,Egypt,1991,10275,estimate
+Cairo,Egypt,1992,10674,estimate
+Cairo,Egypt,1993,11087,estimate
+Cairo,Egypt,1994,11516,estimate
+Cairo,Egypt,1995,11962,estimate
+Cairo,Egypt,1996,12426,estimate
+Cairo,Egypt,1997,12773,estimate
+Cairo,Egypt,1998,13051,estimate
+Cairo,Egypt,1999,13335,estimate
+Cairo,Egypt,2000,13626,estimate
+Cairo,Egypt,2001,13922,estimate
+Cairo,Egypt,2002,14225,estimate
+Cairo,Egypt,2003,14534,estimate
+Cairo,Egypt,2004,14851,estimate
+Cairo,Egypt,2005,15174,estimate
+Cairo,Egypt,2006,15504,estimate
+Cairo,Egypt,2007,15842,estimate
+Cairo,Egypt,2008,16187,estimate
+Cairo,Egypt,2009,16539,estimate
+Cairo,Egypt,2010,16899,estimate
+Cairo,Egypt,2011,17267,estimate
+Cairo,Egypt,2012,17643,estimate
+Cairo,Egypt,2013,18027,estimate
+Cairo,Egypt,2014,18419,estimate
+Cairo,Egypt,2015,18820,estimate
+Cairo,Egypt,2016,19230,estimate
+Cairo,Egypt,2017,19648,estimate
+Cairo,Egypt,2018,20076,estimate
+Cairo,Egypt,2019,20485,projection
+Cairo,Egypt,2020,20901,projection
+Cairo,Egypt,2021,21323,projection
+Cairo,Egypt,2022,21750,projection
+Cairo,Egypt,2023,22183,projection
+Cairo,Egypt,2024,22624,projection
+Cairo,Egypt,2025,23074,projection
+Cairo,Egypt,2026,23535,projection
+Cairo,Egypt,2027,24006,projection
+Cairo,Egypt,2028,24491,projection
+Cairo,Egypt,2029,24994,projection
+Cairo,Egypt,2030,25517,projection
+Cairo,Egypt,2031,26063,projection
+Cairo,Egypt,2032,26633,projection
+Cairo,Egypt,2033,27230,projection
+Cairo,Egypt,2034,27853,projection
+Cairo,Egypt,2035,28504,projection
+Paris,France,1950,6283,estimate
+Paris,France,1951,6305,estimate
+Paris,France,1952,6326,estimate
+Paris,France,1953,6348,estimate
+Paris,France,1954,6680,estimate
+Paris,France,1955,6796,estimate
+Paris,France,1956,6915,estimate
+Paris,France,1957,7036,estimate
+Paris,France,1958,7159,estimate
+Paris,France,1959,7283,estimate
+Paris,France,1960,7411,estimate
+Paris,France,1961,7540,estimate
+Paris,France,1962,7651,estimate
+Paris,France,1963,7718,estimate
+Paris,France,1964,7787,estimate
+Paris,France,1965,7855,estimate
+Paris,France,1966,7925,estimate
+Paris,France,1967,7995,estimate
+Paris,France,1968,8065,estimate
+Paris,France,1969,8136,estimate
+Paris,France,1970,8208,estimate
+Paris,France,1971,8281,estimate
+Paris,France,1972,8354,estimate
+Paris,France,1973,8427,estimate
+Paris,France,1974,8502,estimate
+Paris,France,1975,8558,estimate
+Paris,France,1976,8580,estimate
+Paris,France,1977,8602,estimate
+Paris,France,1978,8625,estimate
+Paris,France,1979,8647,estimate
+Paris,France,1980,8669,estimate
+Paris,France,1981,8692,estimate
+Paris,France,1982,8731,estimate
+Paris,France,1983,8805,estimate
+Paris,France,1984,8881,estimate
+Paris,France,1985,8956,estimate
+Paris,France,1986,9033,estimate
+Paris,France,1987,9110,estimate
+Paris,France,1988,9187,estimate
+Paris,France,1989,9265,estimate
+Paris,France,1990,9330,estimate
+Paris,France,1991,9366,estimate
+Paris,France,1992,9402,estimate
+Paris,France,1993,9438,estimate
+Paris,France,1994,9474,estimate
+Paris,France,1995,9510,estimate
+Paris,France,1996,9547,estimate
+Paris,France,1997,9583,estimate
+Paris,France,1998,9620,estimate
+Paris,France,1999,9667,estimate
+Paris,France,2000,9737,estimate
+Paris,France,2001,9806,estimate
+Paris,France,2002,9877,estimate
+Paris,France,2003,9948,estimate
+Paris,France,2004,10020,estimate
+Paris,France,2005,10092,estimate
+Paris,France,2006,10164,estimate
+Paris,France,2007,10238,estimate
+Paris,France,2008,10311,estimate
+Paris,France,2009,10385,estimate
+Paris,France,2010,10460,estimate
+Paris,France,2011,10514,estimate
+Paris,France,2012,10569,estimate
+Paris,France,2013,10623,estimate
+Paris,France,2014,10678,estimate
+Paris,France,2015,10734,estimate
+Paris,France,2016,10789,estimate
+Paris,France,2017,10845,estimate
+Paris,France,2018,10901,estimate
+Paris,France,2019,10958,projection
+Paris,France,2020,11017,projection
+Paris,France,2021,11079,projection
+Paris,France,2022,11142,projection
+Paris,France,2023,11208,projection
+Paris,France,2024,11277,projection
+Paris,France,2025,11347,projection
+Paris,France,2026,11418,projection
+Paris,France,2027,11491,projection
+Paris,France,2028,11564,projection
+Paris,France,2029,11637,projection
+Paris,France,2030,11710,projection
+Paris,France,2031,11782,projection
+Paris,France,2032,11854,projection
+Paris,France,2033,11926,projection
+Paris,France,2034,11996,projection
+Paris,France,2035,12065,projection
+Delhi,India,1950,1369,estimate
+Delhi,India,1951,1461,estimate
+Delhi,India,1952,1536,estimate
+Delhi,India,1953,1613,estimate
+Delhi,India,1954,1695,estimate
+Delhi,India,1955,1782,estimate
+Delhi,India,1956,1872,estimate
+Delhi,India,1957,1967,estimate
+Delhi,India,1958,2067,estimate
+Delhi,India,1959,2172,estimate
+Delhi,India,1960,2283,estimate
+Delhi,India,1961,2394,estimate
+Delhi,India,1962,2499,estimate
+Delhi,India,1963,2610,estimate
+Delhi,India,1964,2725,estimate
+Delhi,India,1965,2845,estimate
+Delhi,India,1966,2971,estimate
+Delhi,India,1967,3102,estimate
+Delhi,India,1968,3239,estimate
+Delhi,India,1969,3381,estimate
+Delhi,India,1970,3531,estimate
+Delhi,India,1971,3689,estimate
+Delhi,India,1972,3864,estimate
+Delhi,India,1973,4046,estimate
+Delhi,India,1974,4236,estimate
+Delhi,India,1975,4436,estimate
+Delhi,India,1976,4646,estimate
+Delhi,India,1977,4865,estimate
+Delhi,India,1978,5095,estimate
+Delhi,India,1979,5335,estimate
+Delhi,India,1980,5587,estimate
+Delhi,India,1981,5862,estimate
+Delhi,India,1982,6177,estimate
+Delhi,India,1983,6508,estimate
+Delhi,India,1984,6858,estimate
+Delhi,India,1985,7226,estimate
+Delhi,India,1986,7614,estimate
+Delhi,India,1987,8022,estimate
+Delhi,India,1988,8453,estimate
+Delhi,India,1989,8906,estimate
+Delhi,India,1990,9384,estimate
+Delhi,India,1991,9885,estimate
+Delhi,India,1992,10406,estimate
+Delhi,India,1993,10954,estimate
+Delhi,India,1994,11531,estimate
+Delhi,India,1995,12138,estimate
+Delhi,India,1996,12779,estimate
+Delhi,India,1997,13451,estimate
+Delhi,India,1998,14160,estimate
+Delhi,India,1999,14906,estimate
+Delhi,India,2000,15692,estimate
+Delhi,India,2001,16414,estimate
+Delhi,India,2002,16956,estimate
+Delhi,India,2003,17516,estimate
+Delhi,India,2004,18095,estimate
+Delhi,India,2005,18691,estimate
+Delhi,India,2006,19309,estimate
+Delhi,India,2007,19946,estimate
+Delhi,India,2008,20606,estimate
+Delhi,India,2009,21285,estimate
+Delhi,India,2010,21988,estimate
+Delhi,India,2011,22714,estimate
+Delhi,India,2012,23464,estimate
+Delhi,India,2013,24239,estimate
+Delhi,India,2014,25039,estimate
+Delhi,India,2015,25866,estimate
+Delhi,India,2016,26720,estimate
+Delhi,India,2017,27602,estimate
+Delhi,India,2018,28514,estimate
+Delhi,India,2019,29399,projection
+Delhi,India,2020,30291,projection
+Delhi,India,2021,31181,projection
+Delhi,India,2022,32066,projection
+Delhi,India,2023,32941,projection
+Delhi,India,2024,33807,projection
+Delhi,India,2025,34666,projection
+Delhi,India,2026,35518,projection
+Delhi,India,2027,36369,projection
+Delhi,India,2028,37221,projection
+Delhi,India,2029,38077,projection
+Delhi,India,2030,38939,projection
+Delhi,India,2031,39807,projection
+Delhi,India,2032,40682,projection
+Delhi,India,2033,41564,projection
+Delhi,India,2034,42452,projection
+Delhi,India,2035,43345,projection
+Kolkata,India,1950,4604,estimate
+Kolkata,India,1951,4725,estimate
+Kolkata,India,1952,4844,estimate
+Kolkata,India,1953,4966,estimate
+Kolkata,India,1954,5091,estimate
+Kolkata,India,1955,5219,estimate
+Kolkata,India,1956,5351,estimate
+Kolkata,India,1957,5485,estimate
+Kolkata,India,1958,5623,estimate
+Kolkata,India,1959,5765,estimate
+Kolkata,India,1960,5910,estimate
+Kolkata,India,1961,6052,estimate
+Kolkata,India,1962,6182,estimate
+Kolkata,India,1963,6315,estimate
+Kolkata,India,1964,6451,estimate
+Kolkata,India,1965,6589,estimate
+Kolkata,India,1966,6731,estimate
+Kolkata,India,1967,6876,estimate
+Kolkata,India,1968,7024,estimate
+Kolkata,India,1969,7175,estimate
+Kolkata,India,1970,7329,estimate
+Kolkata,India,1971,7488,estimate
+Kolkata,India,1972,7652,estimate
+Kolkata,India,1973,7819,estimate
+Kolkata,India,1974,7991,estimate
+Kolkata,India,1975,8166,estimate
+Kolkata,India,1976,8345,estimate
+Kolkata,India,1977,8527,estimate
+Kolkata,India,1978,8714,estimate
+Kolkata,India,1979,8905,estimate
+Kolkata,India,1980,9100,estimate
+Kolkata,India,1981,9289,estimate
+Kolkata,India,1982,9463,estimate
+Kolkata,India,1983,9640,estimate
+Kolkata,India,1984,9820,estimate
+Kolkata,India,1985,10004,estimate
+Kolkata,India,1986,10191,estimate
+Kolkata,India,1987,10381,estimate
+Kolkata,India,1988,10575,estimate
+Kolkata,India,1989,10773,estimate
+Kolkata,India,1990,10974,estimate
+Kolkata,India,1991,11176,estimate
+Kolkata,India,1992,11375,estimate
+Kolkata,India,1993,11577,estimate
+Kolkata,India,1994,11783,estimate
+Kolkata,India,1995,11992,estimate
+Kolkata,India,1996,12206,estimate
+Kolkata,India,1997,12422,estimate
+Kolkata,India,1998,12643,estimate
+Kolkata,India,1999,12868,estimate
+Kolkata,India,2000,13097,estimate
+Kolkata,India,2001,13278,estimate
+Kolkata,India,2002,13356,estimate
+Kolkata,India,2003,13435,estimate
+Kolkata,India,2004,13515,estimate
+Kolkata,India,2005,13595,estimate
+Kolkata,India,2006,13676,estimate
+Kolkata,India,2007,13757,estimate
+Kolkata,India,2008,13838,estimate
+Kolkata,India,2009,13920,estimate
+Kolkata,India,2010,14003,estimate
+Kolkata,India,2011,14086,estimate
+Kolkata,India,2012,14169,estimate
+Kolkata,India,2013,14253,estimate
+Kolkata,India,2014,14338,estimate
+Kolkata,India,2015,14423,estimate
+Kolkata,India,2016,14508,estimate
+Kolkata,India,2017,14594,estimate
+Kolkata,India,2018,14681,estimate
+Kolkata,India,2019,14755,projection
+Kolkata,India,2020,14850,projection
+Kolkata,India,2021,14974,projection
+Kolkata,India,2022,15134,projection
+Kolkata,India,2023,15333,projection
+Kolkata,India,2024,15571,projection
+Kolkata,India,2025,15845,projection
+Kolkata,India,2026,16151,projection
+Kolkata,India,2027,16484,projection
+Kolkata,India,2028,16836,projection
+Kolkata,India,2029,17205,projection
+Kolkata,India,2030,17584,projection
+Kolkata,India,2031,17971,projection
+Kolkata,India,2032,18364,projection
+Kolkata,India,2033,18761,projection
+Kolkata,India,2034,19161,projection
+Kolkata,India,2035,19564,projection
+Mumbai,India,1950,3089,estimate
+Mumbai,India,1951,3254,estimate
+Mumbai,India,1952,3366,estimate
+Mumbai,India,1953,3482,estimate
+Mumbai,India,1954,3602,estimate
+Mumbai,India,1955,3726,estimate
+Mumbai,India,1956,3855,estimate
+Mumbai,India,1957,3988,estimate
+Mumbai,India,1958,4125,estimate
+Mumbai,India,1959,4268,estimate
+Mumbai,India,1960,4415,estimate
+Mumbai,India,1961,4573,estimate
+Mumbai,India,1962,4748,estimate
+Mumbai,India,1963,4930,estimate
+Mumbai,India,1964,5119,estimate
+Mumbai,India,1965,5314,estimate
+Mumbai,India,1966,5518,estimate
+Mumbai,India,1967,5729,estimate
+Mumbai,India,1968,5949,estimate
+Mumbai,India,1969,6176,estimate
+Mumbai,India,1970,6413,estimate
+Mumbai,India,1971,6656,estimate
+Mumbai,India,1972,6900,estimate
+Mumbai,India,1973,7152,estimate
+Mumbai,India,1974,7414,estimate
+Mumbai,India,1975,7685,estimate
+Mumbai,India,1976,7967,estimate
+Mumbai,India,1977,8258,estimate
+Mumbai,India,1978,8561,estimate
+Mumbai,India,1979,8874,estimate
+Mumbai,India,1980,9200,estimate
+Mumbai,India,1981,9514,estimate
+Mumbai,India,1982,9794,estimate
+Mumbai,India,1983,10083,estimate
+Mumbai,India,1984,10380,estimate
+Mumbai,India,1985,10686,estimate
+Mumbai,India,1986,11000,estimate
+Mumbai,India,1987,11324,estimate
+Mumbai,India,1988,11659,estimate
+Mumbai,India,1989,12002,estimate
+Mumbai,India,1990,12355,estimate
+Mumbai,India,1991,12709,estimate
+Mumbai,India,1992,13052,estimate
+Mumbai,India,1993,13403,estimate
+Mumbai,India,1994,13764,estimate
+Mumbai,India,1995,14135,estimate
+Mumbai,India,1996,14517,estimate
+Mumbai,India,1997,14908,estimate
+Mumbai,India,1998,15309,estimate
+Mumbai,India,1999,15722,estimate
+Mumbai,India,2000,16147,estimate
+Mumbai,India,2001,16496,estimate
+Mumbai,India,2002,16683,estimate
+Mumbai,India,2003,16872,estimate
+Mumbai,India,2004,17064,estimate
+Mumbai,India,2005,17257,estimate
+Mumbai,India,2006,17453,estimate
+Mumbai,India,2007,17650,estimate
+Mumbai,India,2008,17851,estimate
+Mumbai,India,2009,18053,estimate
+Mumbai,India,2010,18257,estimate
+Mumbai,India,2011,18464,estimate
+Mumbai,India,2012,18674,estimate
+Mumbai,India,2013,18885,estimate
+Mumbai,India,2014,19099,estimate
+Mumbai,India,2015,19316,estimate
+Mumbai,India,2016,19535,estimate
+Mumbai,India,2017,19756,estimate
+Mumbai,India,2018,19980,estimate
+Mumbai,India,2019,20185,projection
+Mumbai,India,2020,20411,projection
+Mumbai,India,2021,20668,projection
+Mumbai,India,2022,20961,projection
+Mumbai,India,2023,21297,projection
+Mumbai,India,2024,21673,projection
+Mumbai,India,2025,22089,projection
+Mumbai,India,2026,22539,projection
+Mumbai,India,2027,23018,projection
+Mumbai,India,2028,23520,projection
+Mumbai,India,2029,24040,projection
+Mumbai,India,2030,24572,projection
+Mumbai,India,2031,25115,projection
+Mumbai,India,2032,25664,projection
+Mumbai,India,2033,26220,projection
+Mumbai,India,2034,26780,projection
+Mumbai,India,2035,27343,projection
+Osaka,Japan,1950,7005,estimate
+Osaka,Japan,1951,7303,estimate
+Osaka,Japan,1952,7613,estimate
+Osaka,Japan,1953,7935,estimate
+Osaka,Japan,1954,8272,estimate
+Osaka,Japan,1955,8623,estimate
+Osaka,Japan,1956,8989,estimate
+Osaka,Japan,1957,9370,estimate
+Osaka,Japan,1958,9768,estimate
+Osaka,Japan,1959,10182,estimate
+Osaka,Japan,1960,10615,estimate
+Osaka,Japan,1961,11065,estimate
+Osaka,Japan,1962,11534,estimate
+Osaka,Japan,1963,12023,estimate
+Osaka,Japan,1964,12534,estimate
+Osaka,Japan,1965,13065,estimate
+Osaka,Japan,1966,13509,estimate
+Osaka,Japan,1967,13930,estimate
+Osaka,Japan,1968,14364,estimate
+Osaka,Japan,1969,14810,estimate
+Osaka,Japan,1970,15272,estimate
+Osaka,Japan,1971,15530,estimate
+Osaka,Japan,1972,15719,estimate
+Osaka,Japan,1973,15909,estimate
+Osaka,Japan,1974,16102,estimate
+Osaka,Japan,1975,16298,estimate
+Osaka,Japan,1976,16453,estimate
+Osaka,Japan,1977,16595,estimate
+Osaka,Japan,1978,16738,estimate
+Osaka,Japan,1979,16882,estimate
+Osaka,Japan,1980,17028,estimate
+Osaka,Japan,1981,17145,estimate
+Osaka,Japan,1982,17253,estimate
+Osaka,Japan,1983,17362,estimate
+Osaka,Japan,1984,17472,estimate
+Osaka,Japan,1985,17583,estimate
+Osaka,Japan,1986,17731,estimate
+Osaka,Japan,1987,17893,estimate
+Osaka,Japan,1988,18057,estimate
+Osaka,Japan,1989,18222,estimate
+Osaka,Japan,1990,18389,estimate
+Osaka,Japan,1991,18510,estimate
+Osaka,Japan,1992,18617,estimate
+Osaka,Japan,1993,18724,estimate
+Osaka,Japan,1994,18831,estimate
+Osaka,Japan,1995,18940,estimate
+Osaka,Japan,1996,18918,estimate
+Osaka,Japan,1997,18853,estimate
+Osaka,Japan,1998,18789,estimate
+Osaka,Japan,1999,18724,estimate
+Osaka,Japan,2000,18660,estimate
+Osaka,Japan,2001,18662,estimate
+Osaka,Japan,2002,18687,estimate
+Osaka,Japan,2003,18712,estimate
+Osaka,Japan,2004,18737,estimate
+Osaka,Japan,2005,18762,estimate
+Osaka,Japan,2006,18853,estimate
+Osaka,Japan,2007,18967,estimate
+Osaka,Japan,2008,19082,estimate
+Osaka,Japan,2009,19197,estimate
+Osaka,Japan,2010,19313,estimate
+Osaka,Japan,2011,19336,estimate
+Osaka,Japan,2012,19328,estimate
+Osaka,Japan,2013,19320,estimate
+Osaka,Japan,2014,19313,estimate
+Osaka,Japan,2015,19305,estimate
+Osaka,Japan,2016,19297,estimate
+Osaka,Japan,2017,19289,estimate
+Osaka,Japan,2018,19281,estimate
+Osaka,Japan,2019,19223,projection
+Osaka,Japan,2020,19165,projection
+Osaka,Japan,2021,19111,projection
+Osaka,Japan,2022,19060,projection
+Osaka,Japan,2023,19013,projection
+Osaka,Japan,2024,18967,projection
+Osaka,Japan,2025,18922,projection
+Osaka,Japan,2026,18874,projection
+Osaka,Japan,2027,18823,projection
+Osaka,Japan,2028,18771,projection
+Osaka,Japan,2029,18715,projection
+Osaka,Japan,2030,18658,projection
+Osaka,Japan,2031,18599,projection
+Osaka,Japan,2032,18538,projection
+Osaka,Japan,2033,18475,projection
+Osaka,Japan,2034,18411,projection
+Osaka,Japan,2035,18346,projection
+Tokyo,Japan,1950,11275,estimate
+Tokyo,Japan,1951,11725,estimate
+Tokyo,Japan,1952,12194,estimate
+Tokyo,Japan,1953,12680,estimate
+Tokyo,Japan,1954,13186,estimate
+Tokyo,Japan,1955,13713,estimate
+Tokyo,Japan,1956,14261,estimate
+Tokyo,Japan,1957,14830,estimate
+Tokyo,Japan,1958,15422,estimate
+Tokyo,Japan,1959,16038,estimate
+Tokyo,Japan,1960,16679,estimate
+Tokyo,Japan,1961,17344,estimate
+Tokyo,Japan,1962,18036,estimate
+Tokyo,Japan,1963,18757,estimate
+Tokyo,Japan,1964,19507,estimate
+Tokyo,Japan,1965,20284,estimate
+Tokyo,Japan,1966,20905,estimate
+Tokyo,Japan,1967,21479,estimate
+Tokyo,Japan,1968,22070,estimate
+Tokyo,Japan,1969,22675,estimate
+Tokyo,Japan,1970,23298,estimate
+Tokyo,Japan,1971,23928,estimate
+Tokyo,Japan,1972,24574,estimate
+Tokyo,Japan,1973,25236,estimate
+Tokyo,Japan,1974,25916,estimate
+Tokyo,Japan,1975,26615,estimate
+Tokyo,Japan,1976,27063,estimate
+Tokyo,Japan,1977,27427,estimate
+Tokyo,Japan,1978,27795,estimate
+Tokyo,Japan,1979,28169,estimate
+Tokyo,Japan,1980,28549,estimate
+Tokyo,Japan,1981,28900,estimate
+Tokyo,Japan,1982,29244,estimate
+Tokyo,Japan,1983,29593,estimate
+Tokyo,Japan,1984,29947,estimate
+Tokyo,Japan,1985,30304,estimate
+Tokyo,Japan,1986,30721,estimate
+Tokyo,Japan,1987,31164,estimate
+Tokyo,Japan,1988,31613,estimate
+Tokyo,Japan,1989,32068,estimate
+Tokyo,Japan,1990,32530,estimate
+Tokyo,Japan,1991,32794,estimate
+Tokyo,Japan,1992,32990,estimate
+Tokyo,Japan,1993,33188,estimate
+Tokyo,Japan,1994,33387,estimate
+Tokyo,Japan,1995,33587,estimate
+Tokyo,Japan,1996,33764,estimate
+Tokyo,Japan,1997,33934,estimate
+Tokyo,Japan,1998,34105,estimate
+Tokyo,Japan,1999,34277,estimate
+Tokyo,Japan,2000,34450,estimate
+Tokyo,Japan,2001,34669,estimate
+Tokyo,Japan,2002,34904,estimate
+Tokyo,Japan,2003,35142,estimate
+Tokyo,Japan,2004,35381,estimate
+Tokyo,Japan,2005,35622,estimate
+Tokyo,Japan,2006,35865,estimate
+Tokyo,Japan,2007,36111,estimate
+Tokyo,Japan,2008,36359,estimate
+Tokyo,Japan,2009,36609,estimate
+Tokyo,Japan,2010,36860,estimate
+Tokyo,Japan,2011,36975,estimate
+Tokyo,Japan,2012,37046,estimate
+Tokyo,Japan,2013,37116,estimate
+Tokyo,Japan,2014,37186,estimate
+Tokyo,Japan,2015,37256,estimate
+Tokyo,Japan,2016,37327,estimate
+Tokyo,Japan,2017,37397,estimate
+Tokyo,Japan,2018,37468,estimate
+Tokyo,Japan,2019,37435,projection
+Tokyo,Japan,2020,37393,projection
+Tokyo,Japan,2021,37340,projection
+Tokyo,Japan,2022,37274,projection
+Tokyo,Japan,2023,37194,projection
+Tokyo,Japan,2024,37115,projection
+Tokyo,Japan,2025,37036,projection
+Tokyo,Japan,2026,36954,projection
+Tokyo,Japan,2027,36866,projection
+Tokyo,Japan,2028,36773,projection
+Tokyo,Japan,2029,36675,projection
+Tokyo,Japan,2030,36574,projection
+Tokyo,Japan,2031,36469,projection
+Tokyo,Japan,2032,36360,projection
+Tokyo,Japan,2033,36248,projection
+Tokyo,Japan,2034,36132,projection
+Tokyo,Japan,2035,36014,projection
+Mexico City,Mexico,1950,3365,estimate
+Mexico City,Mexico,1951,3533,estimate
+Mexico City,Mexico,1952,3710,estimate
+Mexico City,Mexico,1953,3895,estimate
+Mexico City,Mexico,1954,4090,estimate
+Mexico City,Mexico,1955,4294,estimate
+Mexico City,Mexico,1956,4509,estimate
+Mexico City,Mexico,1957,4734,estimate
+Mexico City,Mexico,1958,4970,estimate
+Mexico City,Mexico,1959,5218,estimate
+Mexico City,Mexico,1960,5479,estimate
+Mexico City,Mexico,1961,5749,estimate
+Mexico City,Mexico,1962,6032,estimate
+Mexico City,Mexico,1963,6330,estimate
+Mexico City,Mexico,1964,6642,estimate
+Mexico City,Mexico,1965,6969,estimate
+Mexico City,Mexico,1966,7313,estimate
+Mexico City,Mexico,1967,7673,estimate
+Mexico City,Mexico,1968,8052,estimate
+Mexico City,Mexico,1969,8448,estimate
+Mexico City,Mexico,1970,8831,estimate
+Mexico City,Mexico,1971,9182,estimate
+Mexico City,Mexico,1972,9548,estimate
+Mexico City,Mexico,1973,9928,estimate
+Mexico City,Mexico,1974,10323,estimate
+Mexico City,Mexico,1975,10734,estimate
+Mexico City,Mexico,1976,11162,estimate
+Mexico City,Mexico,1977,11605,estimate
+Mexico City,Mexico,1978,12067,estimate
+Mexico City,Mexico,1979,12547,estimate
+Mexico City,Mexico,1980,13028,estimate
+Mexico City,Mexico,1981,13268,estimate
+Mexico City,Mexico,1982,13514,estimate
+Mexico City,Mexico,1983,13764,estimate
+Mexico City,Mexico,1984,14019,estimate
+Mexico City,Mexico,1985,14278,estimate
+Mexico City,Mexico,1986,14542,estimate
+Mexico City,Mexico,1987,14812,estimate
+Mexico City,Mexico,1988,15086,estimate
+Mexico City,Mexico,1989,15365,estimate
+Mexico City,Mexico,1990,15642,estimate
+Mexico City,Mexico,1991,15908,estimate
+Mexico City,Mexico,1992,16179,estimate
+Mexico City,Mexico,1993,16453,estimate
+Mexico City,Mexico,1994,16733,estimate
+Mexico City,Mexico,1995,17017,estimate
+Mexico City,Mexico,1996,17307,estimate
+Mexico City,Mexico,1997,17601,estimate
+Mexico City,Mexico,1998,17900,estimate
+Mexico City,Mexico,1999,18204,estimate
+Mexico City,Mexico,2000,18457,estimate
+Mexico City,Mexico,2001,18618,estimate
+Mexico City,Mexico,2002,18780,estimate
+Mexico City,Mexico,2003,18944,estimate
+Mexico City,Mexico,2004,19110,estimate
+Mexico City,Mexico,2005,19276,estimate
+Mexico City,Mexico,2006,19444,estimate
+Mexico City,Mexico,2007,19614,estimate
+Mexico City,Mexico,2008,19785,estimate
+Mexico City,Mexico,2009,19958,estimate
+Mexico City,Mexico,2010,20137,estimate
+Mexico City,Mexico,2011,20372,estimate
+Mexico City,Mexico,2012,20610,estimate
+Mexico City,Mexico,2013,20850,estimate
+Mexico City,Mexico,2014,21094,estimate
+Mexico City,Mexico,2015,21340,estimate
+Mexico City,Mexico,2016,21420,estimate
+Mexico City,Mexico,2017,21500,estimate
+Mexico City,Mexico,2018,21581,estimate
+Mexico City,Mexico,2019,21672,projection
+Mexico City,Mexico,2020,21782,projection
+Mexico City,Mexico,2021,21919,projection
+Mexico City,Mexico,2022,22085,projection
+Mexico City,Mexico,2023,22281,projection
+Mexico City,Mexico,2024,22505,projection
+Mexico City,Mexico,2025,22752,projection
+Mexico City,Mexico,2026,23017,projection
+Mexico City,Mexico,2027,23291,projection
+Mexico City,Mexico,2028,23563,projection
+Mexico City,Mexico,2029,23837,projection
+Mexico City,Mexico,2030,24111,projection
+Mexico City,Mexico,2031,24381,projection
+Mexico City,Mexico,2032,24648,projection
+Mexico City,Mexico,2033,24909,projection
+Mexico City,Mexico,2034,25165,projection
+Mexico City,Mexico,2035,25415,projection
+Lagos,Nigeria,1950,325,estimate
+Lagos,Nigeria,1951,342,estimate
+Lagos,Nigeria,1952,359,estimate
+Lagos,Nigeria,1953,386,estimate
+Lagos,Nigeria,1954,425,estimate
+Lagos,Nigeria,1955,468,estimate
+Lagos,Nigeria,1956,516,estimate
+Lagos,Nigeria,1957,569,estimate
+Lagos,Nigeria,1958,627,estimate
+Lagos,Nigeria,1959,692,estimate
+Lagos,Nigeria,1960,762,estimate
+Lagos,Nigeria,1961,840,estimate
+Lagos,Nigeria,1962,926,estimate
+Lagos,Nigeria,1963,1021,estimate
+Lagos,Nigeria,1964,1087,estimate
+Lagos,Nigeria,1965,1135,estimate
+Lagos,Nigeria,1966,1186,estimate
+Lagos,Nigeria,1967,1239,estimate
+Lagos,Nigeria,1968,1295,estimate
+Lagos,Nigeria,1969,1353,estimate
+Lagos,Nigeria,1970,1414,estimate
+Lagos,Nigeria,1971,1477,estimate
+Lagos,Nigeria,1972,1571,estimate
+Lagos,Nigeria,1973,1671,estimate
+Lagos,Nigeria,1974,1777,estimate
+Lagos,Nigeria,1975,1890,estimate
+Lagos,Nigeria,1976,2010,estimate
+Lagos,Nigeria,1977,2138,estimate
+Lagos,Nigeria,1978,2274,estimate
+Lagos,Nigeria,1979,2418,estimate
+Lagos,Nigeria,1980,2572,estimate
+Lagos,Nigeria,1981,2736,estimate
+Lagos,Nigeria,1982,2909,estimate
+Lagos,Nigeria,1983,3094,estimate
+Lagos,Nigeria,1984,3291,estimate
+Lagos,Nigeria,1985,3500,estimate
+Lagos,Nigeria,1986,3723,estimate
+Lagos,Nigeria,1987,3960,estimate
+Lagos,Nigeria,1988,4212,estimate
+Lagos,Nigeria,1989,4479,estimate
+Lagos,Nigeria,1990,4764,estimate
+Lagos,Nigeria,1991,5067,estimate
+Lagos,Nigeria,1992,5318,estimate
+Lagos,Nigeria,1993,5531,estimate
+Lagos,Nigeria,1994,5752,estimate
+Lagos,Nigeria,1995,5983,estimate
+Lagos,Nigeria,1996,6223,estimate
+Lagos,Nigeria,1997,6471,estimate
+Lagos,Nigeria,1998,6731,estimate
+Lagos,Nigeria,1999,7000,estimate
+Lagos,Nigeria,2000,7281,estimate
+Lagos,Nigeria,2001,7572,estimate
+Lagos,Nigeria,2002,7875,estimate
+Lagos,Nigeria,2003,8190,estimate
+Lagos,Nigeria,2004,8519,estimate
+Lagos,Nigeria,2005,8859,estimate
+Lagos,Nigeria,2006,9195,estimate
+Lagos,Nigeria,2007,9492,estimate
+Lagos,Nigeria,2008,9799,estimate
+Lagos,Nigeria,2009,10115,estimate
+Lagos,Nigeria,2010,10441,estimate
+Lagos,Nigeria,2011,10778,estimate
+Lagos,Nigeria,2012,11127,estimate
+Lagos,Nigeria,2013,11486,estimate
+Lagos,Nigeria,2014,11856,estimate
+Lagos,Nigeria,2015,12239,estimate
+Lagos,Nigeria,2016,12634,estimate
+Lagos,Nigeria,2017,13042,estimate
+Lagos,Nigeria,2018,13463,estimate
+Lagos,Nigeria,2019,13904,projection
+Lagos,Nigeria,2020,14368,projection
+Lagos,Nigeria,2021,14862,projection
+Lagos,Nigeria,2022,15388,projection
+Lagos,Nigeria,2023,15946,projection
+Lagos,Nigeria,2024,16536,projection
+Lagos,Nigeria,2025,17156,projection
+Lagos,Nigeria,2026,17804,projection
+Lagos,Nigeria,2027,18475,projection
+Lagos,Nigeria,2028,19166,projection
+Lagos,Nigeria,2029,19875,projection
+Lagos,Nigeria,2030,20600,projection
+Lagos,Nigeria,2031,21339,projection
+Lagos,Nigeria,2032,22091,projection
+Lagos,Nigeria,2033,22856,projection
+Lagos,Nigeria,2034,23632,projection
+Lagos,Nigeria,2035,24419,projection
+Karachi,Pakistan,1950,1055,estimate
+Karachi,Pakistan,1951,1147,estimate
+Karachi,Pakistan,1952,1210,estimate
+Karachi,Pakistan,1953,1276,estimate
+Karachi,Pakistan,1954,1346,estimate
+Karachi,Pakistan,1955,1419,estimate
+Karachi,Pakistan,1956,1497,estimate
+Karachi,Pakistan,1957,1579,estimate
+Karachi,Pakistan,1958,1666,estimate
+Karachi,Pakistan,1959,1757,estimate
+Karachi,Pakistan,1960,1853,estimate
+Karachi,Pakistan,1961,1954,estimate
+Karachi,Pakistan,1962,2058,estimate
+Karachi,Pakistan,1963,2168,estimate
+Karachi,Pakistan,1964,2283,estimate
+Karachi,Pakistan,1965,2405,estimate
+Karachi,Pakistan,1966,2533,estimate
+Karachi,Pakistan,1967,2668,estimate
+Karachi,Pakistan,1968,2811,estimate
+Karachi,Pakistan,1969,2961,estimate
+Karachi,Pakistan,1970,3119,estimate
+Karachi,Pakistan,1971,3285,estimate
+Karachi,Pakistan,1972,3461,estimate
+Karachi,Pakistan,1973,3631,estimate
+Karachi,Pakistan,1974,3806,estimate
+Karachi,Pakistan,1975,3989,estimate
+Karachi,Pakistan,1976,4182,estimate
+Karachi,Pakistan,1977,4383,estimate
+Karachi,Pakistan,1978,4594,estimate
+Karachi,Pakistan,1979,4815,estimate
+Karachi,Pakistan,1980,5048,estimate
+Karachi,Pakistan,1981,5267,estimate
+Karachi,Pakistan,1982,5449,estimate
+Karachi,Pakistan,1983,5637,estimate
+Karachi,Pakistan,1984,5832,estimate
+Karachi,Pakistan,1985,6033,estimate
+Karachi,Pakistan,1986,6241,estimate
+Karachi,Pakistan,1987,6456,estimate
+Karachi,Pakistan,1988,6679,estimate
+Karachi,Pakistan,1989,6909,estimate
+Karachi,Pakistan,1990,7147,estimate
+Karachi,Pakistan,1991,7394,estimate
+Karachi,Pakistan,1992,7649,estimate
+Karachi,Pakistan,1993,7912,estimate
+Karachi,Pakistan,1994,8185,estimate
+Karachi,Pakistan,1995,8467,estimate
+Karachi,Pakistan,1996,8760,estimate
+Karachi,Pakistan,1997,9062,estimate
+Karachi,Pakistan,1998,9346,estimate
+Karachi,Pakistan,1999,9583,estimate
+Karachi,Pakistan,2000,9825,estimate
+Karachi,Pakistan,2001,10073,estimate
+Karachi,Pakistan,2002,10328,estimate
+Karachi,Pakistan,2003,10589,estimate
+Karachi,Pakistan,2004,10857,estimate
+Karachi,Pakistan,2005,11132,estimate
+Karachi,Pakistan,2006,11413,estimate
+Karachi,Pakistan,2007,11702,estimate
+Karachi,Pakistan,2008,11998,estimate
+Karachi,Pakistan,2009,12301,estimate
+Karachi,Pakistan,2010,12612,estimate
+Karachi,Pakistan,2011,12931,estimate
+Karachi,Pakistan,2012,13258,estimate
+Karachi,Pakistan,2013,13593,estimate
+Karachi,Pakistan,2014,13937,estimate
+Karachi,Pakistan,2015,14289,estimate
+Karachi,Pakistan,2016,14651,estimate
+Karachi,Pakistan,2017,15021,estimate
+Karachi,Pakistan,2018,15400,estimate
+Karachi,Pakistan,2019,15741,projection
+Karachi,Pakistan,2020,16094,projection
+Karachi,Pakistan,2021,16459,projection
+Karachi,Pakistan,2022,16840,projection
+Karachi,Pakistan,2023,17236,projection
+Karachi,Pakistan,2024,17649,projection
+Karachi,Pakistan,2025,18077,projection
+Karachi,Pakistan,2026,18520,projection
+Karachi,Pakistan,2027,18978,projection
+Karachi,Pakistan,2028,19449,projection
+Karachi,Pakistan,2029,19934,projection
+Karachi,Pakistan,2030,20432,projection
+Karachi,Pakistan,2031,20944,projection
+Karachi,Pakistan,2032,21469,projection
+Karachi,Pakistan,2033,22007,projection
+Karachi,Pakistan,2034,22560,projection
+Karachi,Pakistan,2035,23128,projection
+Seoul,South Korea,1950,1021,estimate
+Seoul,South Korea,1951,1110,estimate
+Seoul,South Korea,1952,1208,estimate
+Seoul,South Korea,1953,1313,estimate
+Seoul,South Korea,1954,1428,estimate
+Seoul,South Korea,1955,1553,estimate
+Seoul,South Korea,1956,1689,estimate
+Seoul,South Korea,1957,1836,estimate
+Seoul,South Korea,1958,1997,estimate
+Seoul,South Korea,1959,2171,estimate
+Seoul,South Korea,1960,2361,estimate
+Seoul,South Korea,1961,2555,estimate
+Seoul,South Korea,1962,2754,estimate
+Seoul,South Korea,1963,2970,estimate
+Seoul,South Korea,1964,3202,estimate
+Seoul,South Korea,1965,3452,estimate
+Seoul,South Korea,1966,3722,estimate
+Seoul,South Korea,1967,4057,estimate
+Seoul,South Korea,1968,4439,estimate
+Seoul,South Korea,1969,4855,estimate
+Seoul,South Korea,1970,5312,estimate
+Seoul,South Korea,1971,5630,estimate
+Seoul,South Korea,1972,5904,estimate
+Seoul,South Korea,1973,6191,estimate
+Seoul,South Korea,1974,6492,estimate
+Seoul,South Korea,1975,6808,estimate
+Seoul,South Korea,1976,7087,estimate
+Seoul,South Korea,1977,7360,estimate
+Seoul,South Korea,1978,7644,estimate
+Seoul,South Korea,1979,7938,estimate
+Seoul,South Korea,1980,8244,estimate
+Seoul,South Korea,1981,8483,estimate
+Seoul,South Korea,1982,8688,estimate
+Seoul,South Korea,1983,8898,estimate
+Seoul,South Korea,1984,9114,estimate
+Seoul,South Korea,1985,9334,estimate
+Seoul,South Korea,1986,9559,estimate
+Seoul,South Korea,1987,9790,estimate
+Seoul,South Korea,1988,10027,estimate
+Seoul,South Korea,1989,10269,estimate
+Seoul,South Korea,1990,10518,estimate
+Seoul,South Korea,1991,10553,estimate
+Seoul,South Korea,1992,10478,estimate
+Seoul,South Korea,1993,10404,estimate
+Seoul,South Korea,1994,10329,estimate
+Seoul,South Korea,1995,10256,estimate
+Seoul,South Korea,1996,10180,estimate
+Seoul,South Korea,1997,10104,estimate
+Seoul,South Korea,1998,10029,estimate
+Seoul,South Korea,1999,9954,estimate
+Seoul,South Korea,2000,9879,estimate
+Seoul,South Korea,2001,9850,estimate
+Seoul,South Korea,2002,9843,estimate
+Seoul,South Korea,2003,9836,estimate
+Seoul,South Korea,2004,9829,estimate
+Seoul,South Korea,2005,9822,estimate
+Seoul,South Korea,2006,9817,estimate
+Seoul,South Korea,2007,9812,estimate
+Seoul,South Korea,2008,9806,estimate
+Seoul,South Korea,2009,9801,estimate
+Seoul,South Korea,2010,9796,estimate
+Seoul,South Korea,2011,9809,estimate
+Seoul,South Korea,2012,9831,estimate
+Seoul,South Korea,2013,9853,estimate
+Seoul,South Korea,2014,9875,estimate
+Seoul,South Korea,2015,9897,estimate
+Seoul,South Korea,2016,9919,estimate
+Seoul,South Korea,2017,9941,estimate
+Seoul,South Korea,2018,9963,estimate
+Seoul,South Korea,2019,9962,projection
+Seoul,South Korea,2020,9963,projection
+Seoul,South Korea,2021,9968,projection
+Seoul,South Korea,2022,9976,projection
+Seoul,South Korea,2023,9988,projection
+Seoul,South Korea,2024,10005,projection
+Seoul,South Korea,2025,10026,projection
+Seoul,South Korea,2026,10050,projection
+Seoul,South Korea,2027,10077,projection
+Seoul,South Korea,2028,10106,projection
+Seoul,South Korea,2029,10135,projection
+Seoul,South Korea,2030,10163,projection
+Seoul,South Korea,2031,10191,projection
+Seoul,South Korea,2032,10218,projection
+Seoul,South Korea,2033,10243,projection
+Seoul,South Korea,2034,10265,projection
+Seoul,South Korea,2035,10286,projection
+Moscow,Russia,1950,5356,estimate
+Moscow,Russia,1951,5433,estimate
+Moscow,Russia,1952,5510,estimate
+Moscow,Russia,1953,5588,estimate
+Moscow,Russia,1954,5668,estimate
+Moscow,Russia,1955,5749,estimate
+Moscow,Russia,1956,5831,estimate
+Moscow,Russia,1957,5914,estimate
+Moscow,Russia,1958,5998,estimate
+Moscow,Russia,1959,6083,estimate
+Moscow,Russia,1960,6170,estimate
+Moscow,Russia,1961,6258,estimate
+Moscow,Russia,1962,6347,estimate
+Moscow,Russia,1963,6437,estimate
+Moscow,Russia,1964,6529,estimate
+Moscow,Russia,1965,6622,estimate
+Moscow,Russia,1966,6716,estimate
+Moscow,Russia,1967,6812,estimate
+Moscow,Russia,1968,6909,estimate
+Moscow,Russia,1969,7007,estimate
+Moscow,Russia,1970,7106,estimate
+Moscow,Russia,1971,7207,estimate
+Moscow,Russia,1972,7309,estimate
+Moscow,Russia,1973,7412,estimate
+Moscow,Russia,1974,7517,estimate
+Moscow,Russia,1975,7623,estimate
+Moscow,Russia,1976,7731,estimate
+Moscow,Russia,1977,7840,estimate
+Moscow,Russia,1978,7950,estimate
+Moscow,Russia,1979,8050,estimate
+Moscow,Russia,1980,8136,estimate
+Moscow,Russia,1981,8223,estimate
+Moscow,Russia,1982,8311,estimate
+Moscow,Russia,1983,8400,estimate
+Moscow,Russia,1984,8489,estimate
+Moscow,Russia,1985,8580,estimate
+Moscow,Russia,1986,8672,estimate
+Moscow,Russia,1987,8764,estimate
+Moscow,Russia,1988,8858,estimate
+Moscow,Russia,1989,8933,estimate
+Moscow,Russia,1990,8987,estimate
+Moscow,Russia,1991,9041,estimate
+Moscow,Russia,1992,9068,estimate
+Moscow,Russia,1993,9067,estimate
+Moscow,Russia,1994,9111,estimate
+Moscow,Russia,1995,9201,estimate
+Moscow,Russia,1996,9334,estimate
+Moscow,Russia,1997,9513,estimate
+Moscow,Russia,1998,9682,estimate
+Moscow,Russia,1999,9842,estimate
+Moscow,Russia,2000,10005,estimate
+Moscow,Russia,2001,10169,estimate
+Moscow,Russia,2002,10337,estimate
+Moscow,Russia,2003,10480,estimate
+Moscow,Russia,2004,10615,estimate
+Moscow,Russia,2005,10751,estimate
+Moscow,Russia,2006,10890,estimate
+Moscow,Russia,2007,11030,estimate
+Moscow,Russia,2008,11172,estimate
+Moscow,Russia,2009,11316,estimate
+Moscow,Russia,2010,11461,estimate
+Moscow,Russia,2011,11584,estimate
+Moscow,Russia,2012,11699,estimate
+Moscow,Russia,2013,11814,estimate
+Moscow,Russia,2014,11931,estimate
+Moscow,Russia,2015,12049,estimate
+Moscow,Russia,2016,12168,estimate
+Moscow,Russia,2017,12288,estimate
+Moscow,Russia,2018,12410,estimate
+Moscow,Russia,2019,12476,projection
+Moscow,Russia,2020,12538,projection
+Moscow,Russia,2021,12593,projection
+Moscow,Russia,2022,12641,projection
+Moscow,Russia,2023,12680,projection
+Moscow,Russia,2024,12712,projection
+Moscow,Russia,2025,12737,projection
+Moscow,Russia,2026,12757,projection
+Moscow,Russia,2027,12771,projection
+Moscow,Russia,2028,12781,projection
+Moscow,Russia,2029,12789,projection
+Moscow,Russia,2030,12796,projection
+Moscow,Russia,2031,12801,projection
+Moscow,Russia,2032,12806,projection
+Moscow,Russia,2033,12810,projection
+Moscow,Russia,2034,12816,projection
+Moscow,Russia,2035,12823,projection
+London,United Kingdom,1950,8361,estimate
+London,United Kingdom,1951,8344,estimate
+London,United Kingdom,1952,8328,estimate
+London,United Kingdom,1953,8311,estimate
+London,United Kingdom,1954,8294,estimate
+London,United Kingdom,1955,8278,estimate
+London,United Kingdom,1956,8261,estimate
+London,United Kingdom,1957,8245,estimate
+London,United Kingdom,1958,8229,estimate
+London,United Kingdom,1959,8212,estimate
+London,United Kingdom,1960,8196,estimate
+London,United Kingdom,1961,8168,estimate
+London,United Kingdom,1962,8092,estimate
+London,United Kingdom,1963,8017,estimate
+London,United Kingdom,1964,7942,estimate
+London,United Kingdom,1965,7869,estimate
+London,United Kingdom,1966,7795,estimate
+London,United Kingdom,1967,7723,estimate
+London,United Kingdom,1968,7651,estimate
+London,United Kingdom,1969,7580,estimate
+London,United Kingdom,1970,7509,estimate
+London,United Kingdom,1971,7438,estimate
+London,United Kingdom,1972,7358,estimate
+London,United Kingdom,1973,7279,estimate
+London,United Kingdom,1974,7201,estimate
+London,United Kingdom,1975,7124,estimate
+London,United Kingdom,1976,7048,estimate
+London,United Kingdom,1977,6973,estimate
+London,United Kingdom,1978,6898,estimate
+London,United Kingdom,1979,6824,estimate
+London,United Kingdom,1980,6751,estimate
+London,United Kingdom,1981,6699,estimate
+London,United Kingdom,1982,6709,estimate
+London,United Kingdom,1983,6720,estimate
+London,United Kingdom,1984,6730,estimate
+London,United Kingdom,1985,6741,estimate
+London,United Kingdom,1986,6752,estimate
+London,United Kingdom,1987,6762,estimate
+London,United Kingdom,1988,6773,estimate
+London,United Kingdom,1989,6784,estimate
+London,United Kingdom,1990,6794,estimate
+London,United Kingdom,1991,6841,estimate
+London,United Kingdom,1992,6888,estimate
+London,United Kingdom,1993,6935,estimate
+London,United Kingdom,1994,6982,estimate
+London,United Kingdom,1995,7030,estimate
+London,United Kingdom,1996,7078,estimate
+London,United Kingdom,1997,7126,estimate
+London,United Kingdom,1998,7174,estimate
+London,United Kingdom,1999,7223,estimate
+London,United Kingdom,2000,7273,estimate
+London,United Kingdom,2001,7322,estimate
+London,United Kingdom,2002,7367,estimate
+London,United Kingdom,2003,7411,estimate
+London,United Kingdom,2004,7456,estimate
+London,United Kingdom,2005,7501,estimate
+London,United Kingdom,2006,7547,estimate
+London,United Kingdom,2007,7668,estimate
+London,United Kingdom,2008,7792,estimate
+London,United Kingdom,2009,7917,estimate
+London,United Kingdom,2010,8044,estimate
+London,United Kingdom,2011,8174,estimate
+London,United Kingdom,2012,8293,estimate
+London,United Kingdom,2013,8414,estimate
+London,United Kingdom,2014,8537,estimate
+London,United Kingdom,2015,8661,estimate
+London,United Kingdom,2016,8788,estimate
+London,United Kingdom,2017,8916,estimate
+London,United Kingdom,2018,9046,estimate
+London,United Kingdom,2019,9177,projection
+London,United Kingdom,2020,9304,projection
+London,United Kingdom,2021,9426,projection
+London,United Kingdom,2022,9541,projection
+London,United Kingdom,2023,9648,projection
+London,United Kingdom,2024,9748,projection
+London,United Kingdom,2025,9841,projection
+London,United Kingdom,2026,9927,projection
+London,United Kingdom,2027,10008,projection
+London,United Kingdom,2028,10084,projection
+London,United Kingdom,2029,10158,projection
+London,United Kingdom,2030,10228,projection
+London,United Kingdom,2031,10297,projection
+London,United Kingdom,2032,10363,projection
+London,United Kingdom,2033,10429,projection
+London,United Kingdom,2034,10493,projection
+London,United Kingdom,2035,10556,projection
+Chicago,United States,1950,4999,estimate
+Chicago,United States,1951,5107,estimate
+Chicago,United States,1952,5218,estimate
+Chicago,United States,1953,5331,estimate
+Chicago,United States,1954,5447,estimate
+Chicago,United States,1955,5565,estimate
+Chicago,United States,1956,5685,estimate
+Chicago,United States,1957,5808,estimate
+Chicago,United States,1958,5934,estimate
+Chicago,United States,1959,6063,estimate
+Chicago,United States,1960,6183,estimate
+Chicago,United States,1961,6272,estimate
+Chicago,United States,1962,6361,estimate
+Chicago,United States,1963,6453,estimate
+Chicago,United States,1964,6545,estimate
+Chicago,United States,1965,6639,estimate
+Chicago,United States,1966,6734,estimate
+Chicago,United States,1967,6830,estimate
+Chicago,United States,1968,6928,estimate
+Chicago,United States,1969,7028,estimate
+Chicago,United States,1970,7106,estimate
+Chicago,United States,1971,7117,estimate
+Chicago,United States,1972,7128,estimate
+Chicago,United States,1973,7139,estimate
+Chicago,United States,1974,7149,estimate
+Chicago,United States,1975,7160,estimate
+Chicago,United States,1976,7171,estimate
+Chicago,United States,1977,7182,estimate
+Chicago,United States,1978,7193,estimate
+Chicago,United States,1979,7204,estimate
+Chicago,United States,1980,7216,estimate
+Chicago,United States,1981,7230,estimate
+Chicago,United States,1982,7244,estimate
+Chicago,United States,1983,7257,estimate
+Chicago,United States,1984,7271,estimate
+Chicago,United States,1985,7285,estimate
+Chicago,United States,1986,7299,estimate
+Chicago,United States,1987,7313,estimate
+Chicago,United States,1988,7327,estimate
+Chicago,United States,1989,7341,estimate
+Chicago,United States,1990,7374,estimate
+Chicago,United States,1991,7464,estimate
+Chicago,United States,1992,7556,estimate
+Chicago,United States,1993,7649,estimate
+Chicago,United States,1994,7743,estimate
+Chicago,United States,1995,7839,estimate
+Chicago,United States,1996,7935,estimate
+Chicago,United States,1997,8033,estimate
+Chicago,United States,1998,8132,estimate
+Chicago,United States,1999,8232,estimate
+Chicago,United States,2000,8315,estimate
+Chicago,United States,2001,8345,estimate
+Chicago,United States,2002,8374,estimate
+Chicago,United States,2003,8404,estimate
+Chicago,United States,2004,8434,estimate
+Chicago,United States,2005,8464,estimate
+Chicago,United States,2006,8494,estimate
+Chicago,United States,2007,8525,estimate
+Chicago,United States,2008,8555,estimate
+Chicago,United States,2009,8585,estimate
+Chicago,United States,2010,8616,estimate
+Chicago,United States,2011,8646,estimate
+Chicago,United States,2012,8677,estimate
+Chicago,United States,2013,8708,estimate
+Chicago,United States,2014,8739,estimate
+Chicago,United States,2015,8770,estimate
+Chicago,United States,2016,8801,estimate
+Chicago,United States,2017,8833,estimate
+Chicago,United States,2018,8864,estimate
+Chicago,United States,2019,8862,projection
+Chicago,United States,2020,8865,projection
+Chicago,United States,2021,8877,projection
+Chicago,United States,2022,8901,projection
+Chicago,United States,2023,8937,projection
+Chicago,United States,2024,8984,projection
+Chicago,United States,2025,9042,projection
+Chicago,United States,2026,9109,projection
+Chicago,United States,2027,9182,projection
+Chicago,United States,2028,9260,projection
+Chicago,United States,2029,9341,projection
+Chicago,United States,2030,9424,projection
+Chicago,United States,2031,9506,projection
+Chicago,United States,2032,9588,projection
+Chicago,United States,2033,9670,projection
+Chicago,United States,2034,9750,projection
+Chicago,United States,2035,9830,projection
+Los Angeles,United States,1950,4046,estimate
+Los Angeles,United States,1951,4246,estimate
+Los Angeles,United States,1952,4457,estimate
+Los Angeles,United States,1953,4678,estimate
+Los Angeles,United States,1954,4911,estimate
+Los Angeles,United States,1955,5154,estimate
+Los Angeles,United States,1956,5411,estimate
+Los Angeles,United States,1957,5679,estimate
+Los Angeles,United States,1958,5961,estimate
+Los Angeles,United States,1959,6256,estimate
+Los Angeles,United States,1960,6530,estimate
+Los Angeles,United States,1961,6696,estimate
+Los Angeles,United States,1962,6867,estimate
+Los Angeles,United States,1963,7043,estimate
+Los Angeles,United States,1964,7223,estimate
+Los Angeles,United States,1965,7408,estimate
+Los Angeles,United States,1966,7597,estimate
+Los Angeles,United States,1967,7791,estimate
+Los Angeles,United States,1968,7991,estimate
+Los Angeles,United States,1969,8195,estimate
+Los Angeles,United States,1970,8378,estimate
+Los Angeles,United States,1971,8484,estimate
+Los Angeles,United States,1972,8593,estimate
+Los Angeles,United States,1973,8702,estimate
+Los Angeles,United States,1974,8813,estimate
+Los Angeles,United States,1975,8926,estimate
+Los Angeles,United States,1976,9039,estimate
+Los Angeles,United States,1977,9155,estimate
+Los Angeles,United States,1978,9271,estimate
+Los Angeles,United States,1979,9389,estimate
+Los Angeles,United States,1980,9512,estimate
+Los Angeles,United States,1981,9642,estimate
+Los Angeles,United States,1982,9774,estimate
+Los Angeles,United States,1983,9908,estimate
+Los Angeles,United States,1984,10044,estimate
+Los Angeles,United States,1985,10181,estimate
+Los Angeles,United States,1986,10321,estimate
+Los Angeles,United States,1987,10462,estimate
+Los Angeles,United States,1988,10606,estimate
+Los Angeles,United States,1989,10751,estimate
+Los Angeles,United States,1990,10883,estimate
+Los Angeles,United States,1991,10973,estimate
+Los Angeles,United States,1992,11064,estimate
+Los Angeles,United States,1993,11154,estimate
+Los Angeles,United States,1994,11246,estimate
+Los Angeles,United States,1995,11339,estimate
+Los Angeles,United States,1996,11432,estimate
+Los Angeles,United States,1997,11526,estimate
+Los Angeles,United States,1998,11621,estimate
+Los Angeles,United States,1999,11717,estimate
+Los Angeles,United States,2000,11798,estimate
+Los Angeles,United States,2001,11834,estimate
+Los Angeles,United States,2002,11870,estimate
+Los Angeles,United States,2003,11906,estimate
+Los Angeles,United States,2004,11942,estimate
+Los Angeles,United States,2005,11978,estimate
+Los Angeles,United States,2006,12014,estimate
+Los Angeles,United States,2007,12050,estimate
+Los Angeles,United States,2008,12087,estimate
+Los Angeles,United States,2009,12123,estimate
+Los Angeles,United States,2010,12160,estimate
+Los Angeles,United States,2011,12197,estimate
+Los Angeles,United States,2012,12234,estimate
+Los Angeles,United States,2013,12271,estimate
+Los Angeles,United States,2014,12308,estimate
+Los Angeles,United States,2015,12345,estimate
+Los Angeles,United States,2016,12383,estimate
+Los Angeles,United States,2017,12420,estimate
+Los Angeles,United States,2018,12458,estimate
+Los Angeles,United States,2019,12448,projection
+Los Angeles,United States,2020,12447,projection
+Los Angeles,United States,2021,12459,projection
+Los Angeles,United States,2022,12488,projection
+Los Angeles,United States,2023,12534,projection
+Los Angeles,United States,2024,12598,projection
+Los Angeles,United States,2025,12678,projection
+Los Angeles,United States,2026,12770,projection
+Los Angeles,United States,2027,12872,projection
+Los Angeles,United States,2028,12981,projection
+Los Angeles,United States,2029,13094,projection
+Los Angeles,United States,2030,13209,projection
+Los Angeles,United States,2031,13325,projection
+Los Angeles,United States,2032,13440,projection
+Los Angeles,United States,2033,13554,projection
+Los Angeles,United States,2034,13667,projection
+Los Angeles,United States,2035,13778,projection
+New York,United States,1950,12338,estimate
+New York,United States,1951,12510,estimate
+New York,United States,1952,12684,estimate
+New York,United States,1953,12860,estimate
+New York,United States,1954,13038,estimate
+New York,United States,1955,13219,estimate
+New York,United States,1956,13403,estimate
+New York,United States,1957,13589,estimate
+New York,United States,1958,13778,estimate
+New York,United States,1959,13969,estimate
+New York,United States,1960,14164,estimate
+New York,United States,1961,14360,estimate
+New York,United States,1962,14560,estimate
+New York,United States,1963,14763,estimate
+New York,United States,1964,14969,estimate
+New York,United States,1965,15177,estimate
+New York,United States,1966,15388,estimate
+New York,United States,1967,15602,estimate
+New York,United States,1968,15820,estimate
+New York,United States,1969,16040,estimate
+New York,United States,1970,16191,estimate
+New York,United States,1971,16129,estimate
+New York,United States,1972,16066,estimate
+New York,United States,1973,16004,estimate
+New York,United States,1974,15942,estimate
+New York,United States,1975,15880,estimate
+New York,United States,1976,15819,estimate
+New York,United States,1977,15758,estimate
+New York,United States,1978,15697,estimate
+New York,United States,1979,15636,estimate
+New York,United States,1980,15601,estimate
+New York,United States,1981,15646,estimate
+New York,United States,1982,15691,estimate
+New York,United States,1983,15736,estimate
+New York,United States,1984,15782,estimate
+New York,United States,1985,15827,estimate
+New York,United States,1986,15872,estimate
+New York,United States,1987,15918,estimate
+New York,United States,1988,15964,estimate
+New York,United States,1989,16009,estimate
+New York,United States,1990,16086,estimate
+New York,United States,1991,16253,estimate
+New York,United States,1992,16423,estimate
+New York,United States,1993,16595,estimate
+New York,United States,1994,16768,estimate
+New York,United States,1995,16943,estimate
+New York,United States,1996,17120,estimate
+New York,United States,1997,17298,estimate
+New York,United States,1998,17479,estimate
+New York,United States,1999,17661,estimate
+New York,United States,2000,17813,estimate
+New York,United States,2001,17868,estimate
+New York,United States,2002,17922,estimate
+New York,United States,2003,17977,estimate
+New York,United States,2004,18032,estimate
+New York,United States,2005,18087,estimate
+New York,United States,2006,18142,estimate
+New York,United States,2007,18198,estimate
+New York,United States,2008,18254,estimate
+New York,United States,2009,18309,estimate
+New York,United States,2010,18365,estimate
+New York,United States,2011,18421,estimate
+New York,United States,2012,18478,estimate
+New York,United States,2013,18534,estimate
+New York,United States,2014,18591,estimate
+New York,United States,2015,18648,estimate
+New York,United States,2016,18705,estimate
+New York,United States,2017,18762,estimate
+New York,United States,2018,18819,estimate
+New York,United States,2019,18805,projection
+New York,United States,2020,18804,projection
+New York,United States,2021,18823,projection
+New York,United States,2022,18867,projection
+New York,United States,2023,18937,projection
+New York,United States,2024,19034,projection
+New York,United States,2025,19154,projection
+New York,United States,2026,19293,projection
+New York,United States,2027,19448,projection
+New York,United States,2028,19613,projection
+New York,United States,2029,19784,projection
+New York,United States,2030,19958,projection
+New York,United States,2031,20132,projection
+New York,United States,2032,20306,projection
+New York,United States,2033,20479,projection
+New York,United States,2034,20649,projection
+New York,United States,2035,20817,projection

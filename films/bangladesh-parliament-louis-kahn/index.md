@@ -1,6 +1,6 @@
 # Why is Bangladesh's parliament building so famous?
 
-Each Dot film: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-22)
+Each Dot film: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=pXHmZOSQNV0
 Page: https://eachdot.org/films/bangladesh-parliament-louis-kahn/
 Genres: Architecture, Design, History, Engineering, Maths, Biography
@@ -15,6 +15,24 @@ Jatiya Sangsad Bhaban, Bangladesh's parliament in Dhaka, was designed by Louis K
 - **354**: Seats in the octagonal assembly chamber at the centre
 - **9**: Blocks locked together to read as one building
 - **1982**: The year it opened, after war in 1971 and Kahn's death in 1974
+
+## Quick answers
+
+### Who designed Bangladesh's parliament building?
+
+The American architect Louis Kahn, from 1962. Bengali architect Muzharul Islam was given the job first and passed it on because he wanted a world master. Kahn had taught at Yale.
+
+### Why does the building have big circles and triangles?
+
+They are openings in an outer wall that takes the sun and the rain and lets air move through. Kahn had studied Roman ruins, with thick walls, deep shadow and no glass.
+
+### What are the white lines on the concrete?
+
+Strips of white marble. The concrete was placed by hand, about five feet at a time, and every pour left a rough seam. Kahn covered each seam with marble.
+
+### How long did the parliament take to build?
+
+It was designed from 1962 and opened in 1982. War stopped the work in 1971, and Kahn died in 1974 with the building about three-quarters done.
 
 ## Chapters
 

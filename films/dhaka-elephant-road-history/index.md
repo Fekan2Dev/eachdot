@@ -1,6 +1,6 @@
 # Why does Dhaka have an Elephant Road?
 
-Each Dot film: "Why Does Dhaka Have an Elephant Road?" (2:57, published 2026-12-27, updated 2026-12-27)
+Each Dot film: "Why Does Dhaka Have an Elephant Road?" (2:57, published 2026-12-27, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=94XyCq2ZqsM
 Page: https://eachdot.org/films/dhaka-elephant-road-history/
 Genres: Animals, History, Language, Cities, Transport, Science
@@ -15,6 +15,24 @@ Dhaka, the capital of Bangladesh, once kept elephants in the city. In 1824 a vis
 - **About 130**: Elephants that arrived in May 1876 from hills 200 miles away
 - **500 horses**: What experienced men in the Mughal Empire valued a good elephant at
 - **About 5 kg**: An elephant's brain, the heaviest of any land animal
+
+## Quick answers
+
+### What do Hatirpool and Hatirjheel mean?
+
+Hatirpool means Elephant's Bridge and Hatirjheel means Elephant's Lake. People say the bridge was on the elephants' way and the lake was their bathtub.
+
+### Why were elephants kept in Dhaka?
+
+Dhaka is where wild elephants were trained. An elephant could carry loads, pull heavy things and carry important people. In 1876 about 130 of them walked in from hills 200 miles away.
+
+### How many elephants lived in Dhaka?
+
+Up to 300, by the count Reginald Heber recorded on his visit in 1824.
+
+### Are there still elephants in Dhaka?
+
+The herds are long gone. What is left is the names on the map: Elephant Road, Hatirpool, Hatirjheel and Hatir Ghat.
 
 ## Chapters
 

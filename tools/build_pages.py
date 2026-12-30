@@ -64,14 +64,14 @@ def clean_title(t):
     return re.sub(r"\s*#\w+", "", t).strip()
 
 
-def cut(text, n):
+def cut(text, n, floor=0.45):
     """Shorten at a sentence end within n characters, else at a word."""
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= n:
         return text
     part = text[:n]
-    m = list(re.finditer(r"[.!?](?=\s)", part))
-    if m and m[-1].end() > n * 0.45:
+    m = list(re.finditer(r"(?<!\bNo)[.!?](?=\s)", part))
+    if m and m[-1].end() > n * floor:
         return part[:m[-1].end()]
     return part[:part.rfind(" ")].rstrip(",;:") + "…"
 
@@ -243,7 +243,13 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="{img}">
+<meta property="og:image:width" content="{1280 if image else 1200}">
+<meta property="og:image:height" content="{720 if image else 630}">
+<meta property="og:image:alt" content="{esc(title)}">
+<meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(title)}">
+<meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{img}">
 {extra}<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>
 </head>
@@ -479,7 +485,7 @@ def main():
         url, fid = b["url"], b["id"]
         cues = read_srt(DOCS / b["srt"])
         parts = transcript_parts(cues, b["chapters"])
-        modified = changed("film:" + b["slug"], json.dumps([b["question"], b["answer"], b["facts"], b["sources"], b["desc"], parts]))
+        modified = changed("film:" + b["slug"], json.dumps([b["question"], b["answer"], b["facts"], b["sources"], b["desc"], parts, b.get("qa"), b.get("table")]))
         if modified < b["date"][:10]:
             modified = b["date"][:10]
         b["modified"] = modified
@@ -514,6 +520,16 @@ def main():
                 {"@type": "ListItem", "position": 1, "name": "Each Dot", "item": SITE},
                 {"@type": "ListItem", "position": 2, "name": "Films", "item": SITE + "films/"},
                 {"@type": "ListItem", "position": 3, "name": b["question"], "item": url}]}]}
+        if b.get("about"):
+            things = [{"@type": "Thing", "name": a["name"], "sameAs": ["https://en.wikipedia.org/wiki/" + a["wiki"], "https://www.wikidata.org/wiki/" + a["q"]]} for a in b["about"]]
+            video["about"] = things
+            ld["@graph"][3]["about"] = things
+        if b.get("table", {}).get("csv"):
+            t_ = b["table"]
+            ld["@graph"].append({"@type": "Dataset", "@id": url + "#data", "name": t_["dataset"], "description": t_["dataset_desc"], "url": url + "#data",
+                                 "license": t_["license"], "temporalCoverage": t_["coverage"], "isAccessibleForFree": True, "creator": {"@id": SITE + "#org"},
+                                 "dateModified": modified, "isBasedOn": [s["url"] for s in b["sources"] if s.get("url")][:3],
+                                 "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": SITE + "data/" + t_["csv"]}]})
         facts = "".join(f"<li><b>{esc(x['value'])}</b>{esc(x['label'])}</li>" for x in b["facts"])
         tids = {s for n, s, p in parts if n}
         chap = "".join(f'<li><a class="mono" href="https://www.youtube.com/watch?v={fid}&amp;t={s}s">{esc(l)}</a><a href="{"#t%d" % s if s in tids else "https://www.youtube.com/watch?v=%s&amp;t=%ds" % (fid, s)}">{esc(n)}</a></li>'
@@ -528,6 +544,15 @@ def main():
         if b.get("place"):
             pl = b["place"]
             where = f'<h2>Where it happens</h2><div class="where">{mini_globe(pl["lat"], pl["lon"])}<div><b>{esc(pl["name"])}</b><p class="mono">{abs(pl["lat"]):.2f}° {"N" if pl["lat"] >= 0 else "S"}, {abs(pl["lon"]):.2f}° {"E" if pl["lon"] >= 0 else "W"}</p></div></div>'
+        qa_html = ('<h2>Quick answers</h2><div class="qa">' + "".join(f'<h3>{esc(x["q"])}</h3><p>{esc(x["a"])}</p>' for x in b["qa"]) + "</div>") if b.get("qa") else ""
+        tb, table_html = b.get("table"), ""
+        if tb:
+            unit = lambda c: re.sub(r"(?<=\d) (?=(M|B|BCE)\b)", "\u00a0", esc(c))  # never leave a unit alone on a line
+            cols = "".join(f'<th scope="col">{esc(h)}</th>' for h in tb["head"])
+            body = "".join("<tr>" + "".join((f'<th scope="row">{esc(c)}</th>' if i == 0 else f"<td>{unit(c)}</td>") for i, c in enumerate(row)) + "</tr>" for row in tb["rows"])
+            csv_link = f' <a href="{SITE}data/{tb["csv"]}" download>Download the data (CSV)</a>' if tb.get("csv") else ""
+            table_html = (f'<h2 id="data">{esc(tb["title"])}</h2><div class="tbl" tabindex="0" role="region" aria-label="{esc(tb["title"])}"><table><thead><tr>{cols}</tr></thead><tbody>{body}</tbody></table></div>'
+                          f'<p class="tbl-note">{esc(tb["note"])}{csv_link}</p>')
         q = ""
         if b.get("closing_question"):
             q = f'<div class="q"><span class="kicker">Question for you</span><p>{esc(b["closing_question"])}</p><a class="btn" data-external href="https://www.youtube.com/watch?v={fid}" target="_blank" rel="noopener">Answer on YouTube →</a></div>'
@@ -538,10 +563,12 @@ def main():
 <p class="updated">{mmss(b['secs'])} · {esc(b['format'])} · Published <time datetime="{b['date'][:10]}">{nice_date(b['date'])}</time>{' · Updated <time datetime="' + modified + '">' + nice_date(modified) + '</time>' if modified != b['date'][:10] else ''}</p>
 {genre_tags(b)}
 <div class="answer"><span class="kicker">Short answer</span><p>{esc(b['answer'])}</p></div>
-<div class="video lite" data-yt="{fid}" data-title="{esc(b['title'])}"><img src="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{fid}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 760px" alt="" width="1280" height="720" fetchpriority="high"><a class="lite-play" href="https://www.youtube.com/watch?v={fid}" aria-label="Play the film: {esc(b['title'])}"><i></i></a></div>
+<div class="video lite" data-yt="{fid}" data-title="{esc(b['title'])}"><img src="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{fid}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 760px" alt="Film cover: {esc(b['title'])}" width="1280" height="720" fetchpriority="high"><a class="lite-play" href="https://www.youtube.com/watch?v={fid}" aria-label="Play the film: {esc(b['title'])}"><i></i></a></div>
 <div class="share-row"><span class="mono">Share</span><button class="pill" type="button" data-share="{url}">Copy link</button><a class="pill" href="https://wa.me/?text={quote(b['question'] + ' ' + url)}">WhatsApp</a><a class="pill" href="https://x.com/intent/post?text={quote(b['question'])}&amp;url={quote(url)}">X</a><a class="pill" href="https://www.facebook.com/sharer/sharer.php?u={quote(url)}">Facebook</a><a class="pill" href="https://www.linkedin.com/sharing/share-offsite/?url={quote(url)}">LinkedIn</a><span class="spacer"></span><a class="yt-out" href="https://www.youtube.com/watch?v={fid}">Watch on YouTube ↗</a></div>
 {short_html}
 <h2>Key facts</h2><ul class="facts">{facts}</ul>
+{table_html}
+{qa_html}
 {'<h2>Chapters</h2><ul class="chap">' + chap + '</ul>' if chap else ''}
 {where}
 <h2>Full transcript</h2><div class="transcript">{tx}</div>
@@ -555,11 +582,20 @@ def main():
                  f'<link rel="alternate" type="text/markdown" href="{url}index.md">\n')
         out = WEB / "films" / b["slug"]
         out.mkdir(parents=True, exist_ok=True)
-        (out / "index.html").write_text(head(f"{b['question']} | Each Dot", cut(b["answer"], 158), url, ld, b["thumb"], "video.other", extra)
+        (out / "index.html").write_text(head(f"{b['question']} | Each Dot", cut(b["answer"], 158, .7), url, ld, b["thumb"], "video.other", extra)
                                        + nav("films") + main_html + footer(), encoding="utf-8")
         md = [f"# {b['question']}", "", f"Each Dot film: \"{b['title']}\" ({mmss(b['secs'])}, published {b['date'][:10]}, updated {modified})",
               f"Video: https://www.youtube.com/watch?v={fid}", f"Page: {url}", f"Genres: {', '.join(b['genres'])}", "", "## Short answer", "", b["answer"], "", "## Key facts", ""]
         md += [f"- **{x['value']}**: {x['label']}" for x in b["facts"]]
+        if tb:
+            md += ["", "## " + tb["title"], "", "| " + " | ".join(tb["head"]) + " |", "|" + " --- |" * len(tb["head"])]
+            md += ["| " + " | ".join(row) + " |" for row in tb["rows"]] + ["", tb["note"]]
+            if tb.get("csv"):
+                md += ["", f"Data file: {SITE}data/{tb['csv']}"]
+        if b.get("qa"):
+            md += ["", "## Quick answers"]
+            for x in b["qa"]:
+                md += ["", "### " + x["q"], "", x["a"]]
         if b["chapters"]:
             md += ["", "## Chapters", ""] + [f"- {l} {n}" for _, l, n in b["chapters"]]
         md += ["", "## Transcript", ""]
@@ -651,7 +687,8 @@ def main():
     up_shorts = [x for x in ups if x["kind"] == "short"]
     out_shorts = [x for x in up_shorts if x["state"] == "out"]
     fresh = [x for x in reversed(out_shorts) if tag(x["at"])]
-    rest = sorted(shorts + [x for x in out_shorts if x not in fresh], key=lambda y: -y.get("views", 0))
+    out_ids = {x["id"] for x in out_shorts}
+    rest = sorted([x for x in shorts if x["id"] not in out_ids] + [x for x in out_shorts if x not in fresh], key=lambda y: -y.get("views", 0))
     shorts_html = "".join(soon_short(x) for x in up_shorts if x["state"] != "out") + "".join(short_card(x) for x in fresh + rest)
     have = {x["id"] for x in built}
     soon_films = "".join(soon_film(x) for x in ups if x["kind"] == "film" and x["id"] not in have)
@@ -729,7 +766,7 @@ def main():
          "mainEntity": {"@type": "ItemList", "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "url": b["url"], "name": b["question"]} for i, b in enumerate(newest)]}}]}
     home_desc = INTRO + " Short explainer films in maps, numbers and drawings, each with a short answer, key facts, transcript and sources."
-    (WEB / "index.html").write_text(head("Each Dot: short explainer films on history, cities and data", cut(home_desc, 160), SITE, home_ld)
+    (WEB / "index.html").write_text(head("Each Dot: short explainer films on history, cities and data", cut(home_desc, 160, .7), SITE, home_ld)
                                     + nav() + home_main + footer(f'\n<script src="{SITE}assets/globe.js?v={ver("globe.js")}" defer></script>'), encoding="utf-8")
 
     # ----- all films -----
@@ -779,7 +816,7 @@ def main():
           f"<url><loc>{SITE}</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
           f"<url><loc>{SITE}films/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
           f"<url><loc>{SITE}facts/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>"]
-    sm.append(f"<url><loc>{SITE}carousels/</loc></url>")
+    sm.append(f"<url><loc>{SITE}carousels/</loc><lastmod>{changed('page:carousels/', (WEB / 'tools/downloads.json').read_text())}</lastmod></url>")
     for p in ("about/", "method/"):
         sm.append(f"<url><loc>{SITE}{p}</loc><lastmod>{state['page:' + p]['modified']}</lastmod></url>")
     for b in built:
@@ -870,7 +907,7 @@ def prose_pages(built, st):
               {"@type": "AboutPage" if slug == "about/" else "WebPage", "@id": SITE + slug, "url": SITE + slug, "name": title,
                "dateModified": st[key]["modified"], "isPartOf": {"@id": SITE + "#site"}, "about": {"@id": SITE + "#org"}}]}
         (WEB / slug).mkdir(exist_ok=True)
-        (WEB / slug / "index.html").write_text(head(title, cut(desc, 160), SITE + slug, ld) + nav(slug.strip("/")) + body + footer(), encoding="utf-8")
+        (WEB / slug / "index.html").write_text(head(title, cut(desc, 160, .7), SITE + slug, ld) + nav(slug.strip("/")) + body + footer(), encoding="utf-8")
     nf = f"""<main id="main" class="narrow prose"><h1>This dot isn't connected.</h1>
 <p class="lead">The page you asked for isn't here. It may have moved.</p>
 <div class="actions"><a class="btn y" href="{SITE}films/">See all films</a><a class="btn" href="{SITE}">Go home</a></div></main>
@@ -947,7 +984,11 @@ def build_packs():
 </form></dialog>
 """
     gp = head("Free carousels to download | Each Dot", f"Download all {len(dl)} Each Dot carousels as free PDFs: the parliament, the taka, the flag, muslin, the Sundarbans and more.", SITE + "carousels/",
-              {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Free Each Dot carousels", "url": SITE + "carousels/"})
+              {"@context": "https://schema.org", "@graph": [org(), website(), {"@type": "CollectionPage", "@id": SITE + "carousels/", "name": "Free Each Dot carousels", "url": SITE + "carousels/",
+               "isPartOf": {"@id": SITE + "#site"}, "mainEntity": {"@type": "ItemList", "itemListElement": [
+                   {"@type": "ListItem", "position": i, "item": {"@type": "DigitalDocument", "@id": SITE + "carousels/#" + x["key"], "name": x["title"], "url": SITE + "carousels/#" + x["key"],
+                    "encodingFormat": "application/pdf", "image": SITE + "downloads/" + x["cover"], "isAccessibleForFree": True, "inLanguage": "en",
+                    "publisher": {"@id": SITE + "#org"}, "isBasedOn": SITE + "films/" + x["film"] + "/"}} for i, x in enumerate(dl, 1)]}}]})
     (WEB / "carousels").mkdir(exist_ok=True)
     (WEB / "carousels" / "index.html").write_text(gp + nav("carousels") + gal + footer(f'<script src="{SITE}assets/downloads.js?v={ver("downloads.js")}" defer></script>').replace(signup(), ""), encoding="utf-8")
     lib = f"""<main id="main" class="wrap dl">

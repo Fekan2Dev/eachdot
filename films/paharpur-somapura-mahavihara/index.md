@@ -1,6 +1,6 @@
 # What was hidden inside the hill at Paharpur, Bangladesh?
 
-Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-22)
+Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=VcLXOfdzdKc
 Page: https://eachdot.org/films/paharpur-somapura-mahavihara/
 Genres: Archaeology, History, Ancient history, Architecture, Religion, Art, Geography, Education, Investigation
@@ -15,6 +15,24 @@ The hill at Paharpur in northern Bangladesh hid Somapura Mahavihara, a Buddhist 
 - **177**: Monks' cells, every door facing the central temple
 - **1923**: The year excavation of the 'hill' began
 - **1985**: Listed as a UNESCO World Heritage Site
+
+## Quick answers
+
+### Who built Somapura Mahavihara?
+
+King Dharmapala of the Pala dynasty, about 1,200 years ago. Clay seals found in the ruins carry its name, which means the Great Monastery.
+
+### How big is the monastery at Paharpur?
+
+Its square runs about 280 metres a side, with 177 cells around a cross-shaped temple. It is the second-largest Buddhist monastery south of the Himalayas, after Vikramashila in India.
+
+### Why are there Hindu stories on a Buddhist temple?
+
+Of the 63 stone sculptures around its base, all but one tell Hindu stories. A copper plate from the year 479 also says a Jain monastery stood there first.
+
+### What did the top of the temple look like?
+
+Nobody knows. One scholar sees a stupa, another a tall tower and a third five spires.
 
 ## Chapters
 

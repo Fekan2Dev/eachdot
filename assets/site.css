@@ -726,3 +726,17 @@ nav.top .links a{white-space:nowrap}
 .genres a{display:block;font:500 13px/1 var(--mono);padding:9px 14px;border:1px solid var(--rule2);border-radius:999px;color:var(--text2);text-decoration:none}
 .genres a:hover,.genres a:focus-visible{border-color:var(--yellow);color:var(--yellow)}
 @media (max-width:600px){.genres{display:block}.genres>span{display:block;margin-bottom:10px}.genres a,.filters button{padding:12px 15px}}
+
+/* data tables and quick answers on film pages */
+.tbl{overflow-x:auto;border:1px solid var(--rule);border-radius:12px;background:var(--night2)}
+.tbl table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+.tbl th,.tbl td{padding:11px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--rule);color:var(--text2);font-variant-numeric:tabular-nums}
+.tbl thead th{color:var(--line);font-weight:700;white-space:nowrap}
+.tbl tbody th{color:var(--yellow);font-weight:700;white-space:nowrap}
+.tbl tbody tr:last-child>*{border-bottom:0}
+.tbl-note{font-size:13px;line-height:1.6;color:var(--muted);margin:10px 0 0}
+.tbl-note a{white-space:nowrap}
+.qa h3{font-size:17px;line-height:1.4;color:var(--line);margin:22px 0 4px}
+.qa h3:first-child{margin-top:0}
+.qa p{margin:0;color:var(--text2)}
+@media (max-width:640px){.tbl table{font-size:14px}.tbl th,.tbl td{padding:9px 12px}.tbl-note a{display:inline-block;padding:10px 0}}

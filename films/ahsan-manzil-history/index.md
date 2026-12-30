@@ -1,6 +1,6 @@
 # What is the history of Ahsan Manzil in Dhaka?
 
-Each Dot film: "What Lit Up Beyond Ahsan Manzil?" (7:36, published 2026-12-24, updated 2026-12-27)
+Each Dot film: "What Lit Up Beyond Ahsan Manzil?" (7:36, published 2026-12-24, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=1vcj7ED1TGc
 Page: https://eachdot.org/films/ahsan-manzil-history/
 Genres: Architecture, History, Technology, Engineering, Weather & disasters, Biography, Investigation
@@ -15,6 +15,24 @@ Ahsan Manzil is the pink riverside palace of the Nawabs of Dhaka, Bangladesh. Kh
 - **7 Apr 1888**: A tornado tears through Dhaka; the dome goes up in the rebuilding
 - **7 Dec 1901**: A switch pressed at the palace lights Dhaka's main roads
 - **458**: Kerosene street lamps in Dhaka by 1910, 56 more than in 1900
+
+## Quick answers
+
+### Who built Ahsan Manzil?
+
+Khwaja Abdul Ghani. His father, Khwaja Alimullah, bought the riverside site from French traders in 1830. Work on the new palace began in 1859, and Ghani named it after his son, Ahsanullah.
+
+### Why is Ahsan Manzil pink?
+
+The restorers coloured the plaster to bring the original pink back. On an earlier project they had seen fresh lime plaster lose its rosy colour within a year in the monsoon.
+
+### When did Dhaka first get electric street lights?
+
+On 7 December 1901, when an official pressed a switch at Ahsan Manzil and the city's main roads lit up. By 1910 Dhaka still had 458 kerosene lamps, 56 more than in 1900.
+
+### Can you visit Ahsan Manzil?
+
+It has been a museum since 1992. Inside are rooms arranged from photographs taken in 1904 and a painting of the 1901 ceremony.
 
 ## Chapters
 

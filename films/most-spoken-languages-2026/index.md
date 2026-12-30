@@ -1,6 +1,6 @@
 # What are the most spoken languages in the world in 2026?
 
-Each Dot film: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-22)
+Each Dot film: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=gIS3s-5TFOk
 Page: https://eachdot.org/films/most-spoken-languages-2026/
 Genres: Language, Population, Education
@@ -15,6 +15,37 @@ Mandarin Chinese has the most native speakers, 988 million, in Ethnologue's 2026
 - **1.49 B**: Total speakers of English, No. 1 when learners count
 - **3 in 4**: English speakers who learned it as a later language
 - **0**: Native speakers of Standard Arabic, learned on top of spoken Arabic
+
+## The 10 most spoken languages in 2026
+
+| Rank | Language | Native | Learned later | Total |
+| --- | --- | --- | --- | --- |
+| 1 | English | 372 M | 1121 M | 1.49 B |
+| 2 | Mandarin Chinese | 988 M | 194 M | 1.18 B |
+| 3 | Hindi | 347 M | 264 M | 611 M |
+| 4 | Spanish | 487 M | 75 M | 561 M |
+| 5 | Standard Arabic | 0 M | 335 M | 335 M |
+| 6 | French | 75 M | 258 M | 334 M |
+| 7 | Bengali | 234 M | 43 M | 274 M |
+| 8 | Portuguese | 252 M | 18 M | 269 M |
+| 9 | Indonesian | 78 M | 177 M | 255 M |
+| 10 | Urdu | 78 M | 168 M | 246 M |
+
+Speakers, rounded, so parts may not add up exactly. Ethnologue 2026, which counts Hindi and Urdu, Mandarin and Cantonese, and each spoken Arabic separately.
+
+## Quick answers
+
+### Is English or Mandarin spoken by more people?
+
+English, if you count learners: 1.49 billion against 1.18 billion. By native speakers alone Mandarin leads, with 988 million against 372 million.
+
+### How many people speak Bengali?
+
+274 million, which makes it the seventh most spoken language. 234 million grew up with it.
+
+### Which language has no native speakers but is in the top 10?
+
+Standard Arabic. 335 million people use it, and all of them learned it on top of a spoken Arabic.
 
 ## Chapters
 

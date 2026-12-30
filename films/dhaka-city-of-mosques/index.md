@@ -1,6 +1,6 @@
 # Why is Dhaka called the City of Mosques?
 
-Each Dot film: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-24)
+Each Dot film: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=ffpTtFiKHxc
 Page: https://eachdot.org/films/dhaka-city-of-mosques/
 Genres: Religion, Architecture, Cities, Maps, History, Sound
@@ -15,6 +15,24 @@ Dhaka, Bangladesh, is called the City of Mosques because it has at least 6,000 o
 - **~20/km²**: Mosques per square kilometre across the city
 - **<150 m**: Typical gap between one mosque and the next in Dhaka
 - **30,000**: Calls to prayer a day: 6,000 mosques, five times a day
+
+## Quick answers
+
+### How many mosques are there in Dhaka?
+
+At least 6,000, or around 20 in every square kilometre. Istanbul has about 3,500 and Jakarta 3,900.
+
+### Which country has the most mosques?
+
+Indonesia, with about 740,000. Bangladesh has about 350,000 but is 13 times smaller, so it has more mosques for its size: more than two in every square kilometre.
+
+### What is the oldest mosque in Dhaka?
+
+Binat Bibi Mosque, from around 1456.
+
+### Why does Dhaka have so many mosques?
+
+The Mughals made Dhaka the capital of Bengal in 1610, and governors and merchants each built their own. With five prayers a day on foot, every neighbourhood needed one nearby.
 
 ## Chapters
 

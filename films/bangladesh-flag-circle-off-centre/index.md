@@ -1,6 +1,6 @@
 # Why is the circle on Bangladesh's flag off-centre?
 
-Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-22)
+Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=ZpmHq37WDw4
 Page: https://eachdot.org/films/bangladesh-flag-circle-off-centre/
 Genres: Design, History, Law, Maths, Science, Maps
@@ -15,6 +15,24 @@ The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft 
 - **9/20**: Point along the flag's length where the circle's centre sits
 - **6 in**: Shift toward the pole on a 10 ft flag
 - **2 Mar 1971**: First flag, with a map in the circle, raised at Dhaka University
+
+## Quick answers
+
+### What are the exact proportions of Bangladesh's flag?
+
+A flag 10 feet long is 6 feet wide, and the red circle has a radius of 2 feet. Its centre sits 4½ feet from the pole, not 5.
+
+### What do the colours of Bangladesh's flag mean?
+
+Green is usually read as the land. Red is read as the rising sun and the blood of 1971.
+
+### Why was the map removed from Bangladesh's flag?
+
+The first version, raised on 2 March 1971, had a yellow map inside the red circle. Quamrul Hassan redrew it in January 1972 without the map. One reason given is that a map is hard to get right on both sides of the cloth.
+
+### Which other flags are off-centre?
+
+Greenland's circle sits even closer to the pole. Palau's moon and the Nordic crosses are shifted too. Japan's sun has been exactly in the middle by law since 1999.
 
 ## Chapters
 

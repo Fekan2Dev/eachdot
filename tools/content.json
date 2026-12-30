@@ -64,6 +64,41 @@
    "Engineering",
    "Maths",
    "Biography"
+  ],
+  "qa": [
+   {
+    "q": "Who designed Bangladesh's parliament building?",
+    "a": "The American architect Louis Kahn, from 1962. Bengali architect Muzharul Islam was given the job first and passed it on because he wanted a world master. Kahn had taught at Yale."
+   },
+   {
+    "q": "Why does the building have big circles and triangles?",
+    "a": "They are openings in an outer wall that takes the sun and the rain and lets air move through. Kahn had studied Roman ruins, with thick walls, deep shadow and no glass."
+   },
+   {
+    "q": "What are the white lines on the concrete?",
+    "a": "Strips of white marble. The concrete was placed by hand, about five feet at a time, and every pour left a rough seam. Kahn covered each seam with marble."
+   },
+   {
+    "q": "How long did the parliament take to build?",
+    "a": "It was designed from 1962 and opened in 1982. War stopped the work in 1971, and Kahn died in 1974 with the building about three-quarters done."
+   }
+  ],
+  "about": [
+   {
+    "name": "Jatiya Sangsad Bhaban",
+    "wiki": "Jatiya_Sangsad_Bhaban",
+    "q": "Q497536"
+   },
+   {
+    "name": "Louis Kahn",
+    "wiki": "Louis_Kahn",
+    "q": "Q210134"
+   },
+   {
+    "name": "Muzharul Islam",
+    "wiki": "Muzharul_Islam",
+    "q": "Q6944447"
+   }
   ]
  },
  "dhaka-city-of-mosques": {
@@ -135,6 +170,46 @@
    "Maps",
    "History",
    "Sound"
+  ],
+  "qa": [
+   {
+    "q": "How many mosques are there in Dhaka?",
+    "a": "At least 6,000, or around 20 in every square kilometre. Istanbul has about 3,500 and Jakarta 3,900."
+   },
+   {
+    "q": "Which country has the most mosques?",
+    "a": "Indonesia, with about 740,000. Bangladesh has about 350,000 but is 13 times smaller, so it has more mosques for its size: more than two in every square kilometre."
+   },
+   {
+    "q": "What is the oldest mosque in Dhaka?",
+    "a": "Binat Bibi Mosque, from around 1456."
+   },
+   {
+    "q": "Why does Dhaka have so many mosques?",
+    "a": "The Mughals made Dhaka the capital of Bengal in 1610, and governors and merchants each built their own. With five prayers a day on foot, every neighbourhood needed one nearby."
+   }
+  ],
+  "about": [
+   {
+    "name": "Dhaka",
+    "wiki": "Dhaka",
+    "q": "Q1354"
+   },
+   {
+    "name": "Mosque",
+    "wiki": "Mosque",
+    "q": "Q32815"
+   },
+   {
+    "name": "Star Mosque",
+    "wiki": "Star_Mosque",
+    "q": "Q2993411"
+   },
+   {
+    "name": "Baitul Mukarram",
+    "wiki": "Baitul_Mukarram",
+    "q": "Q804009"
+   }
   ]
  },
  "paharpur-somapura-mahavihara": {
@@ -205,6 +280,41 @@
    "Geography",
    "Education",
    "Investigation"
+  ],
+  "qa": [
+   {
+    "q": "Who built Somapura Mahavihara?",
+    "a": "King Dharmapala of the Pala dynasty, about 1,200 years ago. Clay seals found in the ruins carry its name, which means the Great Monastery."
+   },
+   {
+    "q": "How big is the monastery at Paharpur?",
+    "a": "Its square runs about 280 metres a side, with 177 cells around a cross-shaped temple. It is the second-largest Buddhist monastery south of the Himalayas, after Vikramashila in India."
+   },
+   {
+    "q": "Why are there Hindu stories on a Buddhist temple?",
+    "a": "Of the 63 stone sculptures around its base, all but one tell Hindu stories. A copper plate from the year 479 also says a Jain monastery stood there first."
+   },
+   {
+    "q": "What did the top of the temple look like?",
+    "a": "Nobody knows. One scholar sees a stupa, another a tall tower and a third five spires."
+   }
+  ],
+  "about": [
+   {
+    "name": "Somapura Mahavihara",
+    "wiki": "Somapura_Mahavihara",
+    "q": "Q305044"
+   },
+   {
+    "name": "Dharmapala of Bengal",
+    "wiki": "Dharmapala_of_Bengal",
+    "q": "Q3183804"
+   },
+   {
+    "name": "Pala Empire",
+    "wiki": "Pala_Empire",
+    "q": "Q668412"
+   }
   ]
  },
  "sundarbans-largest-mangrove-forest": {
@@ -284,6 +394,46 @@
    "Weather & disasters",
    "Environment",
    "Science"
+  ],
+  "qa": [
+   {
+    "q": "Where is the Sundarbans?",
+    "a": "Across India and Bangladesh, on the Bay of Bengal. It covers about 10,000 square kilometres, and Bangladesh holds 60% of it."
+   },
+   {
+    "q": "How many tigers live in the Sundarbans?",
+    "a": "Bangladesh's 2024 census counted 125 adult Royal Bengal tigers on its side of the forest. They swim 5 to 10 kilometres across tidal channels."
+   },
+   {
+    "q": "Why did honey collectors wear masks on the back of their heads?",
+    "a": "Tigers attack from behind. In 1986 forest officers gave workers over 2,500 masks of human faces. For three years nobody wearing one was killed, until the tigers learned the faces never blinked."
+   },
+   {
+    "q": "How do mangroves protect people from cyclones?",
+    "a": "They break the energy of the water step by step. In Cyclone Sidr in 2007, 100 metres of forest cut wave height by 13 to 66% and slowed the surge by up to 92%."
+   }
+  ],
+  "about": [
+   {
+    "name": "Sundarbans",
+    "wiki": "Sundarbans",
+    "q": "Q4526"
+   },
+   {
+    "name": "Bengal tiger",
+    "wiki": "Bengal_tiger",
+    "q": "Q80952"
+   },
+   {
+    "name": "Mangrove forest",
+    "wiki": "Mangrove_forest",
+    "q": "Q1817834"
+   },
+   {
+    "name": "Cyclone Sidr",
+    "wiki": "Cyclone_Sidr",
+    "q": "Q245541"
+   }
   ]
  },
  "dhaka-muslin-history": {
@@ -352,6 +502,46 @@
    "Law",
    "Science",
    "Investigation"
+  ],
+  "qa": [
+   {
+    "q": "Why was Dhaka muslin so fine?",
+    "a": "It was spun from Phuti Karpas, a cotton that grew only along local rivers, before dawn and at dusk when the air was damp enough to keep the thread from snapping. Its yarn count reached 800 to 1,200, against 40 to 80 in shirts today."
+   },
+   {
+    "q": "Were weavers' thumbs cut off?",
+    "a": "That is an online myth. The records point to trade law: the Calico Acts of 1700 and 1721, then British duties of 37 to 44% on muslin after 1813."
+   },
+   {
+    "q": "Is Dhaka muslin still made?",
+    "a": "It is being revived. In 2014 researchers matched wild river cotton to museum samples by DNA and brought back 300 to 500 count hand spinning. One piece still takes months."
+   },
+   {
+    "q": "What is the difference between muslin and Jamdani?",
+    "a": "Jamdani is the patterned weaving that survived near Dhaka and joined UNESCO's heritage list in 2013. Plain Dhaka muslin was lost in the 1800s."
+   }
+  ],
+  "about": [
+   {
+    "name": "Muslin",
+    "wiki": "Muslin",
+    "q": "Q725457"
+   },
+   {
+    "name": "Phuti karpas",
+    "wiki": "Phuti_karpas",
+    "q": "Q131577776"
+   },
+   {
+    "name": "Jamdani",
+    "wiki": "Jamdani",
+    "q": "Q6127877"
+   },
+   {
+    "name": "East India Company",
+    "wiki": "East_India_Company",
+    "q": "Q83164"
+   }
   ]
  },
  "dhaka-rickshaw-history": {
@@ -424,6 +614,46 @@
    "Craft",
    "Engineering",
    "Law"
+  ],
+  "qa": [
+   {
+    "q": "Where was the rickshaw invented?",
+    "a": "In Japan, around 1869. It was called the jinrikisha, the human-powered vehicle. It reached Calcutta around 1900 and Chittagong in 1919."
+   },
+   {
+    "q": "When did cycle rickshaws come to Dhaka?",
+    "a": "In the 1930s and 1940s. Dhaka had 37 in 1941 and close to 300,000 by the end of the century."
+   },
+   {
+    "q": "Why are Dhaka's rickshaws painted?",
+    "a": "From the 1950s, painters trained on cinema billboards decorated them with film stars, birds, flowers and the Taj Mahal. UNESCO listed the art as heritage of humanity in 2023."
+   },
+   {
+    "q": "What is a Banglar Tesla?",
+    "a": "It is Dhaka's nickname for the battery-powered rickshaw. It is faster and lighter work, but it is unlicensed. A court ordered them off the roads in 2024, and the order was paused after drivers protested."
+   }
+  ],
+  "about": [
+   {
+    "name": "Cycle rickshaw",
+    "wiki": "Cycle_rickshaw",
+    "q": "Q1362895"
+   },
+   {
+    "name": "Rickshaw",
+    "wiki": "Rickshaw",
+    "q": "Q182634"
+   },
+   {
+    "name": "Rickshaw painting of Bangladesh",
+    "wiki": "Rickshaw_painting_of_Bangladesh",
+    "q": "Q7332003"
+   },
+   {
+    "name": "Dhaka",
+    "wiki": "Dhaka",
+    "q": "Q1354"
+   }
   ]
  },
  "bangladesh-flag-circle-off-centre": {
@@ -502,6 +732,36 @@
    "Maths",
    "Science",
    "Maps"
+  ],
+  "qa": [
+   {
+    "q": "What are the exact proportions of Bangladesh's flag?",
+    "a": "A flag 10 feet long is 6 feet wide, and the red circle has a radius of 2 feet. Its centre sits 4½ feet from the pole, not 5."
+   },
+   {
+    "q": "What do the colours of Bangladesh's flag mean?",
+    "a": "Green is usually read as the land. Red is read as the rising sun and the blood of 1971."
+   },
+   {
+    "q": "Why was the map removed from Bangladesh's flag?",
+    "a": "The first version, raised on 2 March 1971, had a yellow map inside the red circle. Quamrul Hassan redrew it in January 1972 without the map. One reason given is that a map is hard to get right on both sides of the cloth."
+   },
+   {
+    "q": "Which other flags are off-centre?",
+    "a": "Greenland's circle sits even closer to the pole. Palau's moon and the Nordic crosses are shifted too. Japan's sun has been exactly in the middle by law since 1999."
+   }
+  ],
+  "about": [
+   {
+    "name": "Flag of Bangladesh",
+    "wiki": "Flag_of_Bangladesh",
+    "q": "Q127179"
+   },
+   {
+    "name": "Quamrul Hassan",
+    "wiki": "Quamrul_Hassan",
+    "q": "Q3350235"
+   }
   ]
  },
  "bangladesh-taka-banknote-design": {
@@ -573,6 +833,40 @@
    "Architecture",
    "Animals",
    "Technology"
+  ],
+  "qa": [
+   {
+    "q": "When was the first taka note issued?",
+    "a": "On 4 March 1972. There were two notes, a 1 and a 100, and both were printed in India because Bangladesh had no press of its own."
+   },
+   {
+    "q": "Where does the word taka come from?",
+    "a": "From tanka, a stamped silver coin. Pakistani notes in East Pakistan already gave their value in Bengali as taka before 1971."
+   },
+   {
+    "q": "What is on the new 2025 taka notes?",
+    "a": "Historical and archaeological architecture, with no portrait on any note. The 20 shows Kantajew Temple and Paharpur, the 100 the Sixty Dome Mosque and the Sundarbans, and the 1,000 the National Martyrs' Memorial and the Parliament."
+   },
+   {
+    "q": "Did Bangladesh have a plastic banknote?",
+    "a": "Yes, a 10 taka note in 2000 with a clear window shaped like a water lily. The ink wore off, and paper was back by 2002."
+   },
+   {
+    "q": "Are old Bangladeshi coins still legal money?",
+    "a": "Yes. No Bangladeshi coin has ever been withdrawn as money, so every poisha still counts."
+   }
+  ],
+  "about": [
+   {
+    "name": "Bangladeshi taka",
+    "wiki": "Bangladeshi_taka",
+    "q": "Q194453"
+   },
+   {
+    "name": "Bangladesh Bank",
+    "wiki": "Bangladesh_Bank",
+    "q": "Q806532"
+   }
   ]
  },
  "biggest-cities-in-the-world-1950-2035": {
@@ -626,7 +920,131 @@
    "Population",
    "Geography",
    "History"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "What is the biggest city in the world in 2026?",
+    "a": "Tokyo, with 37.0 million people, by the UN's 2018 projection. Delhi is second with 35.5 million. The UN's 2025 revision counts from satellite maps instead and puts Jakarta first, with 41.9 million."
+   },
+   {
+    "q": "When will Delhi pass Tokyo?",
+    "a": "Around 2028, by the UN's 2018 projection. Delhi reaches 43.3 million in 2035, against 36.0 million in Tokyo."
+   },
+   {
+    "q": "How big is Dhaka compared with other cities?",
+    "a": "Dhaka entered the top 10 in 2017 and is fourth in 2026 with 25.4 million people, by the UN's 2018 projection. The 2025 revision puts it second, with 36.6 million."
+   }
+  ],
+  "about": [
+   {
+    "name": "List of largest cities",
+    "wiki": "List_of_largest_cities",
+    "q": "Q1496553"
+   },
+   {
+    "name": "Tokyo",
+    "wiki": "Tokyo",
+    "q": "Q1490"
+   },
+   {
+    "name": "Delhi",
+    "wiki": "Delhi",
+    "q": "Q1353"
+   },
+   {
+    "name": "Jakarta",
+    "wiki": "Jakarta",
+    "q": "Q3630"
+   }
+  ],
+  "table": {
+   "title": "The 10 biggest cities in 1950, 2000, 2026 and 2035",
+   "head": [
+    "Rank",
+    "1950",
+    "2000",
+    "2026*",
+    "2035*"
+   ],
+   "rows": [
+    [
+     "1",
+     "New York 12.3 M",
+     "Tokyo 34.4 M",
+     "Tokyo 37.0 M",
+     "Delhi 43.3 M"
+    ],
+    [
+     "2",
+     "Tokyo 11.3 M",
+     "Osaka 18.7 M",
+     "Delhi 35.5 M",
+     "Tokyo 36.0 M"
+    ],
+    [
+     "3",
+     "London 8.4 M",
+     "Mexico City 18.5 M",
+     "Shanghai 31.0 M",
+     "Shanghai 34.3 M"
+    ],
+    [
+     "4",
+     "Osaka 7.0 M",
+     "New York 17.8 M",
+     "Dhaka 25.4 M",
+     "Dhaka 31.2 M"
+    ],
+    [
+     "5",
+     "Paris 6.3 M",
+     "São Paulo 17.0 M",
+     "Cairo 23.5 M",
+     "Cairo 28.5 M"
+    ],
+    [
+     "6",
+     "Moscow 5.4 M",
+     "Mumbai 16.1 M",
+     "São Paulo 23.2 M",
+     "Mumbai 27.3 M"
+    ],
+    [
+     "7",
+     "Buenos Aires 5.2 M",
+     "Delhi 15.7 M",
+     "Mexico City 23.0 M",
+     "Kinshasa 26.7 M"
+    ],
+    [
+     "8",
+     "Chicago 5.0 M",
+     "Shanghai 14.2 M",
+     "Beijing 23.0 M",
+     "Mexico City 25.4 M"
+    ],
+    [
+     "9",
+     "Kolkata 4.6 M",
+     "Cairo 13.6 M",
+     "Mumbai 22.5 M",
+     "Beijing 25.4 M"
+    ],
+    [
+     "10",
+     "Shanghai 4.3 M",
+     "Kolkata 13.1 M",
+     "New York 19.3 M",
+     "São Paulo 24.5 M"
+    ]
+   ],
+   "note": "Population of the urban area, in millions. *Projections. United Nations, World Urbanization Prospects: The 2018 Revision (CC BY 3.0 IGO).",
+   "csv": "biggest-cities-1950-2035.csv",
+   "license": "https://creativecommons.org/licenses/by/3.0/igo/",
+   "coverage": "1950/2035",
+   "dataset": "Population of 24 of the world's biggest cities, every year from 1950 to 2035",
+   "dataset_desc": "Yearly population of the urban areas that appear in the Each Dot biggest cities race, 1950 to 2035, in thousands. United Nations estimates to 2018 and projections from 2019, from World Urbanization Prospects: The 2018 Revision."
+  }
  },
  "biggest-clothing-exporters-1980-2024": {
   "question": "Which countries export the most clothing in the world?",
@@ -678,7 +1096,110 @@
    "Fashion & textiles",
    "Money",
    "History"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "Is Bangladesh the second-largest clothing exporter?",
+    "a": "Yes. In 2024 Bangladesh exported $38.5 billion of clothing, behind China ($165.2 billion) and ahead of Vietnam ($33.9 billion)."
+   },
+   {
+    "q": "When did China become the biggest clothing exporter?",
+    "a": "In 1994, when it passed Hong Kong. It has led every year since."
+   },
+   {
+    "q": "Who was the biggest clothing exporter in 1980?",
+    "a": "Hong Kong, with $5.0 billion, followed by Italy with $4.6 billion. Bangladesh was 75th, with $2 million."
+   }
+  ],
+  "about": [
+   {
+    "name": "Clothing industry",
+    "wiki": "Clothing_industry",
+    "q": "Q11828862"
+   },
+   {
+    "name": "Textile industry in Bangladesh",
+    "wiki": "Textile_industry_in_Bangladesh",
+    "q": "Q4855422"
+   },
+   {
+    "name": "World Trade Organization",
+    "wiki": "World_Trade_Organization",
+    "q": "Q7825"
+   }
+  ],
+  "table": {
+   "title": "The 10 biggest clothing exporters in 1980, 2000 and 2024",
+   "head": [
+    "Rank",
+    "1980",
+    "2000",
+    "2024"
+   ],
+   "rows": [
+    [
+     "1",
+     "Hong Kong $5.0B",
+     "China $36.1B",
+     "China $165.2B"
+    ],
+    [
+     "2",
+     "Italy $4.6B",
+     "Hong Kong $24.2B",
+     "Bangladesh $38.5B"
+    ],
+    [
+     "3",
+     "South Korea $2.9B",
+     "Italy $13.4B",
+     "Vietnam $33.9B"
+    ],
+    [
+     "4",
+     "Germany $2.9B",
+     "United States $8.6B",
+     "Italy $30.3B"
+    ],
+    [
+     "5",
+     "Taiwan $2.4B",
+     "Mexico $8.6B",
+     "Germany $30.0B"
+    ],
+    [
+     "6",
+     "France $2.3B",
+     "Germany $7.3B",
+     "Netherlands $19.3B"
+    ],
+    [
+     "7",
+     "United Kingdom $1.8B",
+     "Türkiye $6.5B",
+     "Türkiye $17.9B"
+    ],
+    [
+     "8",
+     "China $1.6B",
+     "India $6.0B",
+     "France $16.9B"
+    ],
+    [
+     "9",
+     "United States $1.3B",
+     "France $5.4B",
+     "India $16.4B"
+    ],
+    [
+     "10",
+     "Belgium $1.0B",
+     "Bangladesh $5.1B",
+     "Spain $15.9B"
+    ]
+   ],
+   "note": "Clothing exports to the world, in billions of US dollars at current prices. World Trade Organization. Germany in 1980 is West Germany."
+  }
  },
  "biggest-empires-in-history": {
   "question": "What was the biggest empire in history?",
@@ -731,7 +1252,103 @@
    "Ancient history",
    "Maps",
    "Geography"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "Was the British Empire bigger than the Mongol Empire?",
+    "a": "Yes, by land area. The British Empire reached 29.1 million km² in 1918 and the Mongol Empire 27.4 million km² in 1279."
+   },
+   {
+    "q": "What was the third-biggest empire?",
+    "a": "On these maps, the Soviet Union, at 24.6 million km² in 1946, ahead of the Russian Empire at 23.1 million km² in 1900."
+   },
+   {
+    "q": "How is the size of an empire measured?",
+    "a": "We measured the land area drawn on the Cliopatria maps, year by year. Lists differ because historians draw old borders differently."
+   }
+  ],
+  "about": [
+   {
+    "name": "List of largest empires",
+    "wiki": "List_of_largest_empires",
+    "q": "Q478024"
+   },
+   {
+    "name": "British Empire",
+    "wiki": "British_Empire",
+    "q": "Q8680"
+   },
+   {
+    "name": "Mongol Empire",
+    "wiki": "Mongol_Empire",
+    "q": "Q12557"
+   }
+  ],
+  "table": {
+   "title": "The biggest empires by land area",
+   "head": [
+    "Rank",
+    "Empire",
+    "Largest area",
+    "Year"
+   ],
+   "rows": [
+    [
+     "1",
+     "British Empire",
+     "29.1 M km²",
+     "1918"
+    ],
+    [
+     "2",
+     "Mongol Empire",
+     "27.4 M km²",
+     "1279"
+    ],
+    [
+     "3",
+     "Soviet Union",
+     "24.6 M km²",
+     "1946"
+    ],
+    [
+     "4",
+     "Russian Empire",
+     "23.1 M km²",
+     "1900"
+    ],
+    [
+     "5",
+     "Yuan Dynasty",
+     "14.3 M km²",
+     "1352"
+    ],
+    [
+     "6",
+     "French colonial empire",
+     "13.2 M km²",
+     "1946"
+    ],
+    [
+     "7",
+     "Qing Dynasty",
+     "12.5 M km²",
+     "1794"
+    ],
+    [
+     "8",
+     "Spanish Empire",
+     "11.8 M km²",
+     "1806"
+    ]
+   ],
+   "note": "Land area at its largest, in millions of square kilometres. The Tsardom of Russia and the civil war years are counted with the Russian Empire. Seshat Cliopatria maps (CC BY 4.0).",
+   "csv": "biggest-empires-peak-area.csv",
+   "license": "https://creativecommons.org/licenses/by/4.0/",
+   "coverage": "-0599/1999",
+   "dataset": "Largest land area of empires, 600 BCE to 1999",
+   "dataset_desc": "The largest land area, and the year it was reached, of each empire in the Each Dot biggest empires race. Measured from the Cliopatria maps of the Seshat Global History Databank (Bennett et al., Scientific Data, 2025)."
+  }
  },
  "worst-air-pollution-by-country": {
   "question": "Which countries have the worst air pollution?",
@@ -788,7 +1405,121 @@
    "Health",
    "Science",
    "Geography"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "Which country has the worst air in the world?",
+    "a": "Among countries of 10 million people or more, Saudi Arabia in 2023, at 73.5 µg/m³ of PM2.5. Bangladesh was second and Nigeria third."
+   },
+   {
+    "q": "Which country has the cleanest air?",
+    "a": "Among countries of 10 million people or more, Sweden in 2023, at 5.3 µg/m³. That is still just above the WHO guideline of 5."
+   },
+   {
+    "q": "What is a safe level of PM2.5?",
+    "a": "The World Health Organization's guideline is a yearly average of 5 µg/m³. No country of 10 million people or more met it in any year from 1990 to 2023."
+   }
+  ],
+  "about": [
+   {
+    "name": "Air pollution",
+    "wiki": "Air_pollution",
+    "q": "Q131123"
+   },
+   {
+    "name": "Particulate matter",
+    "wiki": "Particulate_matter",
+    "q": "Q498957"
+   },
+   {
+    "name": "World Health Organization",
+    "wiki": "World_Health_Organization",
+    "q": "Q7817"
+   }
+  ],
+  "table": {
+   "title": "The worst and cleanest air in 2023",
+   "head": [
+    "Rank",
+    "Worst air",
+    "PM2.5",
+    "Cleanest air",
+    "PM2.5"
+   ],
+   "rows": [
+    [
+     "1",
+     "Saudi Arabia",
+     "73.5",
+     "Sweden",
+     "5.3"
+    ],
+    [
+     "2",
+     "Bangladesh",
+     "69.3",
+     "Australia",
+     "6.4"
+    ],
+    [
+     "3",
+     "Nigeria",
+     "65.7",
+     "Canada",
+     "6.6"
+    ],
+    [
+     "4",
+     "Niger",
+     "65.2",
+     "United States",
+     "7.0"
+    ],
+    [
+     "5",
+     "Pakistan",
+     "58.4",
+     "France",
+     "8.2"
+    ],
+    [
+     "6",
+     "United Arab Emirates",
+     "57.2",
+     "Belgium",
+     "8.5"
+    ],
+    [
+     "7",
+     "Cameroon",
+     "55.6",
+     "Netherlands",
+     "8.6"
+    ],
+    [
+     "8",
+     "India",
+     "54.1",
+     "Portugal",
+     "8.8"
+    ],
+    [
+     "9",
+     "Nepal",
+     "53.2",
+     "Germany",
+     "8.8"
+    ],
+    [
+     "10",
+     "Iraq",
+     "49.5",
+     "Cuba",
+     "9.5"
+    ]
+   ],
+   "note": "Yearly average PM2.5 in µg/m³, countries of 10 million people or more. The WHO guideline is 5. Global Burden of Disease Study 2023 (IHME), via the World Bank."
+  }
  },
  "biggest-religions-1900-2075": {
   "question": "What are the biggest religions in the world by followers?",
@@ -844,7 +1575,126 @@
    "Population",
    "History",
    "Geography"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "What is the biggest religion in the world?",
+    "a": "Christianity, with 2.67 billion followers in 2026, or 32.2% of all people. Islam is second with 2.11 billion, or 25.4%."
+   },
+   {
+    "q": "Will Islam become the biggest religion?",
+    "a": "Forecasts differ. The World Christian Database keeps Christians ahead in 2075, at 3.68 billion against 3.42 billion Muslims. Pew projects more Muslims than Christians by 2035."
+   },
+   {
+    "q": "How many people have no religion?",
+    "a": "912 million in 2026, up from 3.3 million in 1900."
+   }
+  ],
+  "about": [
+   {
+    "name": "List of religious populations",
+    "wiki": "List_of_religious_populations",
+    "q": "Q3445429"
+   },
+   {
+    "name": "Christianity",
+    "wiki": "Christianity",
+    "q": "Q5043"
+   },
+   {
+    "name": "Islam",
+    "wiki": "Islam",
+    "q": "Q432"
+   },
+   {
+    "name": "Hinduism",
+    "wiki": "Hinduism",
+    "q": "Q9089"
+   }
+  ],
+  "table": {
+   "title": "The 10 biggest religious groups in 1900, 2000, 2026 and 2075",
+   "head": [
+    "Group",
+    "1900",
+    "2000",
+    "2026",
+    "2075*"
+   ],
+   "rows": [
+    [
+     "Christians",
+     "558 M",
+     "1.99 B",
+     "2.67 B",
+     "3.68 B"
+    ],
+    [
+     "Muslims",
+     "200 M",
+     "1.31 B",
+     "2.11 B",
+     "3.42 B"
+    ],
+    [
+     "Hindus",
+     "203 M",
+     "843 M",
+     "1.15 B",
+     "1.19 B"
+    ],
+    [
+     "No religion",
+     "3.3 M",
+     "786 M",
+     "912 M",
+     "716 M"
+    ],
+    [
+     "Buddhists",
+     "127 M",
+     "449 M",
+     "536 M",
+     "430 M"
+    ],
+    [
+     "Chinese folk religion",
+     "380 M",
+     "423 M",
+     "449 M",
+     "354 M"
+    ],
+    [
+     "Ethnic religions",
+     "117 M",
+     "227 M",
+     "309 M",
+     "267 M"
+    ],
+    [
+     "New religions",
+     "6.0 M",
+     "63.5 M",
+     "68.0 M",
+     "57.8 M"
+    ],
+    [
+     "Sikhs",
+     "3.0 M",
+     "21.6 M",
+     "31.3 M",
+     "45.9 M"
+    ],
+    [
+     "Jews",
+     "11.7 M",
+     "12.9 M",
+     "15.8 M",
+     "20.4 M"
+    ]
+   ],
+   "note": "Followers. *Projection; other forecasters differ. Status of Global Christianity 2026, World Christian Database (Brill)."
+  }
  },
  "when-every-country-became-independent": {
   "question": "When did every country in the world become independent?",
@@ -896,7 +1746,89 @@
    "History",
    "Maps",
    "Geography"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "What is the newest country in the world?",
+    "a": "South Sudan, which became independent from Sudan on 9 July 2011."
+   },
+   {
+    "q": "In which year did the most countries become independent?",
+    "a": "1960, with 18 countries, 17 of them in Africa. The next busiest was 1991, with 17, as the Soviet Union and Yugoslavia broke up."
+   },
+   {
+    "q": "How many countries became independent from the United Kingdom?",
+    "a": "60 of today's 193 UN member states."
+   }
+  ],
+  "about": [
+   {
+    "name": "Independence",
+    "wiki": "Independence",
+    "q": "Q37055"
+   },
+   {
+    "name": "Member states of the United Nations",
+    "wiki": "Member_states_of_the_United_Nations",
+    "q": "Q160016"
+   }
+  ],
+  "table": {
+   "title": "The busiest years for independence",
+   "head": [
+    "Year",
+    "Countries",
+    "Which ones"
+   ],
+   "rows": [
+    [
+     "1821",
+     "6",
+     "Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Peru"
+    ],
+    [
+     "1918",
+     "4",
+     "Austria, Hungary, Poland, Yemen"
+    ],
+    [
+     "1945",
+     "4",
+     "Indonesia, North Korea, South Korea, Vietnam"
+    ],
+    [
+     "1960",
+     "18",
+     "Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Congo (Brazzaville), Cyprus, Côte d'Ivoire, Democratic Republic of the Congo, Gabon, Madagascar, Mali, Mauritania, Niger, Nigeria, Senegal, Somalia, Togo"
+    ],
+    [
+     "1962",
+     "7",
+     "Algeria, Burundi, Jamaica, Rwanda, Samoa, Trinidad and Tobago, Uganda"
+    ],
+    [
+     "1975",
+     "7",
+     "Angola, Cabo Verde, Comoros, Mozambique, Papua New Guinea, Sao Tome and Principe, Suriname"
+    ],
+    [
+     "1991",
+     "17",
+     "Armenia, Azerbaijan, Belarus, Croatia, Estonia, Georgia, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, Moldova, North Macedonia, Slovenia, Tajikistan, Turkmenistan, Ukraine, Uzbekistan"
+    ],
+    [
+     "2011",
+     "1",
+     "South Sudan"
+    ]
+   ],
+   "note": "Counts today's 193 UN member states, by the independence date in the CIA World Factbook. South Sudan, the newest, is added for comparison.",
+   "csv": "independence-year-193-countries.csv",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "coverage": "1776/2011",
+   "dataset": "Year of independence of all 193 UN member states",
+   "dataset_desc": "The year each of the 193 United Nations member states became independent and the state it became independent from, read from the CIA World Factbook. The 21 states that already existed before 1776 have no year."
+  }
  },
  "most-spoken-languages-2026": {
   "question": "What are the most spoken languages in the world in 2026?",
@@ -947,7 +1879,121 @@
    "Language",
    "Population",
    "Education"
-  ]
+  ],
+  "qa": [
+   {
+    "q": "Is English or Mandarin spoken by more people?",
+    "a": "English, if you count learners: 1.49 billion against 1.18 billion. By native speakers alone Mandarin leads, with 988 million against 372 million."
+   },
+   {
+    "q": "How many people speak Bengali?",
+    "a": "274 million, which makes it the seventh most spoken language. 234 million grew up with it."
+   },
+   {
+    "q": "Which language has no native speakers but is in the top 10?",
+    "a": "Standard Arabic. 335 million people use it, and all of them learned it on top of a spoken Arabic."
+   }
+  ],
+  "about": [
+   {
+    "name": "List of languages by total number of speakers",
+    "wiki": "List_of_languages_by_total_number_of_speakers",
+    "q": "Q1394450"
+   },
+   {
+    "name": "Mandarin Chinese",
+    "wiki": "Mandarin_Chinese",
+    "q": "Q9192"
+   },
+   {
+    "name": "English language",
+    "wiki": "English_language",
+    "q": "Q1860"
+   }
+  ],
+  "table": {
+   "title": "The 10 most spoken languages in 2026",
+   "head": [
+    "Rank",
+    "Language",
+    "Native",
+    "Learned later",
+    "Total"
+   ],
+   "rows": [
+    [
+     "1",
+     "English",
+     "372 M",
+     "1121 M",
+     "1.49 B"
+    ],
+    [
+     "2",
+     "Mandarin Chinese",
+     "988 M",
+     "194 M",
+     "1.18 B"
+    ],
+    [
+     "3",
+     "Hindi",
+     "347 M",
+     "264 M",
+     "611 M"
+    ],
+    [
+     "4",
+     "Spanish",
+     "487 M",
+     "75 M",
+     "561 M"
+    ],
+    [
+     "5",
+     "Standard Arabic",
+     "0 M",
+     "335 M",
+     "335 M"
+    ],
+    [
+     "6",
+     "French",
+     "75 M",
+     "258 M",
+     "334 M"
+    ],
+    [
+     "7",
+     "Bengali",
+     "234 M",
+     "43 M",
+     "274 M"
+    ],
+    [
+     "8",
+     "Portuguese",
+     "252 M",
+     "18 M",
+     "269 M"
+    ],
+    [
+     "9",
+     "Indonesian",
+     "78 M",
+     "177 M",
+     "255 M"
+    ],
+    [
+     "10",
+     "Urdu",
+     "78 M",
+     "168 M",
+     "246 M"
+    ]
+   ],
+   "note": "Speakers, rounded, so parts may not add up exactly. Ethnologue 2026, which counts Hindi and Urdu, Mandarin and Cantonese, and each spoken Arabic separately."
+  }
  },
  "ahsan-manzil-history": {
   "question": "What is the history of Ahsan Manzil in Dhaka?",
@@ -1027,6 +2073,41 @@
    "Weather & disasters",
    "Biography",
    "Investigation"
+  ],
+  "qa": [
+   {
+    "q": "Who built Ahsan Manzil?",
+    "a": "Khwaja Abdul Ghani. His father, Khwaja Alimullah, bought the riverside site from French traders in 1830. Work on the new palace began in 1859, and Ghani named it after his son, Ahsanullah."
+   },
+   {
+    "q": "Why is Ahsan Manzil pink?",
+    "a": "The restorers coloured the plaster to bring the original pink back. On an earlier project they had seen fresh lime plaster lose its rosy colour within a year in the monsoon."
+   },
+   {
+    "q": "When did Dhaka first get electric street lights?",
+    "a": "On 7 December 1901, when an official pressed a switch at Ahsan Manzil and the city's main roads lit up. By 1910 Dhaka still had 458 kerosene lamps, 56 more than in 1900."
+   },
+   {
+    "q": "Can you visit Ahsan Manzil?",
+    "a": "It has been a museum since 1992. Inside are rooms arranged from photographs taken in 1904 and a painting of the 1901 ceremony."
+   }
+  ],
+  "about": [
+   {
+    "name": "Ahsan Manzil",
+    "wiki": "Ahsan_Manzil",
+    "q": "Q402937"
+   },
+   {
+    "name": "Khwaja Ahsanullah",
+    "wiki": "Khwaja_Ahsanullah",
+    "q": "Q6403418"
+   },
+   {
+    "name": "Nawab of Dhaka",
+    "wiki": "Nawab_of_Dhaka",
+    "q": "Q6982777"
+   }
   ]
  },
  "dhaka-elephant-road-history": {
@@ -1110,6 +2191,46 @@
    "Cities",
    "Transport",
    "Science"
+  ],
+  "qa": [
+   {
+    "q": "What do Hatirpool and Hatirjheel mean?",
+    "a": "Hatirpool means Elephant's Bridge and Hatirjheel means Elephant's Lake. People say the bridge was on the elephants' way and the lake was their bathtub."
+   },
+   {
+    "q": "Why were elephants kept in Dhaka?",
+    "a": "Dhaka is where wild elephants were trained. An elephant could carry loads, pull heavy things and carry important people. In 1876 about 130 of them walked in from hills 200 miles away."
+   },
+   {
+    "q": "How many elephants lived in Dhaka?",
+    "a": "Up to 300, by the count Reginald Heber recorded on his visit in 1824."
+   },
+   {
+    "q": "Are there still elephants in Dhaka?",
+    "a": "The herds are long gone. What is left is the names on the map: Elephant Road, Hatirpool, Hatirjheel and Hatir Ghat."
+   }
+  ],
+  "about": [
+   {
+    "name": "Elephant Road, Dhaka",
+    "wiki": "New_Elephant_road",
+    "q": "Q16874962"
+   },
+   {
+    "name": "Hatirjheel",
+    "wiki": "Hatirjheel",
+    "q": "Q15055383"
+   },
+   {
+    "name": "Asian elephant",
+    "wiki": "Asian_elephant",
+    "q": "Q133006"
+   },
+   {
+    "name": "Reginald Heber",
+    "wiki": "Reginald_Heber",
+    "q": "Q3271284"
+   }
   ]
  }
 }

@@ -1,6 +1,6 @@
 # Which countries have the worst air pollution?
 
-Each Dot film: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-22)
+Each Dot film: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=FoNPA2Exqfk
 Page: https://eachdot.org/films/worst-air-pollution-by-country/
 Genres: Environment, Health, Science, Geography
@@ -15,6 +15,37 @@ In 2023 Saudi Arabia had the worst air of any country of 10 million people or mo
 - **82.6**: Niger's level in 2015, the highest of any year
 - **79.3**: Bangladesh's peak in 2018, about 16 times the guideline
 - **14**: Times No. 1 changed hands between 1990 and 2023
+
+## The worst and cleanest air in 2023
+
+| Rank | Worst air | PM2.5 | Cleanest air | PM2.5 |
+| --- | --- | --- | --- | --- |
+| 1 | Saudi Arabia | 73.5 | Sweden | 5.3 |
+| 2 | Bangladesh | 69.3 | Australia | 6.4 |
+| 3 | Nigeria | 65.7 | Canada | 6.6 |
+| 4 | Niger | 65.2 | United States | 7.0 |
+| 5 | Pakistan | 58.4 | France | 8.2 |
+| 6 | United Arab Emirates | 57.2 | Belgium | 8.5 |
+| 7 | Cameroon | 55.6 | Netherlands | 8.6 |
+| 8 | India | 54.1 | Portugal | 8.8 |
+| 9 | Nepal | 53.2 | Germany | 8.8 |
+| 10 | Iraq | 49.5 | Cuba | 9.5 |
+
+Yearly average PM2.5 in µg/m³, countries of 10 million people or more. The WHO guideline is 5. Global Burden of Disease Study 2023 (IHME), via the World Bank.
+
+## Quick answers
+
+### Which country has the worst air in the world?
+
+Among countries of 10 million people or more, Saudi Arabia in 2023, at 73.5 µg/m³ of PM2.5. Bangladesh was second and Nigeria third.
+
+### Which country has the cleanest air?
+
+Among countries of 10 million people or more, Sweden in 2023, at 5.3 µg/m³. That is still just above the WHO guideline of 5.
+
+### What is a safe level of PM2.5?
+
+The World Health Organization's guideline is a yearly average of 5 µg/m³. No country of 10 million people or more met it in any year from 1990 to 2023.
 
 ## Chapters
 

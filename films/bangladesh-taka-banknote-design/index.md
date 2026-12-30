@@ -1,6 +1,6 @@
 # What do the designs on Bangladesh's taka notes mean?
 
-Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-22)
+Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=ujnVVQRCIrY
 Page: https://eachdot.org/films/bangladesh-taka-banknote-design/
 Genres: Money, Design, History, Art, Architecture, Animals, Technology
@@ -15,6 +15,28 @@ Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark 
 - **500 M**: Two-taka coins struck by Japan for Bangladesh in 2013
 - **2000**: A plastic 10 taka note arrives; paper returns by 2002
 - **June 2025**: A new series begins with no portrait on any note
+
+## Quick answers
+
+### When was the first taka note issued?
+
+On 4 March 1972. There were two notes, a 1 and a 100, and both were printed in India because Bangladesh had no press of its own.
+
+### Where does the word taka come from?
+
+From tanka, a stamped silver coin. Pakistani notes in East Pakistan already gave their value in Bengali as taka before 1971.
+
+### What is on the new 2025 taka notes?
+
+Historical and archaeological architecture, with no portrait on any note. The 20 shows Kantajew Temple and Paharpur, the 100 the Sixty Dome Mosque and the Sundarbans, and the 1,000 the National Martyrs' Memorial and the Parliament.
+
+### Did Bangladesh have a plastic banknote?
+
+Yes, a 10 taka note in 2000 with a clear window shaped like a water lily. The ink wore off, and paper was back by 2002.
+
+### Are old Bangladeshi coins still legal money?
+
+Yes. No Bangladeshi coin has ever been withdrawn as money, so every poisha still counts.
 
 ## Chapters
 

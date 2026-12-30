@@ -1,6 +1,6 @@
 # Why does the Sundarbans mangrove forest matter so much?
 
-Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-22)
+Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=GlmSFq8MGQA
 Page: https://eachdot.org/films/sundarbans-largest-mangrove-forest/
 Genres: Nature, Animals, Plants, Geography, Weather & disasters, Environment, Science
@@ -15,6 +15,24 @@ The Sundarbans is the world's largest mangrove forest, about 10,000 km² across 
 - **125**: Adult Royal Bengal tigers in Bangladesh's 2024 census
 - **92%**: Most that mangroves slowed storm-surge flow in Cyclone Sidr, 2007
 - **4×**: Carbon per hectare against upland tropical forests, at most
+
+## Quick answers
+
+### Where is the Sundarbans?
+
+Across India and Bangladesh, on the Bay of Bengal. It covers about 10,000 square kilometres, and Bangladesh holds 60% of it.
+
+### How many tigers live in the Sundarbans?
+
+Bangladesh's 2024 census counted 125 adult Royal Bengal tigers on its side of the forest. They swim 5 to 10 kilometres across tidal channels.
+
+### Why did honey collectors wear masks on the back of their heads?
+
+Tigers attack from behind. In 1986 forest officers gave workers over 2,500 masks of human faces. For three years nobody wearing one was killed, until the tigers learned the faces never blinked.
+
+### How do mangroves protect people from cyclones?
+
+They break the energy of the water step by step. In Cyclone Sidr in 2007, 100 metres of forest cut wave height by 13 to 66% and slowed the surge by up to 92%.
 
 ## Chapters
 

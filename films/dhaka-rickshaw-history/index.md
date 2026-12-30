@@ -1,6 +1,6 @@
 # How did the rickshaw become Dhaka's signature vehicle?
 
-Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-22)
+Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=JQqL1r8LCjA
 Page: https://eachdot.org/films/dhaka-rickshaw-history/
 Genres: Transport, Art, History, Cities, Craft, Engineering, Law
@@ -15,6 +15,24 @@ The rickshaw was invented in Japan around 1869 and reached Chittagong in 1919. D
 - **37**: Cycle rickshaws in Dhaka in 1941
 - **~300,000**: Rickshaws in Dhaka by the end of the century
 - **2023**: UNESCO lists Dhaka's rickshaws and rickshaw painting
+
+## Quick answers
+
+### Where was the rickshaw invented?
+
+In Japan, around 1869. It was called the jinrikisha, the human-powered vehicle. It reached Calcutta around 1900 and Chittagong in 1919.
+
+### When did cycle rickshaws come to Dhaka?
+
+In the 1930s and 1940s. Dhaka had 37 in 1941 and close to 300,000 by the end of the century.
+
+### Why are Dhaka's rickshaws painted?
+
+From the 1950s, painters trained on cinema billboards decorated them with film stars, birds, flowers and the Taj Mahal. UNESCO listed the art as heritage of humanity in 2023.
+
+### What is a Banglar Tesla?
+
+It is Dhaka's nickname for the battery-powered rickshaw. It is faster and lighter work, but it is unlicensed. A court ordered them off the roads in 2024, and the order was paused after drivers protested.
 
 ## Chapters
 

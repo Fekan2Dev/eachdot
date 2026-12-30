@@ -10,7 +10,7 @@ Website: https://eachdot.org/
 
 # Why does Dhaka have an Elephant Road?
 
-Each Dot film: "Why Does Dhaka Have an Elephant Road?" (2:57, published 2026-12-27, updated 2026-12-27)
+Each Dot film: "Why Does Dhaka Have an Elephant Road?" (2:57, published 2026-12-27, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=94XyCq2ZqsM
 Page: https://eachdot.org/films/dhaka-elephant-road-history/
 Genres: Animals, History, Language, Cities, Transport, Science
@@ -25,6 +25,24 @@ Dhaka, the capital of Bangladesh, once kept elephants in the city. In 1824 a vis
 - **About 130**: Elephants that arrived in May 1876 from hills 200 miles away
 - **500 horses**: What experienced men in the Mughal Empire valued a good elephant at
 - **About 5 kg**: An elephant's brain, the heaviest of any land animal
+
+## Quick answers
+
+### What do Hatirpool and Hatirjheel mean?
+
+Hatirpool means Elephant's Bridge and Hatirjheel means Elephant's Lake. People say the bridge was on the elephants' way and the lake was their bathtub.
+
+### Why were elephants kept in Dhaka?
+
+Dhaka is where wild elephants were trained. An elephant could carry loads, pull heavy things and carry important people. In 1876 about 130 of them walked in from hills 200 miles away.
+
+### How many elephants lived in Dhaka?
+
+Up to 300, by the count Reginald Heber recorded on his visit in 1824.
+
+### Are there still elephants in Dhaka?
+
+The herds are long gone. What is left is the names on the map: Elephant Road, Hatirpool, Hatirjheel and Hatir Ghat.
 
 ## Chapters
 
@@ -91,7 +109,7 @@ Each Dot (2026). "Why does Dhaka have an Elephant Road?" https://eachdot.org/fil
 
 # What is the history of Ahsan Manzil in Dhaka?
 
-Each Dot film: "What Lit Up Beyond Ahsan Manzil?" (7:36, published 2026-12-24, updated 2026-12-27)
+Each Dot film: "What Lit Up Beyond Ahsan Manzil?" (7:36, published 2026-12-24, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=1vcj7ED1TGc
 Page: https://eachdot.org/films/ahsan-manzil-history/
 Genres: Architecture, History, Technology, Engineering, Weather & disasters, Biography, Investigation
@@ -106,6 +124,24 @@ Ahsan Manzil is the pink riverside palace of the Nawabs of Dhaka, Bangladesh. Kh
 - **7 Apr 1888**: A tornado tears through Dhaka; the dome goes up in the rebuilding
 - **7 Dec 1901**: A switch pressed at the palace lights Dhaka's main roads
 - **458**: Kerosene street lamps in Dhaka by 1910, 56 more than in 1900
+
+## Quick answers
+
+### Who built Ahsan Manzil?
+
+Khwaja Abdul Ghani. His father, Khwaja Alimullah, bought the riverside site from French traders in 1830. Work on the new palace began in 1859, and Ghani named it after his son, Ahsanullah.
+
+### Why is Ahsan Manzil pink?
+
+The restorers coloured the plaster to bring the original pink back. On an earlier project they had seen fresh lime plaster lose its rosy colour within a year in the monsoon.
+
+### When did Dhaka first get electric street lights?
+
+On 7 December 1901, when an official pressed a switch at Ahsan Manzil and the city's main roads lit up. By 1910 Dhaka still had 458 kerosene lamps, 56 more than in 1900.
+
+### Can you visit Ahsan Manzil?
+
+It has been a museum since 1992. Inside are rooms arranged from photographs taken in 1904 and a painting of the 1901 ceremony.
 
 ## Chapters
 
@@ -196,7 +232,7 @@ Each Dot (2026). "What is the history of Ahsan Manzil in Dhaka?" https://eachdot
 
 # What do the designs on Bangladesh's taka notes mean?
 
-Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-22)
+Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=ujnVVQRCIrY
 Page: https://eachdot.org/films/bangladesh-taka-banknote-design/
 Genres: Money, Design, History, Art, Architecture, Animals, Technology
@@ -211,6 +247,28 @@ Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark 
 - **500 M**: Two-taka coins struck by Japan for Bangladesh in 2013
 - **2000**: A plastic 10 taka note arrives; paper returns by 2002
 - **June 2025**: A new series begins with no portrait on any note
+
+## Quick answers
+
+### When was the first taka note issued?
+
+On 4 March 1972. There were two notes, a 1 and a 100, and both were printed in India because Bangladesh had no press of its own.
+
+### Where does the word taka come from?
+
+From tanka, a stamped silver coin. Pakistani notes in East Pakistan already gave their value in Bengali as taka before 1971.
+
+### What is on the new 2025 taka notes?
+
+Historical and archaeological architecture, with no portrait on any note. The 20 shows Kantajew Temple and Paharpur, the 100 the Sixty Dome Mosque and the Sundarbans, and the 1,000 the National Martyrs' Memorial and the Parliament.
+
+### Did Bangladesh have a plastic banknote?
+
+Yes, a 10 taka note in 2000 with a clear window shaped like a water lily. The ink wore off, and paper was back by 2002.
+
+### Are old Bangladeshi coins still legal money?
+
+Yes. No Bangladeshi coin has ever been withdrawn as money, so every poisha still counts.
 
 ## Chapters
 
@@ -294,7 +352,7 @@ Each Dot (2026). "What do the designs on Bangladesh's taka notes mean?" https://
 
 # Which countries have the worst air pollution?
 
-Each Dot film: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-22)
+Each Dot film: "The World’s Worst Air: A 34-Year Bar Chart Race" (2:49, published 2026-12-18, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=FoNPA2Exqfk
 Page: https://eachdot.org/films/worst-air-pollution-by-country/
 Genres: Environment, Health, Science, Geography
@@ -309,6 +367,37 @@ In 2023 Saudi Arabia had the worst air of any country of 10 million people or mo
 - **82.6**: Niger's level in 2015, the highest of any year
 - **79.3**: Bangladesh's peak in 2018, about 16 times the guideline
 - **14**: Times No. 1 changed hands between 1990 and 2023
+
+## The worst and cleanest air in 2023
+
+| Rank | Worst air | PM2.5 | Cleanest air | PM2.5 |
+| --- | --- | --- | --- | --- |
+| 1 | Saudi Arabia | 73.5 | Sweden | 5.3 |
+| 2 | Bangladesh | 69.3 | Australia | 6.4 |
+| 3 | Nigeria | 65.7 | Canada | 6.6 |
+| 4 | Niger | 65.2 | United States | 7.0 |
+| 5 | Pakistan | 58.4 | France | 8.2 |
+| 6 | United Arab Emirates | 57.2 | Belgium | 8.5 |
+| 7 | Cameroon | 55.6 | Netherlands | 8.6 |
+| 8 | India | 54.1 | Portugal | 8.8 |
+| 9 | Nepal | 53.2 | Germany | 8.8 |
+| 10 | Iraq | 49.5 | Cuba | 9.5 |
+
+Yearly average PM2.5 in µg/m³, countries of 10 million people or more. The WHO guideline is 5. Global Burden of Disease Study 2023 (IHME), via the World Bank.
+
+## Quick answers
+
+### Which country has the worst air in the world?
+
+Among countries of 10 million people or more, Saudi Arabia in 2023, at 73.5 µg/m³ of PM2.5. Bangladesh was second and Nigeria third.
+
+### Which country has the cleanest air?
+
+Among countries of 10 million people or more, Sweden in 2023, at 5.3 µg/m³. That is still just above the WHO guideline of 5.
+
+### What is a safe level of PM2.5?
+
+The World Health Organization's guideline is a yearly average of 5 µg/m³. No country of 10 million people or more met it in any year from 1990 to 2023.
 
 ## Chapters
 
@@ -343,7 +432,7 @@ Each Dot (2026). "Which countries have the worst air pollution?" https://eachdot
 
 # What are the most spoken languages in the world in 2026?
 
-Each Dot film: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-22)
+Each Dot film: "Most Spoken Languages in the World 2026: Native Speakers vs Everyone Who Speaks Them" (1:59, published 2026-12-17, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=gIS3s-5TFOk
 Page: https://eachdot.org/films/most-spoken-languages-2026/
 Genres: Language, Population, Education
@@ -358,6 +447,37 @@ Mandarin Chinese has the most native speakers, 988 million, in Ethnologue's 2026
 - **1.49 B**: Total speakers of English, No. 1 when learners count
 - **3 in 4**: English speakers who learned it as a later language
 - **0**: Native speakers of Standard Arabic, learned on top of spoken Arabic
+
+## The 10 most spoken languages in 2026
+
+| Rank | Language | Native | Learned later | Total |
+| --- | --- | --- | --- | --- |
+| 1 | English | 372 M | 1121 M | 1.49 B |
+| 2 | Mandarin Chinese | 988 M | 194 M | 1.18 B |
+| 3 | Hindi | 347 M | 264 M | 611 M |
+| 4 | Spanish | 487 M | 75 M | 561 M |
+| 5 | Standard Arabic | 0 M | 335 M | 335 M |
+| 6 | French | 75 M | 258 M | 334 M |
+| 7 | Bengali | 234 M | 43 M | 274 M |
+| 8 | Portuguese | 252 M | 18 M | 269 M |
+| 9 | Indonesian | 78 M | 177 M | 255 M |
+| 10 | Urdu | 78 M | 168 M | 246 M |
+
+Speakers, rounded, so parts may not add up exactly. Ethnologue 2026, which counts Hindi and Urdu, Mandarin and Cantonese, and each spoken Arabic separately.
+
+## Quick answers
+
+### Is English or Mandarin spoken by more people?
+
+English, if you count learners: 1.49 billion against 1.18 billion. By native speakers alone Mandarin leads, with 988 million against 372 million.
+
+### How many people speak Bengali?
+
+274 million, which makes it the seventh most spoken language. 234 million grew up with it.
+
+### Which language has no native speakers but is in the top 10?
+
+Standard Arabic. 335 million people use it, and all of them learned it on top of a spoken Arabic.
 
 ## Chapters
 
@@ -403,7 +523,7 @@ Each Dot (2026). "What are the most spoken languages in the world in 2026?" http
 
 # When did every country in the world become independent?
 
-Each Dot film: "When Every Country Became Independent: All 193 UN Members on a Map" (4:06, published 2026-12-16, updated 2026-12-22)
+Each Dot film: "When Every Country Became Independent: All 193 UN Members on a Map" (4:06, published 2026-12-16, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=eR63udM9Gx8
 Page: https://eachdot.org/films/when-every-country-became-independent/
 Genres: History, Maps, Geography
@@ -418,6 +538,37 @@ All 193 UN member states have an independence date in the CIA World Factbook. 21
 - **18**: Countries that became independent in 1960, 17 of them in Africa
 - **2011**: South Sudan becomes independent, the youngest country
 - **60**: Today's states that became independent from the United Kingdom
+
+## The busiest years for independence
+
+| Year | Countries | Which ones |
+| --- | --- | --- |
+| 1821 | 6 | Costa Rica, El Salvador, Guatemala, Honduras, Nicaragua, Peru |
+| 1918 | 4 | Austria, Hungary, Poland, Yemen |
+| 1945 | 4 | Indonesia, North Korea, South Korea, Vietnam |
+| 1960 | 18 | Benin, Burkina Faso, Cameroon, Central African Republic, Chad, Congo (Brazzaville), Cyprus, Côte d'Ivoire, Democratic Republic of the Congo, Gabon, Madagascar, Mali, Mauritania, Niger, Nigeria, Senegal, Somalia, Togo |
+| 1962 | 7 | Algeria, Burundi, Jamaica, Rwanda, Samoa, Trinidad and Tobago, Uganda |
+| 1975 | 7 | Angola, Cabo Verde, Comoros, Mozambique, Papua New Guinea, Sao Tome and Principe, Suriname |
+| 1991 | 17 | Armenia, Azerbaijan, Belarus, Croatia, Estonia, Georgia, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, Moldova, North Macedonia, Slovenia, Tajikistan, Turkmenistan, Ukraine, Uzbekistan |
+| 2011 | 1 | South Sudan |
+
+Counts today's 193 UN member states, by the independence date in the CIA World Factbook. South Sudan, the newest, is added for comparison.
+
+Data file: https://eachdot.org/data/independence-year-193-countries.csv
+
+## Quick answers
+
+### What is the newest country in the world?
+
+South Sudan, which became independent from Sudan on 9 July 2011.
+
+### In which year did the most countries become independent?
+
+1960, with 18 countries, 17 of them in Africa. The next busiest was 1991, with 17, as the Soviet Union and Yugoslavia broke up.
+
+### How many countries became independent from the United Kingdom?
+
+60 of today's 193 UN member states.
 
 ## Chapters
 
@@ -451,7 +602,7 @@ Each Dot (2026). "When did every country in the world become independent?" https
 
 # What are the biggest religions in the world by followers?
 
-Each Dot film: "The World's Biggest Religions by Followers, 1900 to 2026 (and 2075 Projections)" (2:16, published 2026-12-15, updated 2026-12-22)
+Each Dot film: "The World's Biggest Religions by Followers, 1900 to 2026 (and 2075 Projections)" (2:16, published 2026-12-15, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=lZInXTFLip0
 Page: https://eachdot.org/films/biggest-religions-1900-2075/
 Genres: Religion, Population, History, Geography
@@ -466,6 +617,37 @@ In 2026 the world's biggest religious groups are Christians (2.67 billion, 32.2%
 - **2.11 B**: Muslims in 2026, the second-largest group
 - **3.3 M**: People with no religion in 1900; 912 million by 2026
 - **123 of 201**: Countries and territories where Christians are the largest group (2020)
+
+## The 10 biggest religious groups in 1900, 2000, 2026 and 2075
+
+| Group | 1900 | 2000 | 2026 | 2075* |
+| --- | --- | --- | --- | --- |
+| Christians | 558 M | 1.99 B | 2.67 B | 3.68 B |
+| Muslims | 200 M | 1.31 B | 2.11 B | 3.42 B |
+| Hindus | 203 M | 843 M | 1.15 B | 1.19 B |
+| No religion | 3.3 M | 786 M | 912 M | 716 M |
+| Buddhists | 127 M | 449 M | 536 M | 430 M |
+| Chinese folk religion | 380 M | 423 M | 449 M | 354 M |
+| Ethnic religions | 117 M | 227 M | 309 M | 267 M |
+| New religions | 6.0 M | 63.5 M | 68.0 M | 57.8 M |
+| Sikhs | 3.0 M | 21.6 M | 31.3 M | 45.9 M |
+| Jews | 11.7 M | 12.9 M | 15.8 M | 20.4 M |
+
+Followers. *Projection; other forecasters differ. Status of Global Christianity 2026, World Christian Database (Brill).
+
+## Quick answers
+
+### What is the biggest religion in the world?
+
+Christianity, with 2.67 billion followers in 2026, or 32.2% of all people. Islam is second with 2.11 billion, or 25.4%.
+
+### Will Islam become the biggest religion?
+
+Forecasts differ. The World Christian Database keeps Christians ahead in 2075, at 3.68 billion against 3.42 billion Muslims. Pew projects more Muslims than Christians by 2035.
+
+### How many people have no religion?
+
+912 million in 2026, up from 3.3 million in 1900.
 
 ## Chapters
 
@@ -496,7 +678,7 @@ Each Dot (2026). "What are the biggest religions in the world by followers?" htt
 
 # Why is the circle on Bangladesh's flag off-centre?
 
-Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-22)
+Each Dot film: "Why Bangladesh's Red Circle Isn't Centered (It's Not a Mistake)" (2:23, published 2026-12-14, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=ZpmHq37WDw4
 Page: https://eachdot.org/films/bangladesh-flag-circle-off-centre/
 Genres: Design, History, Law, Maths, Science, Maps
@@ -511,6 +693,24 @@ The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft 
 - **9/20**: Point along the flag's length where the circle's centre sits
 - **6 in**: Shift toward the pole on a 10 ft flag
 - **2 Mar 1971**: First flag, with a map in the circle, raised at Dhaka University
+
+## Quick answers
+
+### What are the exact proportions of Bangladesh's flag?
+
+A flag 10 feet long is 6 feet wide, and the red circle has a radius of 2 feet. Its centre sits 4½ feet from the pole, not 5.
+
+### What do the colours of Bangladesh's flag mean?
+
+Green is usually read as the land. Red is read as the rising sun and the blood of 1971.
+
+### Why was the map removed from Bangladesh's flag?
+
+The first version, raised on 2 March 1971, had a yellow map inside the red circle. Quamrul Hassan redrew it in January 1972 without the map. One reason given is that a map is hard to get right on both sides of the cloth.
+
+### Which other flags are off-centre?
+
+Greenland's circle sits even closer to the pole. Palau's moon and the Nordic crosses are shifted too. Japan's sun has been exactly in the middle by law since 1999.
 
 ## Chapters
 
@@ -571,7 +771,7 @@ Each Dot (2026). "Why is the circle on Bangladesh's flag off-centre?" https://ea
 
 # What was the biggest empire in history?
 
-Each Dot film: "Only One Empire Was Bigger Than the Mongols | Biggest Empires in History" (8:16, published 2026-12-13, updated 2026-12-22)
+Each Dot film: "Only One Empire Was Bigger Than the Mongols | Biggest Empires in History" (8:16, published 2026-12-13, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=YfO9fTFVJ1k
 Page: https://eachdot.org/films/biggest-empires-in-history/
 Genres: History, Ancient history, Maps, Geography
@@ -586,6 +786,37 @@ By land area, the biggest empire in history was the British Empire, at 29.1 mill
 - **27.4 M km²**: The Mongol Empire at its peak, in 1279
 - **5.6 M km²**: Persia's 480 BCE record, which stood for over 1,000 years
 - **1999**: Macau is handed to China, the last change on the chart
+
+## The biggest empires by land area
+
+| Rank | Empire | Largest area | Year |
+| --- | --- | --- | --- |
+| 1 | British Empire | 29.1 M km² | 1918 |
+| 2 | Mongol Empire | 27.4 M km² | 1279 |
+| 3 | Soviet Union | 24.6 M km² | 1946 |
+| 4 | Russian Empire | 23.1 M km² | 1900 |
+| 5 | Yuan Dynasty | 14.3 M km² | 1352 |
+| 6 | French colonial empire | 13.2 M km² | 1946 |
+| 7 | Qing Dynasty | 12.5 M km² | 1794 |
+| 8 | Spanish Empire | 11.8 M km² | 1806 |
+
+Land area at its largest, in millions of square kilometres. The Tsardom of Russia and the civil war years are counted with the Russian Empire. Seshat Cliopatria maps (CC BY 4.0).
+
+Data file: https://eachdot.org/data/biggest-empires-peak-area.csv
+
+## Quick answers
+
+### Was the British Empire bigger than the Mongol Empire?
+
+Yes, by land area. The British Empire reached 29.1 million km² in 1918 and the Mongol Empire 27.4 million km² in 1279.
+
+### What was the third-biggest empire?
+
+On these maps, the Soviet Union, at 24.6 million km² in 1946, ahead of the Russian Empire at 23.1 million km² in 1900.
+
+### How is the size of an empire measured?
+
+We measured the land area drawn on the Cliopatria maps, year by year. Lists differ because historians draw old borders differently.
 
 ## Chapters
 
@@ -620,7 +851,7 @@ Each Dot (2026). "What was the biggest empire in history?" https://eachdot.org/f
 
 # Which countries export the most clothing in the world?
 
-Each Dot film: "Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024" (1:34, published 2026-12-12, updated 2026-12-22)
+Each Dot film: "Who Makes the World's Clothes? Biggest Exporters, 1980 to 2024" (1:34, published 2026-12-12, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=AV2bYk91A1A
 Page: https://eachdot.org/films/biggest-clothing-exporters-1980-2024/
 Genres: Trade, Fashion & textiles, Money, History
@@ -635,6 +866,37 @@ China has been the world's biggest clothing exporter every year since 1994, with
 - **$165.2B**: China's clothing exports in 2024
 - **75th → 2nd**: Bangladesh's rise, from 1980 to 2015
 - **$38.5B**: Bangladesh's clothing exports in 2024, No. 2 in the world
+
+## The 10 biggest clothing exporters in 1980, 2000 and 2024
+
+| Rank | 1980 | 2000 | 2024 |
+| --- | --- | --- | --- |
+| 1 | Hong Kong $5.0B | China $36.1B | China $165.2B |
+| 2 | Italy $4.6B | Hong Kong $24.2B | Bangladesh $38.5B |
+| 3 | South Korea $2.9B | Italy $13.4B | Vietnam $33.9B |
+| 4 | Germany $2.9B | United States $8.6B | Italy $30.3B |
+| 5 | Taiwan $2.4B | Mexico $8.6B | Germany $30.0B |
+| 6 | France $2.3B | Germany $7.3B | Netherlands $19.3B |
+| 7 | United Kingdom $1.8B | Türkiye $6.5B | Türkiye $17.9B |
+| 8 | China $1.6B | India $6.0B | France $16.9B |
+| 9 | United States $1.3B | France $5.4B | India $16.4B |
+| 10 | Belgium $1.0B | Bangladesh $5.1B | Spain $15.9B |
+
+Clothing exports to the world, in billions of US dollars at current prices. World Trade Organization. Germany in 1980 is West Germany.
+
+## Quick answers
+
+### Is Bangladesh the second-largest clothing exporter?
+
+Yes. In 2024 Bangladesh exported $38.5 billion of clothing, behind China ($165.2 billion) and ahead of Vietnam ($33.9 billion).
+
+### When did China become the biggest clothing exporter?
+
+In 1994, when it passed Hong Kong. It has led every year since.
+
+### Who was the biggest clothing exporter in 1980?
+
+Hong Kong, with $5.0 billion, followed by Italy with $4.6 billion. Bangladesh was 75th, with $2 million.
 
 ## Chapters
 
@@ -665,7 +927,7 @@ Each Dot (2026). "Which countries export the most clothing in the world?" https:
 
 # What was Dhaka muslin, and why did it disappear?
 
-Each Dot film: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-22)
+Each Dot film: "The Secret History of the World's Most Expensive Textile" (3:01, published 2026-12-11, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=FjcmJPLBS4U
 Page: https://eachdot.org/films/dhaka-muslin-history/
 Genres: Fashion & textiles, History, Trade, Craft, Plants, Law, Science, Investigation
@@ -680,6 +942,24 @@ Dhaka muslin was a cotton cloth so fine it was called woven air. In an 1846 test
 - **800–1,200**: Yarn count of Dhaka muslin, against 40 to 80 in shirts today
 - **1817**: The year Dhaka's muslin exports stopped completely
 - **2020**: Dhakai Muslin recognised as a Geographical Indication
+
+## Quick answers
+
+### Why was Dhaka muslin so fine?
+
+It was spun from Phuti Karpas, a cotton that grew only along local rivers, before dawn and at dusk when the air was damp enough to keep the thread from snapping. Its yarn count reached 800 to 1,200, against 40 to 80 in shirts today.
+
+### Were weavers' thumbs cut off?
+
+That is an online myth. The records point to trade law: the Calico Acts of 1700 and 1721, then British duties of 37 to 44% on muslin after 1813.
+
+### Is Dhaka muslin still made?
+
+It is being revived. In 2014 researchers matched wild river cotton to museum samples by DNA and brought back 300 to 500 count hand spinning. One piece still takes months.
+
+### What is the difference between muslin and Jamdani?
+
+Jamdani is the patterned weaving that survived near Dhaka and joined UNESCO's heritage list in 2013. Plain Dhaka muslin was lost in the 1800s.
 
 ## Chapters
 
@@ -742,7 +1022,7 @@ Each Dot (2026). "What was Dhaka muslin, and why did it disappear?" https://each
 
 # Why does the Sundarbans mangrove forest matter so much?
 
-Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-22)
+Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=GlmSFq8MGQA
 Page: https://eachdot.org/films/sundarbans-largest-mangrove-forest/
 Genres: Nature, Animals, Plants, Geography, Weather & disasters, Environment, Science
@@ -757,6 +1037,24 @@ The Sundarbans is the world's largest mangrove forest, about 10,000 km² across 
 - **125**: Adult Royal Bengal tigers in Bangladesh's 2024 census
 - **92%**: Most that mangroves slowed storm-surge flow in Cyclone Sidr, 2007
 - **4×**: Carbon per hectare against upland tropical forests, at most
+
+## Quick answers
+
+### Where is the Sundarbans?
+
+Across India and Bangladesh, on the Bay of Bengal. It covers about 10,000 square kilometres, and Bangladesh holds 60% of it.
+
+### How many tigers live in the Sundarbans?
+
+Bangladesh's 2024 census counted 125 adult Royal Bengal tigers on its side of the forest. They swim 5 to 10 kilometres across tidal channels.
+
+### Why did honey collectors wear masks on the back of their heads?
+
+Tigers attack from behind. In 1986 forest officers gave workers over 2,500 masks of human faces. For three years nobody wearing one was killed, until the tigers learned the faces never blinked.
+
+### How do mangroves protect people from cyclones?
+
+They break the energy of the water step by step. In Cyclone Sidr in 2007, 100 metres of forest cut wave height by 13 to 66% and slowed the surge by up to 92%.
 
 ## Chapters
 
@@ -827,7 +1125,7 @@ Each Dot (2026). "Why does the Sundarbans mangrove forest matter so much?" https
 
 # What is the biggest city in the world, from 1950 to 2035?
 
-Each Dot film: "Biggest City in the World, 1950 to 2035: Delhi Passes Tokyo" (1:55, published 2026-12-09, updated 2026-12-22)
+Each Dot film: "Biggest City in the World, 1950 to 2035: Delhi Passes Tokyo" (1:55, published 2026-12-09, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=FAH1SO4FiFs
 Page: https://eachdot.org/films/biggest-cities-in-the-world-1950-2035/
 Genres: Cities, Population, Geography, History
@@ -842,6 +1140,39 @@ New York was the biggest city in 1950 with 12.3 million people. Tokyo took No. 1
 - **2017**: Dhaka enters the world's top 10 biggest cities
 - **~2028**: Delhi passes Tokyo, by the UN's 2018 projection
 - **41.9 M**: Jakarta's population, No. 1 in the UN's 2025 revision
+
+## The 10 biggest cities in 1950, 2000, 2026 and 2035
+
+| Rank | 1950 | 2000 | 2026* | 2035* |
+| --- | --- | --- | --- | --- |
+| 1 | New York 12.3 M | Tokyo 34.4 M | Tokyo 37.0 M | Delhi 43.3 M |
+| 2 | Tokyo 11.3 M | Osaka 18.7 M | Delhi 35.5 M | Tokyo 36.0 M |
+| 3 | London 8.4 M | Mexico City 18.5 M | Shanghai 31.0 M | Shanghai 34.3 M |
+| 4 | Osaka 7.0 M | New York 17.8 M | Dhaka 25.4 M | Dhaka 31.2 M |
+| 5 | Paris 6.3 M | São Paulo 17.0 M | Cairo 23.5 M | Cairo 28.5 M |
+| 6 | Moscow 5.4 M | Mumbai 16.1 M | São Paulo 23.2 M | Mumbai 27.3 M |
+| 7 | Buenos Aires 5.2 M | Delhi 15.7 M | Mexico City 23.0 M | Kinshasa 26.7 M |
+| 8 | Chicago 5.0 M | Shanghai 14.2 M | Beijing 23.0 M | Mexico City 25.4 M |
+| 9 | Kolkata 4.6 M | Cairo 13.6 M | Mumbai 22.5 M | Beijing 25.4 M |
+| 10 | Shanghai 4.3 M | Kolkata 13.1 M | New York 19.3 M | São Paulo 24.5 M |
+
+Population of the urban area, in millions. *Projections. United Nations, World Urbanization Prospects: The 2018 Revision (CC BY 3.0 IGO).
+
+Data file: https://eachdot.org/data/biggest-cities-1950-2035.csv
+
+## Quick answers
+
+### What is the biggest city in the world in 2026?
+
+Tokyo, with 37.0 million people, by the UN's 2018 projection. Delhi is second with 35.5 million. The UN's 2025 revision counts from satellite maps instead and puts Jakarta first, with 41.9 million.
+
+### When will Delhi pass Tokyo?
+
+Around 2028, by the UN's 2018 projection. Delhi reaches 43.3 million in 2035, against 36.0 million in Tokyo.
+
+### How big is Dhaka compared with other cities?
+
+Dhaka entered the top 10 in 2017 and is fourth in 2026 with 25.4 million people, by the UN's 2018 projection. The 2025 revision puts it second, with 36.6 million.
 
 ## Chapters
 
@@ -873,7 +1204,7 @@ Each Dot (2026). "What is the biggest city in the world, from 1950 to 2035?" htt
 
 # What was hidden inside the hill at Paharpur, Bangladesh?
 
-Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-22)
+Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=VcLXOfdzdKc
 Page: https://eachdot.org/films/paharpur-somapura-mahavihara/
 Genres: Archaeology, History, Ancient history, Architecture, Religion, Art, Geography, Education, Investigation
@@ -888,6 +1219,24 @@ The hill at Paharpur in northern Bangladesh hid Somapura Mahavihara, a Buddhist 
 - **177**: Monks' cells, every door facing the central temple
 - **1923**: The year excavation of the 'hill' began
 - **1985**: Listed as a UNESCO World Heritage Site
+
+## Quick answers
+
+### Who built Somapura Mahavihara?
+
+King Dharmapala of the Pala dynasty, about 1,200 years ago. Clay seals found in the ruins carry its name, which means the Great Monastery.
+
+### How big is the monastery at Paharpur?
+
+Its square runs about 280 metres a side, with 177 cells around a cross-shaped temple. It is the second-largest Buddhist monastery south of the Himalayas, after Vikramashila in India.
+
+### Why are there Hindu stories on a Buddhist temple?
+
+Of the 63 stone sculptures around its base, all but one tell Hindu stories. A copper plate from the year 479 also says a Jain monastery stood there first.
+
+### What did the top of the temple look like?
+
+Nobody knows. One scholar sees a stupa, another a tall tower and a third five spires.
 
 ## Chapters
 
@@ -955,7 +1304,7 @@ Each Dot (2026). "What was hidden inside the hill at Paharpur, Bangladesh?" http
 
 # How did the rickshaw become Dhaka's signature vehicle?
 
-Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-22)
+Each Dot film: "Is this the craziest vehicle in the world?" (2:49, published 2026-12-06, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=JQqL1r8LCjA
 Page: https://eachdot.org/films/dhaka-rickshaw-history/
 Genres: Transport, Art, History, Cities, Craft, Engineering, Law
@@ -970,6 +1319,24 @@ The rickshaw was invented in Japan around 1869 and reached Chittagong in 1919. D
 - **37**: Cycle rickshaws in Dhaka in 1941
 - **~300,000**: Rickshaws in Dhaka by the end of the century
 - **2023**: UNESCO lists Dhaka's rickshaws and rickshaw painting
+
+## Quick answers
+
+### Where was the rickshaw invented?
+
+In Japan, around 1869. It was called the jinrikisha, the human-powered vehicle. It reached Calcutta around 1900 and Chittagong in 1919.
+
+### When did cycle rickshaws come to Dhaka?
+
+In the 1930s and 1940s. Dhaka had 37 in 1941 and close to 300,000 by the end of the century.
+
+### Why are Dhaka's rickshaws painted?
+
+From the 1950s, painters trained on cinema billboards decorated them with film stars, birds, flowers and the Taj Mahal. UNESCO listed the art as heritage of humanity in 2023.
+
+### What is a Banglar Tesla?
+
+It is Dhaka's nickname for the battery-powered rickshaw. It is faster and lighter work, but it is unlicensed. A court ordered them off the roads in 2024, and the order was paused after drivers protested.
 
 ## Chapters
 
@@ -1038,7 +1405,7 @@ Each Dot (2026). "How did the rickshaw become Dhaka's signature vehicle?" https:
 
 # Why is Dhaka called the City of Mosques?
 
-Each Dot film: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-24)
+Each Dot film: "Why Dhaka Has More Mosques Than Anywhere Else" (2:45, published 2026-12-02, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=ffpTtFiKHxc
 Page: https://eachdot.org/films/dhaka-city-of-mosques/
 Genres: Religion, Architecture, Cities, Maps, History, Sound
@@ -1053,6 +1420,24 @@ Dhaka, Bangladesh, is called the City of Mosques because it has at least 6,000 o
 - **~20/km²**: Mosques per square kilometre across the city
 - **<150 m**: Typical gap between one mosque and the next in Dhaka
 - **30,000**: Calls to prayer a day: 6,000 mosques, five times a day
+
+## Quick answers
+
+### How many mosques are there in Dhaka?
+
+At least 6,000, or around 20 in every square kilometre. Istanbul has about 3,500 and Jakarta 3,900.
+
+### Which country has the most mosques?
+
+Indonesia, with about 740,000. Bangladesh has about 350,000 but is 13 times smaller, so it has more mosques for its size: more than two in every square kilometre.
+
+### What is the oldest mosque in Dhaka?
+
+Binat Bibi Mosque, from around 1456.
+
+### Why does Dhaka have so many mosques?
+
+The Mughals made Dhaka the capital of Bengal in 1610, and governors and merchants each built their own. With five prayers a day on foot, every neighbourhood needed one nearby.
 
 ## Chapters
 
@@ -1116,7 +1501,7 @@ Each Dot (2026). "Why is Dhaka called the City of Mosques?" https://eachdot.org/
 
 # Why is Bangladesh's parliament building so famous?
 
-Each Dot film: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-22)
+Each Dot film: "Why Bangladesh Has the Most Iconic Parliament Building in the World" (2:32, published 2026-11-30, updated 2026-12-30)
 Video: https://www.youtube.com/watch?v=pXHmZOSQNV0
 Page: https://eachdot.org/films/bangladesh-parliament-louis-kahn/
 Genres: Architecture, Design, History, Engineering, Maths, Biography
@@ -1131,6 +1516,24 @@ Jatiya Sangsad Bhaban, Bangladesh's parliament in Dhaka, was designed by Louis K
 - **354**: Seats in the octagonal assembly chamber at the centre
 - **9**: Blocks locked together to read as one building
 - **1982**: The year it opened, after war in 1971 and Kahn's death in 1974
+
+## Quick answers
+
+### Who designed Bangladesh's parliament building?
+
+The American architect Louis Kahn, from 1962. Bengali architect Muzharul Islam was given the job first and passed it on because he wanted a world master. Kahn had taught at Yale.
+
+### Why does the building have big circles and triangles?
+
+They are openings in an outer wall that takes the sun and the rain and lets air move through. Kahn had studied Roman ruins, with thick walls, deep shadow and no glass.
+
+### What are the white lines on the concrete?
+
+Strips of white marble. The concrete was placed by hand, about five feet at a time, and every pour left a rough seam. Kahn covered each seam with marble.
+
+### How long did the parliament take to build?
+
+It was designed from 1962 and opened in 1982. War stopped the work in 1971, and Kahn died in 1974 with the building about three-quarters done.
 
 ## Chapters
 
