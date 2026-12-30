@@ -133,5 +133,20 @@
    "ahsan-manzil-3.jpg",
    "ahsan-manzil-4.jpg"
   ]
+ },
+ {
+  "key": "elephants",
+  "title": "Up to 300 elephants lived here",
+  "film": "dhaka-elephant-road-history",
+  "pdf": "Dhaka-Elephant-Names.pdf",
+  "pages": 10,
+  "mb": 11.1,
+  "cover": "elephants-cover.jpg",
+  "previews": [
+   "elephants-1.jpg",
+   "elephants-2.jpg",
+   "elephants-3.jpg",
+   "elephants-4.jpg"
+  ]
  }
 ]
