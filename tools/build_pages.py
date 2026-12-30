@@ -215,6 +215,14 @@ def mini_globe(lat0, lon0, size=180):
 
 
 # ---------- page shell ----------
+def globe_file(lat, lon):
+    """The small globe on a film page, saved once as a picture so 200 KB of dots is not repeated inside every page."""
+    name = f"{lat:.2f}_{lon:.2f}.svg"
+    (WEB / "assets/globes").mkdir(exist_ok=True)
+    (WEB / "assets/globes" / name).write_text(mini_globe(lat, lon).replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" ', 1).replace(' role="img" aria-hidden="true"', ""), encoding="utf-8")
+    return f'<img src="{SITE}assets/globes/{name}" alt="" width="180" height="180" loading="lazy">'
+
+
 def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""):
     img = image or SITE + "assets/og-home.png"
     FORM_ORIGIN = (" " + re.match(r"https://[^/]+", NEWSLETTER_ACTION).group(0)) if NEWSLETTER_ACTION.startswith("https://") else ""
@@ -294,8 +302,8 @@ def footer(scripts=""):
     return signup() + f"""<footer class="site"><div class="wrap">
 <div><a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="28" height="28"><span>Each Dot<b>.</b></span></a>
 <p>{INTRO}</p><p class="mono">Each dot, connected.</p></div>
-<div><h4>Explore</h4><a href="{SITE}films/">All films</a><a href="{SITE}films/#data-races">Data races</a><a href="{SITE}films/#history">History</a><a href="{SITE}carousels/">Free carousels</a></div>
-<div><h4>Trust</h4><a href="{SITE}about/">About us</a><a href="{SITE}method/">How we research</a><a href="{SITE}about/#corrections">Corrections</a><a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a></div>
+<div><h4>Explore</h4><a href="{SITE}films/">All films</a>{"".join(f'<a href="{SITE}topics/{t["slug"]}/">{esc(t["name"])}</a>' for t in TOPICS)}<a href="{SITE}carousels/">Free carousels</a></div>
+<div><h4>Trust</h4><a href="{SITE}about/">About us</a><a href="{SITE}method/">How we research</a><a href="{SITE}about/#corrections">Corrections</a><a href="{SITE}press/">Press and teachers</a><a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a></div>
 <div><h4>Follow</h4>{prof}</div>
 <div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a></div>
 </div></footer>
@@ -304,6 +312,9 @@ def footer(scripts=""):
 </body>
 </html>
 """
+
+
+TOPICS = []  # filled from tools/topics.json
 
 
 def genre_slugs(c):
@@ -436,6 +447,7 @@ def main():
     state_p = WEB / "tools/state.json"
     state = json.loads(state_p.read_text()) if state_p.exists() else {}
 
+    TOPICS[:] = json.loads((WEB / "tools/topics.json").read_text(encoding="utf-8"))
     GENRE_SLUGS.update(slugify(g) for c in content.values() for g in c.get("genres", []))
     for f in films:
         if f["slug"] in content and not content[f["slug"]].get("genres"):
@@ -498,11 +510,11 @@ def main():
         for i, (sec, label, name) in enumerate(b["chapters"]):
             end = b["chapters"][i + 1][0] if i + 1 < len(b["chapters"]) else b["secs"]
             clips.append({"@type": "Clip", "name": name, "startOffset": sec, "endOffset": end,
-                          "url": f"https://www.youtube.com/watch?v={fid}&t={sec}s"})
+                          "url": f"{url}?t={sec}"})
         video = {"@type": "VideoObject", "@id": url + "#video", "name": b["title"], "description": b["answer"],
                  "thumbnailUrl": [b["thumb"], b["thumb_hq"]], "uploadDate": b["date"], "duration": f"PT{b['secs'] // 60}M{b['secs'] % 60}S",
                  "embedUrl": f"https://www.youtube-nocookie.com/embed/{fid}", "contentUrl": f"https://www.youtube.com/watch?v={fid}",
-                 "url": f"https://www.youtube.com/watch?v={fid}", "inLanguage": "en", "isFamilyFriendly": True,
+                 "url": url, "sameAs": f"https://www.youtube.com/watch?v={fid}", "inLanguage": "en", "isFamilyFriendly": True,
                  "publisher": {"@id": SITE + "#org"}, "creator": {"@id": SITE + "#org"},
                  "genre": b["genres"],
                  "keywords": ", ".join(list(dict.fromkeys(b["genres"] + b["topics"])) + [b["short_title"], b["format"]]),
@@ -520,6 +532,11 @@ def main():
                 {"@type": "ListItem", "position": 1, "name": "Each Dot", "item": SITE},
                 {"@type": "ListItem", "position": 2, "name": "Films", "item": SITE + "films/"},
                 {"@type": "ListItem", "position": 3, "name": b["question"], "item": url}]}]}
+        ct = next((t for t in TOPICS if b["slug"] in t["films"]), None)
+        if ct:
+            crumbs = ld["@graph"][4]["itemListElement"]
+            crumbs.insert(2, {"@type": "ListItem", "position": 3, "name": ct["name"], "item": f"{SITE}topics/{ct['slug']}/"})
+            crumbs[3]["position"] = 4
         if b.get("about"):
             things = [{"@type": "Thing", "name": a["name"], "sameAs": ["https://en.wikipedia.org/wiki/" + a["wiki"], "https://www.wikidata.org/wiki/" + a["q"]]} for a in b["about"]]
             video["about"] = things
@@ -543,8 +560,8 @@ def main():
         where = ""
         if b.get("place"):
             pl = b["place"]
-            where = f'<h2>Where it happens</h2><div class="where">{mini_globe(pl["lat"], pl["lon"])}<div><b>{esc(pl["name"])}</b><p class="mono">{abs(pl["lat"]):.2f}° {"N" if pl["lat"] >= 0 else "S"}, {abs(pl["lon"]):.2f}° {"E" if pl["lon"] >= 0 else "W"}</p></div></div>'
-        qa_html = ('<h2>Quick answers</h2><div class="qa">' + "".join(f'<h3>{esc(x["q"])}</h3><p>{esc(x["a"])}</p>' for x in b["qa"]) + "</div>") if b.get("qa") else ""
+            where = f'<h2>Where it happens</h2><div class="where">{globe_file(pl["lat"], pl["lon"])}<div><b>{esc(pl["name"])}</b><p class="mono">{abs(pl["lat"]):.2f}° {"N" if pl["lat"] >= 0 else "S"}, {abs(pl["lon"]):.2f}° {"E" if pl["lon"] >= 0 else "W"}</p></div></div>'
+        qa_html = ('<h2>Quick answers</h2><div class="qa">' + "".join(f'<h3 id="{slugify(x["q"])}">{esc(x["q"])}</h3><p>{esc(x["a"])}</p>' for x in b["qa"]) + "</div>") if b.get("qa") else ""
         tb, table_html = b.get("table"), ""
         if tb:
             unit = lambda c: re.sub(r"(?<=\d) (?=(M|B|BCE)\b)", "\u00a0", esc(c))  # never leave a unit alone on a line
@@ -556,14 +573,19 @@ def main():
         q = ""
         if b.get("closing_question"):
             q = f'<div class="q"><span class="kicker">Question for you</span><p>{esc(b["closing_question"])}</p><a class="btn" data-external href="https://www.youtube.com/watch?v={fid}" target="_blank" rel="noopener">Answer on YouTube →</a></div>'
+        crumb_t = next((t for t in TOPICS if b["slug"] in t["films"]), None)
+        mine = [t for t in TOPICS if b["slug"] in t["films"]]
+        part_of = ('<h2>More on this topic</h2><ul class="topic-links">' + "".join(f'<li><a href="{SITE}topics/{t["slug"]}/">{esc(t["name"])}</a><span>{len(t["films"])} films and a sourced {"timeline" if "timeline" in t["table_title"] else "table"}</span></li>' for t in mine) + "</ul>") if mine else ""
+        embed = esc(f'<iframe src="https://www.youtube-nocookie.com/embed/{fid}" title="{b["title"]}" width="560" height="315" style="border:0" allowfullscreen></iframe><p>Film: <a href="{url}">{b["question"]}</a> by Each Dot</p>')
         main_html = f"""<main id="main" class="narrow fp" data-film="{b['slug']}">
-<div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / <a href="{SITE}films/#{slugify(b['genres'][0])}">{esc(b['genres'][0])}</a></div>
+<div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / {f'<a href="{SITE}topics/{crumb_t["slug"]}/">{esc(crumb_t["name"])}</a>' if crumb_t else f'<a href="{SITE}films/#{slugify(b["genres"][0])}">{esc(b["genres"][0])}</a>'}</div>
 <h1>{esc(b['question'])}</h1>
 <p class="sub">&ldquo;{esc(b['title'])}&rdquo;</p>
 <p class="updated">{mmss(b['secs'])} · {esc(b['format'])} · Published <time datetime="{b['date'][:10]}">{nice_date(b['date'])}</time>{' · Updated <time datetime="' + modified + '">' + nice_date(modified) + '</time>' if modified != b['date'][:10] else ''}</p>
 {genre_tags(b)}
 <div class="answer"><span class="kicker">Short answer</span><p>{esc(b['answer'])}</p></div>
 <div class="video lite" data-yt="{fid}" data-title="{esc(b['title'])}"><img src="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{fid}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{fid}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 760px" alt="Film cover: {esc(b['title'])}" width="1280" height="720" fetchpriority="high"><a class="lite-play" href="https://www.youtube.com/watch?v={fid}" aria-label="Play the film: {esc(b['title'])}"><i></i></a></div>
+<noscript><iframe src="https://www.youtube-nocookie.com/embed/{fid}" title="{esc(b['title'])}" width="1280" height="720" style="width:100%;height:auto;aspect-ratio:16/9;border:0" allowfullscreen></iframe></noscript>
 <div class="share-row"><span class="mono">Share</span><button class="pill" type="button" data-share="{url}">Copy link</button><a class="pill" href="https://wa.me/?text={quote(b['question'] + ' ' + url)}">WhatsApp</a><a class="pill" href="https://x.com/intent/post?text={quote(b['question'])}&amp;url={quote(url)}">X</a><a class="pill" href="https://www.facebook.com/sharer/sharer.php?u={quote(url)}">Facebook</a><a class="pill" href="https://www.linkedin.com/sharing/share-offsite/?url={quote(url)}">LinkedIn</a><span class="spacer"></span><a class="yt-out" href="https://www.youtube.com/watch?v={fid}">Watch on YouTube ↗</a></div>
 {short_html}
 <h2>Key facts</h2><ul class="facts">{facts}</ul>
@@ -574,7 +596,9 @@ def main():
 <h2>Full transcript</h2><div class="transcript">{tx}</div>
 <h2>Sources</h2><ol class="src">{srcs}</ol>
 <h2>How to cite this film</h2><div class="cite"><span id="cite">{cite}</span><button class="btn sm" type="button" data-copy="cite">Copy</button></div>
+<h2>Put this film on your site</h2><p class="embed-note">Free for articles, blogs and classrooms. Copy the code and paste it into your page.</p><div class="cite"><span id="embed" class="mono">{embed}</span><button class="btn sm" type="button" data-copy="embed">Copy</button></div>
 {q}
+{part_of}
 <h2>Next up</h2><div class="cards next">{''.join(card(x) for x in rel)}</div></main>
 """
         extra = (f'<meta property="og:video" content="https://www.youtube.com/watch?v={fid}">\n'
@@ -775,6 +799,7 @@ def main():
 <div class="crumb"><a href="{SITE}">Each Dot</a> / Films</div>
 <h1 style="font-size:clamp(34px,4.4vw,48px);font-weight:800;margin:14px 0 10px">All films</h1>
 <p class="lead" style="margin:0 0 28px;max-width:720px">{len(built)} films so far, each answering one question. Pick a genre, or search.</p>
+<ul class="topic-links row">{"".join(f'<li><a href="{SITE}topics/{t["slug"]}/">{esc(t["name"])}</a><span>{len(t["films"])} films</span></li>' for t in TOPICS)}</ul>
 <div class="find"><input type="search" placeholder="Search {len(built)} films: flag, empires, Dhaka…" aria-label="Search films" data-find><span class="mono" data-find-count></span></div>
 <div class="filters mono" role="group" aria-label="Filter films by genre">{chips}</div>
 <div class="cards" data-grid>{soon_films}{''.join(card(x) for x in newest)}</div></main>
@@ -784,7 +809,7 @@ def main():
          "mainEntity": {"@type": "ItemList", "itemListElement": [
              {"@type": "ListItem", "position": i + 1, "url": b["url"], "name": b["question"]} for i, b in enumerate(newest)]}}]}
     (WEB / "films").mkdir(exist_ok=True)
-    (WEB / "films/index.html").write_text(head("All films | Each Dot", f"All {len(built)} Each Dot explainer films on history, cities, architecture, geography and population, with short answers, transcripts and sources.",
+    (WEB / "films/index.html").write_text(head("All films: history, cities and world data | Each Dot", f"All {len(built)} Each Dot explainer films on history, cities, architecture, geography and population, with short answers, transcripts and sources.",
                                                SITE + "films/", films_ld) + nav("films") + films_main + footer(), encoding="utf-8")
 
     # ----- facts -----
@@ -809,15 +834,17 @@ def main():
 
     # ----- about / method / 404 -----
     prose_pages(built, state)
+    topic_pages(built, state)
 
     # ----- machine files -----
+    carousel_images = "".join(f"<image:image><image:loc>{SITE}downloads/{x['cover']}</image:loc></image:image>" for x in json.loads((WEB / "tools/downloads.json").read_text(encoding="utf-8")))
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
-          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
           f"<url><loc>{SITE}</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
           f"<url><loc>{SITE}films/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>",
           f"<url><loc>{SITE}facts/</loc><lastmod>{max(b['modified'] for b in built)}</lastmod></url>"]
-    sm.append(f"<url><loc>{SITE}carousels/</loc><lastmod>{changed('page:carousels/', (WEB / 'tools/downloads.json').read_text())}</lastmod></url>")
-    for p in ("about/", "method/"):
+    sm.append(f"<url><loc>{SITE}carousels/</loc><lastmod>{changed('page:carousels/', (WEB / 'tools/downloads.json').read_text())}</lastmod>{carousel_images}</url>")
+    for p in ["about/", "method/", "press/"] + [f"topics/{t['slug']}/" for t in TOPICS]:
         sm.append(f"<url><loc>{SITE}{p}</loc><lastmod>{state['page:' + p]['modified']}</lastmod></url>")
     for b in built:
         sm.append(f"""<url><loc>{b['url']}</loc><lastmod>{b['modified']}</lastmod><video:video>
@@ -846,7 +873,8 @@ def main():
         llms.append(f"## {name}")
         llms += [f"- [{b['question']}]({b['url']}index.md): {cut(b['answer'], 220)}" for b in newest if b.get("series") == key]
         llms.append("")
-    llms += ["## About", f"- [About Each Dot]({SITE}about/): who we are, what we are not, corrections policy and contact",
+    llms += ["## Topics"] + [f"- [{t['name']}]({SITE}topics/{t['slug']}/): {t['desc']}" for t in TOPICS] + [""]
+    llms += ["## About", f"- [Press and teachers]({SITE}press/): how to credit, embed and reuse our films and data", f"- [About Each Dot]({SITE}about/): who we are, what we are not, corrections policy and contact",
              f"- [How we research]({SITE}method/): how a film goes from question to sourced answer", "",
              "## Official profiles"] + [f"- {n}: {u}" for n, u in PROFILES] + [""]
     (WEB / "llms.txt").write_text("\n".join(llms), encoding="utf-8")
@@ -860,6 +888,64 @@ def main():
     (WEB / f"{key}.txt").write_text(key, encoding="utf-8")
     state_p.write_text(json.dumps(state, indent=1, sort_keys=True))
     print(f"done: {len(built)} film pages for {SITE}")
+
+
+def topic_pages(built, st):
+    """Hub pages: one per topic in tools/topics.json, with a sourced table and every film's answers."""
+    by = {b["slug"]: b for b in built}
+    def save(slug, title, desc, body, node):
+        key = "page:" + slug
+        h = hashlib.sha256(body.encode()).hexdigest()[:16]
+        if st.get(key, {}).get("h") != h:
+            st[key] = {"h": h, "modified": TODAY}
+        page = {"@id": SITE + slug, "url": SITE + slug, "name": title.split(" | ")[0], "description": desc, "inLanguage": "en", "dateModified": st[key]["modified"],
+                "isPartOf": {"@id": SITE + "#site"}, "publisher": {"@id": SITE + "#org"}, **node}
+        crumbs = [("Each Dot", SITE)] + ([("Films", SITE + "films/")] if slug.startswith("topics/") else []) + [(title.split(":")[0].split(" | ")[0], SITE + slug)]
+        ld = {"@context": "https://schema.org", "@graph": [org(), website(), page, {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]}]}
+        (WEB / slug).mkdir(parents=True, exist_ok=True)
+        (WEB / slug / "index.html").write_text(head(title, desc, SITE + slug, ld) + nav("films" if slug.startswith("topics/") else "") + body + footer(), encoding="utf-8")
+    for t in TOPICS:
+        fl = [by[s] for s in t["films"] if s in by]
+        rows = ""
+        for r in t["rows"]:
+            f = by.get(r[-1])
+            if not f:
+                continue
+            rows += f'<tr><th scope="row">{esc(r[0])}</th>' + "".join(f'<td data-l="{esc(h)}">{esc(c)}</td>' for h, c in zip(t["head"][1:], r[1:-1])) + f'<td><a href="{f["url"]}">{esc(f["short_title"])}</a></td></tr>'
+        films = "".join(f"""<section class="tfilm"><a class="tthumb" href="{f['url']}" tabindex="-1" aria-hidden="true"><img src="{f['thumb_hq']}" alt="" width="480" height="270" loading="lazy"></a><div>
+<h3><a href="{f['url']}">{esc(f['question'])}</a></h3><p>{esc(cut(f['answer'], 230))}</p>
+<ul>{''.join(f'<li><a href="{f["url"]}#{slugify(q["q"])}">{esc(q["q"])}</a></li>' for q in f.get('qa', [])[:3])}</ul></div></section>""" for f in fl)
+        others = "".join(f'<li><a href="{SITE}topics/{o["slug"]}/">{esc(o["name"])}</a><span>{len(o["films"])} films</span></li>' for o in TOPICS if o is not t)
+        body = f"""<main id="main" class="narrow fp topic">
+<div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / {esc(t['name'])}</div>
+<h1>{esc(t['h1'])}</h1>
+<div class="answer"><span class="kicker">Short answer</span><p>{esc(t['answer'])}</p></div>
+<h2>{esc(t['table_title'])}</h2><div class="tbl wrap-text" tabindex="0" role="region" aria-label="{esc(t['table_title'])}"><table><thead><tr>{''.join(f'<th scope="col">{esc(h)}</th>' for h in t['head'])}</tr></thead><tbody>{rows}</tbody></table></div>
+<p class="tbl-note">{esc(t['note'])}</p>
+<h2>The films</h2>{films}
+<h2>Other topics</h2><ul class="topic-links">{others}</ul></main>
+"""
+        save(f"topics/{t['slug']}/", t["title"], t["desc"], body, {"@type": "CollectionPage", "mainEntity": {"@type": "ItemList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "url": f["url"], "name": f["question"]} for i, f in enumerate(fl)]}})
+    csvs = "".join(f'<li><a href="{SITE}data/{b["table"]["csv"]}" download>{esc(b["table"]["dataset"])} (CSV)</a>, from <a href="{b["url"]}">{esc(b["short_title"])}</a></li>' for b in built if (b.get("table") or {}).get("csv"))
+    press = f"""<main id="main" class="narrow prose">
+<div class="crumb"><a href="{SITE}">Each Dot</a> / Press and teachers</div>
+<h1>For press and teachers</h1>
+<p class="lead">Use our films in an article or a lesson. You do not need to ask first. Please credit Each Dot and link to the film's page.</p>
+<h2>About Each Dot, in one paragraph</h2>
+<p>{INTRO} It is an independent explainer channel founded in November 2026. Each short film answers one question about history, cities, architecture, geography or population with maps, numbers and drawings, and lists its sources. There are {len(built)} films so far.</p>
+<h2>Show a film</h2>
+<p>Every film page has a box called "Put this film on your site" with a code to copy. For a class, the page also has the full transcript, the key facts and the sources, and YouTube has subtitles in {LANGS} languages.</p>
+<h2>Quote a fact</h2>
+<p>Every <a href="{SITE}facts/">fact on this site</a> links to its film, and each film page lists where the numbers come from. The "How to cite this film" box gives a ready line to copy. Please check the original source too when a number matters to your story.</p>
+<h2>Free data files</h2><ul>{csvs}</ul>
+<h2>Free PDFs for class</h2><p>Our <a href="{SITE}carousels/">carousels</a> are short illustrated PDFs you can print or put on a screen.</p>
+<h2>Logo</h2><p><a href="{SITE}assets/mark.svg" download>Mark (SVG)</a> · <a href="{SITE}assets/icon-512.png" download>Icon (PNG)</a>. The name is written "Each Dot", as two words.</p>
+<h2>Contact</h2><p>Email <a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a> for questions or corrections.</p>
+</main>
+"""
+    save("press/", "For press and teachers | Each Dot", "Use Each Dot films in an article or a lesson: embed codes, how to credit, free data files, printable PDFs, our logo and how to contact us.", press, {"@type": "WebPage", "about": {"@id": SITE + "#org"}})
 
 
 def prose_pages(built, st):

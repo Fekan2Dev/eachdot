@@ -63,17 +63,28 @@
     var h = location.hash.slice(1);
     if (h && /^[a-z0-9-]{1,60}$/.test(h) && (document.querySelector('[data-filter="' + h + '"]') || grid.querySelector('[data-topics~="' + h + '"]'))) apply(h);
   }
-  // film pages: load the YouTube player only when someone presses play
+  // Film pages: the cover shows first, then YouTube's player takes its place once the page has loaded, so search
+  // engines can see the video. A press on the cover before that starts the film. Data saver keeps the cover.
   document.querySelectorAll(".video.lite").forEach(function (v) {
-    v.querySelector(".lite-play").addEventListener("click", function (e) {
-      e.preventDefault();
+    var id = v.getAttribute("data-yt"), t = parseInt((location.search.match(/[?&]t=(\d{1,5})/) || [])[1] || 0, 10), counted = false;
+    function count() { if (!counted && window.edCount) { counted = true; window.edCount("play-" + id); } }
+    function player(auto) {
+      if (!v.classList.contains("lite")) return;
       var f = document.createElement("iframe");
-      f.src = "https://www.youtube-nocookie.com/embed/" + v.getAttribute("data-yt") + "?autoplay=1&rel=0";
-      if (window.edCount) window.edCount("play-" + v.getAttribute("data-yt"));
+      f.src = "https://www.youtube-nocookie.com/embed/" + id + "?rel=0&playsinline=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin) + (auto ? "&autoplay=1" : "") + (t ? "&start=" + t : "");
       f.title = v.getAttribute("data-title"); f.width = 1280; f.height = 720;
       f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+      f.addEventListener("load", function () { f.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}', "https://www.youtube-nocookie.com"); });
+      window.addEventListener("message", function (e) {
+        if (e.source !== f.contentWindow || typeof e.data !== "string") return;
+        try { var d = JSON.parse(e.data); if (d.info === 1 || (d.info && d.info.playerState === 1)) count(); } catch (x) {}
+      });
       v.innerHTML = ""; v.appendChild(f); v.classList.remove("lite");
-    });
+    }
+    v.querySelector(".lite-play").addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); count(); player(true); });
+    if (navigator.connection && navigator.connection.saveData) return;
+    function later() { setTimeout(function () { player(false); }, 1500); }
+    if (document.readyState === "complete") later(); else window.addEventListener("load", later);
   });
   // copy citation
   document.querySelectorAll("[data-copy]").forEach(function (b) {

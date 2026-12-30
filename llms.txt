@@ -31,7 +31,14 @@ Full text of every film page in one file: https://eachdot.org/llms-full.txt
 - [Which countries export the most clothing in the world?](https://eachdot.org/films/biggest-clothing-exporters-1980-2024/index.md): China has been the world's biggest clothing exporter every year since 1994, with $165.2 billion in 2024.
 - [What is the biggest city in the world, from 1950 to 2035?](https://eachdot.org/films/biggest-cities-in-the-world-1950-2035/index.md): New York was the biggest city in 1950 with 12.3 million people. Tokyo took No. 1 in 1954 and had 37.0 million in 2026. By the UN's 2018 projection, Delhi passes Tokyo around 2028 and reaches 43.3 million by 2035.
 
+## Topics
+- [History of Dhaka](https://eachdot.org/topics/history-of-dhaka/): A sourced timeline of Dhaka, Bangladesh, from its oldest mosque to its painted rickshaws, with six short films on the stories behind the city.
+- [Bangladesh, explained](https://eachdot.org/topics/bangladesh-explained/): Why the flag's circle is off-centre, what the banknotes show, what a hill in Paharpur hid: Bangladesh in short, sourced films, with a timeline.
+- [World rankings](https://eachdot.org/topics/world-rankings/): The biggest city, empire, language, religion and clothing exporter, and the worst air, in one sourced table. Each links to its film and full data.
+- [Architecture of Bangladesh](https://eachdot.org/topics/architecture-of-bangladesh/): Paharpur's monastery, Dhaka's oldest mosque, Ahsan Manzil and Louis Kahn's parliament: who built them, when and why, in short sourced films.
+
 ## About
+- [Press and teachers](https://eachdot.org/press/): how to credit, embed and reuse our films and data
 - [About Each Dot](https://eachdot.org/about/): who we are, what we are not, corrections policy and contact
 - [How we research](https://eachdot.org/method/): how a film goes from question to sourced answer
 

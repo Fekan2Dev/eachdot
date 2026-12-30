@@ -1,0 +1,335 @@
+[
+ {
+  "slug": "history-of-dhaka",
+  "name": "History of Dhaka",
+  "h1": "The history of Dhaka, told through its buildings, cloth and streets",
+  "title": "History of Dhaka: a timeline from 1456 to today | Each Dot",
+  "desc": "A sourced timeline of Dhaka, Bangladesh, from its oldest mosque to its painted rickshaws, with six short films on the stories behind the city.",
+  "answer": "Dhaka became the capital of Bengal in 1610, under the Mughals, and is the capital of Bangladesh today. Between those dates it exported a cloth called woven air, kept up to 300 elephants, lit its main roads from a pink palace and grew into one of the ten biggest cities in the world.",
+  "films": [
+   "dhaka-city-of-mosques",
+   "dhaka-muslin-history",
+   "dhaka-elephant-road-history",
+   "ahsan-manzil-history",
+   "dhaka-rickshaw-history",
+   "bangladesh-parliament-louis-kahn"
+  ],
+  "head": [
+   "Year",
+   "What happened in Dhaka",
+   "Film"
+  ],
+  "table_title": "Dhaka timeline",
+  "note": "Each date comes from the film linked beside it. That film's page lists the sources.",
+  "rows": [
+   [
+    "Around 1456",
+    "Binat Bibi Mosque is built. It is the oldest mosque in Dhaka",
+    "dhaka-city-of-mosques"
+   ],
+   [
+    "1610",
+    "The Mughals make Dhaka the capital of Bengal",
+    "dhaka-city-of-mosques"
+   ],
+   [
+    "1817",
+    "Dhaka's muslin exports stop completely",
+    "dhaka-muslin-history"
+   ],
+   [
+    "1824",
+    "Reginald Heber records up to 300 elephants kept at Dhaka",
+    "dhaka-elephant-road-history"
+   ],
+   [
+    "1830",
+    "Khwaja Alimullah buys the riverside site of Ahsan Manzil from French traders",
+    "ahsan-manzil-history"
+   ],
+   [
+    "1859",
+    "Work begins on the new palace",
+    "ahsan-manzil-history"
+   ],
+   [
+    "1876",
+    "About 130 elephants arrive from hills 200 miles away",
+    "dhaka-elephant-road-history"
+   ],
+   [
+    "1888",
+    "A tornado tears through the city. The palace gets its dome in the rebuilding",
+    "ahsan-manzil-history"
+   ],
+   [
+    "1901",
+    "A switch pressed at Ahsan Manzil lights the city's main roads",
+    "ahsan-manzil-history"
+   ],
+   [
+    "1941",
+    "The city has 37 cycle rickshaws",
+    "dhaka-rickshaw-history"
+   ],
+   [
+    "1962",
+    "Louis Kahn starts designing the parliament building",
+    "bangladesh-parliament-louis-kahn"
+   ],
+   [
+    "1982",
+    "The parliament building opens",
+    "bangladesh-parliament-louis-kahn"
+   ],
+   [
+    "1992",
+    "Ahsan Manzil opens as a museum",
+    "ahsan-manzil-history"
+   ],
+   [
+    "2017",
+    "Dhaka enters the world's ten biggest cities, by the UN's 2018 projection",
+    "biggest-cities-in-the-world-1950-2035"
+   ],
+   [
+    "2023",
+    "UNESCO lists Dhaka's rickshaws and rickshaw painting",
+    "dhaka-rickshaw-history"
+   ]
+  ]
+ },
+ {
+  "slug": "bangladesh-explained",
+  "name": "Bangladesh, explained",
+  "h1": "Bangladesh, explained through its symbols, places and inventions",
+  "title": "Bangladesh explained: flag, money, places, history | Each Dot",
+  "desc": "Why the flag's circle is off-centre, what the banknotes show, what a hill in Paharpur hid: Bangladesh in short, sourced films, with a timeline.",
+  "answer": "Bangladesh became independent in 1971. Its flag was redrawn and its first banknotes were printed in 1972, but many of the country's best stories are far older: a Buddhist monastery from about 1,200 years ago, a cotton cloth famous before 1817, and the largest mangrove forest in the world.",
+  "films": [
+   "bangladesh-flag-circle-off-centre",
+   "bangladesh-taka-banknote-design",
+   "bangladesh-parliament-louis-kahn",
+   "paharpur-somapura-mahavihara",
+   "sundarbans-largest-mangrove-forest",
+   "dhaka-muslin-history",
+   "dhaka-rickshaw-history",
+   "ahsan-manzil-history",
+   "dhaka-city-of-mosques",
+   "dhaka-elephant-road-history"
+  ],
+  "head": [
+   "Year",
+   "What happened",
+   "Film"
+  ],
+  "table_title": "Bangladesh timeline",
+  "note": "Each date comes from the film linked beside it. That film's page lists the sources.",
+  "rows": [
+   [
+    "About 1,200 years ago",
+    "King Dharmapala builds the monastery at Paharpur",
+    "paharpur-somapura-mahavihara"
+   ],
+   [
+    "1817",
+    "Dhaka's muslin exports stop completely",
+    "dhaka-muslin-history"
+   ],
+   [
+    "1923",
+    "Digging begins at the hill in Paharpur",
+    "paharpur-somapura-mahavihara"
+   ],
+   [
+    "2 March 1971",
+    "The first flag, with a map in its circle, is raised at Dhaka University",
+    "bangladesh-flag-circle-off-centre"
+   ],
+   [
+    "January 1972",
+    "Quamrul Hassan redraws the flag without the map",
+    "bangladesh-flag-circle-off-centre"
+   ],
+   [
+    "4 March 1972",
+    "The first taka notes are issued, a 1 and a 100",
+    "bangladesh-taka-banknote-design"
+   ],
+   [
+    "1982",
+    "The parliament building in Dhaka opens",
+    "bangladesh-parliament-louis-kahn"
+   ],
+   [
+    "1985",
+    "Paharpur becomes a UNESCO World Heritage Site",
+    "paharpur-somapura-mahavihara"
+   ],
+   [
+    "2007",
+    "Cyclone Sidr hits. The mangroves slow the surge by up to 92%",
+    "sundarbans-largest-mangrove-forest"
+   ],
+   [
+    "2014",
+    "Researchers match a wild river cotton to old Dhaka muslin by its DNA",
+    "dhaka-muslin-history"
+   ],
+   [
+    "2015",
+    "Bangladesh becomes the world's second-biggest clothing exporter",
+    "biggest-clothing-exporters-1980-2024"
+   ],
+   [
+    "2023",
+    "UNESCO lists Dhaka's rickshaw painting",
+    "dhaka-rickshaw-history"
+   ],
+   [
+    "2024",
+    "A census counts 125 adult tigers in the Bangladesh Sundarbans",
+    "sundarbans-largest-mangrove-forest"
+   ],
+   [
+    "June 2025",
+    "A new series of notes begins, with no portrait on any of them",
+    "bangladesh-taka-banknote-design"
+   ]
+  ]
+ },
+ {
+  "slug": "world-rankings",
+  "name": "World rankings",
+  "h1": "World rankings: what is No. 1, and how it changed",
+  "title": "World rankings: biggest cities, empires, languages | Each Dot",
+  "desc": "The biggest city, empire, language, religion and clothing exporter, and the worst air, in one sourced table. Each links to its film and full data.",
+  "answer": "Tokyo is the biggest city by the UN's 2018 projection, English is the most spoken language, Christianity is the biggest religion, China exports the most clothing, and the British Empire was the largest by land area. Each answer depends on how you count, so the table says which count it uses.",
+  "films": [
+   "biggest-cities-in-the-world-1950-2035",
+   "biggest-empires-in-history",
+   "most-spoken-languages-2026",
+   "biggest-religions-1900-2075",
+   "biggest-clothing-exporters-1980-2024",
+   "worst-air-pollution-by-country",
+   "when-every-country-became-independent"
+  ],
+  "head": [
+   "Question",
+   "No. 1",
+   "How it is counted",
+   "Film"
+  ],
+  "table_title": "The answers at a glance",
+  "note": "Every film page has its table of the leaders over time, its sources and, for three of them, a free data file.",
+  "rows": [
+   [
+    "Biggest city",
+    "Tokyo, 37.0 million (2026)",
+    "UN 2018 projection. The UN's 2025 revision puts Jakarta first, with 41.9 million",
+    "biggest-cities-in-the-world-1950-2035"
+   ],
+   [
+    "Biggest empire ever",
+    "British Empire, 29.1 million km² (1918)",
+    "Land area on the Cliopatria maps",
+    "biggest-empires-in-history"
+   ],
+   [
+    "Most spoken language",
+    "English, 1.49 billion (2026)",
+    "Everyone who speaks it, learners included",
+    "most-spoken-languages-2026"
+   ],
+   [
+    "Most native speakers",
+    "Mandarin Chinese, 988 million (2026)",
+    "People who grew up with it",
+    "most-spoken-languages-2026"
+   ],
+   [
+    "Biggest religion",
+    "Christianity, 2.67 billion (2026)",
+    "Followers, 32.2% of all people",
+    "biggest-religions-1900-2075"
+   ],
+   [
+    "Biggest clothing exporter",
+    "China, $165.2 billion (2024)",
+    "WTO data, US dollars at current prices",
+    "biggest-clothing-exporters-1980-2024"
+   ],
+   [
+    "Worst air",
+    "Saudi Arabia, 73.5 µg/m³ of PM2.5 (2023)",
+    "Countries of 10 million people or more",
+    "worst-air-pollution-by-country"
+   ],
+   [
+    "Newest country",
+    "South Sudan (2011)",
+    "UN member states",
+    "when-every-country-became-independent"
+   ],
+   [
+    "Busiest year for independence",
+    "1960, with 18 countries",
+    "Today's 193 UN member states",
+    "when-every-country-became-independent"
+   ]
+  ]
+ },
+ {
+  "slug": "architecture-of-bangladesh",
+  "name": "Architecture of Bangladesh",
+  "h1": "The architecture of Bangladesh in four buildings and 1,200 years",
+  "title": "Architecture of Bangladesh: four landmark buildings | Each Dot",
+  "desc": "Paharpur's monastery, Dhaka's oldest mosque, Ahsan Manzil and Louis Kahn's parliament: who built them, when and why, in short sourced films.",
+  "answer": "Four buildings show how architecture in Bangladesh changed: a Buddhist monastery at Paharpur from about 1,200 years ago, Dhaka's Binat Bibi Mosque from around 1456, the pink riverside palace of Ahsan Manzil begun in 1859, and Louis Kahn's concrete and marble parliament, opened in 1982.",
+  "films": [
+   "paharpur-somapura-mahavihara",
+   "dhaka-city-of-mosques",
+   "ahsan-manzil-history",
+   "bangladesh-parliament-louis-kahn"
+  ],
+  "head": [
+   "Building",
+   "When",
+   "Who built it",
+   "What to look for",
+   "Film"
+  ],
+  "table_title": "Four buildings compared",
+  "note": "Each row comes from the film linked beside it. That film's page lists the sources.",
+  "rows": [
+   [
+    "Somapura Mahavihara, Paharpur",
+    "About 1,200 years ago",
+    "King Dharmapala of the Pala dynasty",
+    "177 cells, every door facing the central temple",
+    "paharpur-somapura-mahavihara"
+   ],
+   [
+    "Binat Bibi Mosque, Dhaka",
+    "Around 1456",
+    "Not covered in our film",
+    "The oldest mosque in a city of at least 6,000",
+    "dhaka-city-of-mosques"
+   ],
+   [
+    "Ahsan Manzil, Dhaka",
+    "Begun 1859",
+    "Khwaja Abdul Ghani",
+    "The dome, added after the tornado of 1888",
+    "ahsan-manzil-history"
+   ],
+   [
+    "Jatiya Sangsad Bhaban, Dhaka",
+    "Designed from 1962, opened 1982",
+    "Louis Kahn",
+    "White marble strips over every seam in the concrete",
+    "bangladesh-parliament-louis-kahn"
+   ]
+  ]
+ }
+]
