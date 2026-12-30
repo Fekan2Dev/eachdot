@@ -63,7 +63,7 @@
     var h = location.hash.slice(1);
     if (h && /^[a-z0-9-]{1,60}$/.test(h) && (document.querySelector('[data-filter="' + h + '"]') || grid.querySelector('[data-topics~="' + h + '"]'))) apply(h);
   }
-  // Film pages: the cover shows first, then YouTube's player takes its place once the page has loaded, so search
+  // Film pages: the cover shows first, then YouTube's player takes its place when it scrolls into view, so search
   // engines can see the video. A press on the cover before that starts the film. Data saver keeps the cover.
   document.querySelectorAll(".video.lite").forEach(function (v) {
     var id = v.getAttribute("data-yt"), t = parseInt((location.search.match(/[?&]t=(\d{1,5})/) || [])[1] || 0, 10), counted = false;
@@ -83,7 +83,13 @@
     }
     v.querySelector(".lite-play").addEventListener("click", function (e) { e.preventDefault(); e.stopPropagation(); count(); player(true); });
     if (navigator.connection && navigator.connection.saveData) return;
-    function later() { setTimeout(function () { player(false); }, 1500); }
+    function later() {
+      setTimeout(function () {
+        if (!("IntersectionObserver" in window)) return;
+        var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); player(false); } }, { threshold: 0.1 });
+        io.observe(v);
+      }, 1500);
+    }
     if (document.readyState === "complete") later(); else window.addEventListener("load", later);
   });
   // copy citation
