@@ -198,6 +198,11 @@ def transcript_parts(cues, chapters):
             cur, idx = [], idx + 1
         cur.append(text)
     parts.append((names[idx], bounds[idx], " ".join(cur)))
+    for i in range(len(parts) - 1):  # a sentence cut by a chapter mark moves whole to the next chapter, as on the Bangla pages
+        m = re.match(r"(?s)(.*[.?!:)][\"”’']?) +([^.?!]+)$", parts[i][2])
+        if m and (m[2].endswith(",") or parts[i + 1][2][:1].islower()):
+            parts[i] = (*parts[i][:2], m[1])
+            parts[i + 1] = (*parts[i + 1][:2], (m[2] + " " + parts[i + 1][2]).strip())
     return [p for p in parts if p[2]]
 
 
