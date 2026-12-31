@@ -31,6 +31,16 @@ Full text of every film page in one file: https://eachdot.org/llms-full.txt
 - [Which countries export the most clothing in the world?](https://eachdot.org/films/biggest-clothing-exporters-1980-2024/index.md): China has been the world's biggest clothing exporter every year since 1994, with $165.2 billion in 2024.
 - [What is the biggest city in the world, from 1950 to 2035?](https://eachdot.org/films/biggest-cities-in-the-world-1950-2035/index.md): New York was the biggest city in 1950 with 12.3 million people. Tokyo took No. 1 in 1954 and had 37.0 million in 2026. By the UN's 2018 projection, Delhi passes Tokyo around 2028 and reaches 43.3 million by 2035.
 
+## Facts and data
+- [All the key facts](https://eachdot.org/facts/): every checked number from the films on one page, each with its source film
+- [All films](https://eachdot.org/films/): the full list, by series and genre
+- [Year of independence of all 193 UN member states (CSV)](https://eachdot.org/data/independence-year-193-countries.csv): data file behind the film "Independence years"
+- [Largest land area of empires, 600 BCE to 1999 (CSV)](https://eachdot.org/data/biggest-empires-peak-area.csv): data file behind the film "Biggest empires"
+- [Population of 24 of the world's biggest cities, every year from 1950 to 2035 (CSV)](https://eachdot.org/data/biggest-cities-1950-2035.csv): data file behind the film "Biggest cities"
+
+## Free PDFs
+- [All free PDF carousels](https://eachdot.org/carousels/): ten-page illustrated summaries of the Bangladesh films
+
 ## Topics
 - [History of Dhaka](https://eachdot.org/topics/history-of-dhaka/): A sourced timeline of Dhaka, Bangladesh, from its oldest mosque to its painted rickshaws, with six short films on the stories behind the city.
 - [Bangladesh, explained](https://eachdot.org/topics/bangladesh-explained/): Why the flag's circle is off-centre, what the banknotes show, what a hill in Paharpur hid: Bangladesh in short, sourced films, with a timeline.
@@ -38,28 +48,64 @@ Full text of every film page in one file: https://eachdot.org/llms-full.txt
 - [Architecture of Bangladesh](https://eachdot.org/topics/architecture-of-bangladesh/): Paharpur's monastery, Dhaka's oldest mosque, Ahsan Manzil and Louis Kahn's parliament: who built them, when and why, in short sourced films.
 
 ## Bangla (বাংলা)
-- [The whole site to read in Bangla](https://eachdot.org/bn/): short answers, key facts, questions and sources in Bangla (the films are in English with Bangla subtitles)
-- [Why does Dhaka have an Elephant Road?, in Bangla](https://eachdot.org/bn/films/dhaka-elephant-road-history/)
-- [What is the history of Ahsan Manzil in Dhaka?, in Bangla](https://eachdot.org/bn/films/ahsan-manzil-history/)
-- [What do the designs on Bangladesh's taka notes mean?, in Bangla](https://eachdot.org/bn/films/bangladesh-taka-banknote-design/)
-- [Which countries have the worst air pollution?, in Bangla](https://eachdot.org/bn/films/worst-air-pollution-by-country/)
-- [What are the most spoken languages in the world in 2026?, in Bangla](https://eachdot.org/bn/films/most-spoken-languages-2026/)
-- [When did every country in the world become independent?, in Bangla](https://eachdot.org/bn/films/when-every-country-became-independent/)
-- [What are the biggest religions in the world by followers?, in Bangla](https://eachdot.org/bn/films/biggest-religions-1900-2075/)
-- [Why is the circle on Bangladesh's flag off-centre?, in Bangla](https://eachdot.org/bn/films/bangladesh-flag-circle-off-centre/)
-- [What was the biggest empire in history?, in Bangla](https://eachdot.org/bn/films/biggest-empires-in-history/)
-- [Which countries export the most clothing in the world?, in Bangla](https://eachdot.org/bn/films/biggest-clothing-exporters-1980-2024/)
-- [What was Dhaka muslin, and why did it disappear?, in Bangla](https://eachdot.org/bn/films/dhaka-muslin-history/)
-- [Why does the Sundarbans mangrove forest matter so much?, in Bangla](https://eachdot.org/bn/films/sundarbans-largest-mangrove-forest/)
-- [What is the biggest city in the world, from 1950 to 2035?, in Bangla](https://eachdot.org/bn/films/biggest-cities-in-the-world-1950-2035/)
-- [What was hidden inside the hill at Paharpur, Bangladesh?, in Bangla](https://eachdot.org/bn/films/paharpur-somapura-mahavihara/)
-- [How did the rickshaw become Dhaka's signature vehicle?, in Bangla](https://eachdot.org/bn/films/dhaka-rickshaw-history/)
-- [Why is Dhaka called the City of Mosques?, in Bangla](https://eachdot.org/bn/films/dhaka-city-of-mosques/)
-- [Why is Bangladesh's parliament building so famous?, in Bangla](https://eachdot.org/bn/films/bangladesh-parliament-louis-kahn/)
+- [The whole site to read in Bangla](https://eachdot.org/bn/): short answers, key facts, questions and sources (the films are in English with Bangla subtitles)
+- [ঢাকার এলিফ্যান্ট রোডের নামকরণ কীভাবে হলো?](https://eachdot.org/bn/films/dhaka-elephant-road-history/): Why does Dhaka have an Elephant Road?
+- [আহসান মঞ্জিলের ইতিহাস কী?](https://eachdot.org/bn/films/ahsan-manzil-history/): What is the history of Ahsan Manzil in Dhaka?
+- [বাংলাদেশের টাকার নোটের নকশার অর্থ কী?](https://eachdot.org/bn/films/bangladesh-taka-banknote-design/): What do the designs on Bangladesh's taka notes mean?
+- [বিশ্বে সবচেয়ে বেশি বায়ুদূষণ কোন দেশে?](https://eachdot.org/bn/films/worst-air-pollution-by-country/): Which countries have the worst air pollution?
+- [২০২৬ সালে বিশ্বে সবচেয়ে বেশি মানুষ কোন ভাষায় কথা বলে?](https://eachdot.org/bn/films/most-spoken-languages-2026/): What are the most spoken languages in the world in 2026?
+- [বিশ্বের কোন দেশ কবে স্বাধীন হয়েছে?](https://eachdot.org/bn/films/when-every-country-became-independent/): When did every country in the world become independent?
+- [অনুসারীর সংখ্যায় বিশ্বের সবচেয়ে বড় ধর্ম কোনটি?](https://eachdot.org/bn/films/biggest-religions-1900-2075/): What are the biggest religions in the world by followers?
+- [বাংলাদেশের পতাকার লাল বৃত্ত ঠিক মাঝখানে নয় কেন?](https://eachdot.org/bn/films/bangladesh-flag-circle-off-centre/): Why is the circle on Bangladesh's flag off-centre?
+- [ইতিহাসের সবচেয়ে বড় সাম্রাজ্য কোনটি?](https://eachdot.org/bn/films/biggest-empires-in-history/): What was the biggest empire in history?
+- [বিশ্বে সবচেয়ে বেশি পোশাক রপ্তানি করে কোন দেশ?](https://eachdot.org/bn/films/biggest-clothing-exporters-1980-2024/): Which countries export the most clothing in the world?
+- [ঢাকাই মসলিন কী এবং কেন হারিয়ে গিয়েছিল?](https://eachdot.org/bn/films/dhaka-muslin-history/): What was Dhaka muslin, and why did it disappear?
+- [সুন্দরবন এত গুরুত্বপূর্ণ কেন?](https://eachdot.org/bn/films/sundarbans-largest-mangrove-forest/): Why does the Sundarbans mangrove forest matter so much?
+- [১৯৫০ থেকে ২০৩৫ সালের মধ্যে বিশ্বের সবচেয়ে বড় শহর কোনটি?](https://eachdot.org/bn/films/biggest-cities-in-the-world-1950-2035/): What is the biggest city in the world, from 1950 to 2035?
+- [পাহাড়পুরের পাহাড়ের ভেতরে কী লুকিয়ে ছিল?](https://eachdot.org/bn/films/paharpur-somapura-mahavihara/): What was hidden inside the hill at Paharpur, Bangladesh?
+- [রিকশা কীভাবে ঢাকার পরিচয় হয়ে উঠল?](https://eachdot.org/bn/films/dhaka-rickshaw-history/): How did the rickshaw become Dhaka's signature vehicle?
+- [ঢাকাকে মসজিদের শহর বলা হয় কেন?](https://eachdot.org/bn/films/dhaka-city-of-mosques/): Why is Dhaka called the City of Mosques?
+- [বাংলাদেশের জাতীয় সংসদ ভবন এত বিখ্যাত কেন?](https://eachdot.org/bn/films/bangladesh-parliament-louis-kahn/): Why is Bangladesh's parliament building so famous?
 
-## Hindi and Urdu
-- [The whole site to read in Hindi (हिन्दी)](https://eachdot.org/hi/)
-- [The whole site to read in Urdu (اردو)](https://eachdot.org/ur/)
+## Hindi (हिन्दी)
+- [The whole site to read in Hindi](https://eachdot.org/hi/): short answers, key facts, questions and sources (the films are in English with Hindi subtitles)
+- [ढाका में एलिफ़ेंट रोड क्यों है?](https://eachdot.org/hi/films/dhaka-elephant-road-history/): Why does Dhaka have an Elephant Road?
+- [ढाका की अहसान मंज़िल का इतिहास क्या है?](https://eachdot.org/hi/films/ahsan-manzil-history/): What is the history of Ahsan Manzil in Dhaka?
+- [बांग्लादेश के टका नोटों के डिज़ाइन का क्या मतलब है?](https://eachdot.org/hi/films/bangladesh-taka-banknote-design/): What do the designs on Bangladesh's taka notes mean?
+- [सबसे ज़्यादा वायु प्रदूषण किन देशों में है?](https://eachdot.org/hi/films/worst-air-pollution-by-country/): Which countries have the worst air pollution?
+- [2026 में दुनिया में सबसे ज़्यादा बोली जाने वाली भाषाएँ कौन सी हैं?](https://eachdot.org/hi/films/most-spoken-languages-2026/): What are the most spoken languages in the world in 2026?
+- [दुनिया का हर देश कब आज़ाद हुआ?](https://eachdot.org/hi/films/when-every-country-became-independent/): When did every country in the world become independent?
+- [अनुयायियों के हिसाब से दुनिया के सबसे बड़े धर्म कौन से हैं?](https://eachdot.org/hi/films/biggest-religions-1900-2075/): What are the biggest religions in the world by followers?
+- [बांग्लादेश के झंडे का लाल गोला बीच में क्यों नहीं है?](https://eachdot.org/hi/films/bangladesh-flag-circle-off-centre/): Why is the circle on Bangladesh's flag off-centre?
+- [इतिहास का सबसे बड़ा साम्राज्य कौन सा था?](https://eachdot.org/hi/films/biggest-empires-in-history/): What was the biggest empire in history?
+- [दुनिया में सबसे ज़्यादा कपड़े कौन से देश निर्यात करते हैं?](https://eachdot.org/hi/films/biggest-clothing-exporters-1980-2024/): Which countries export the most clothing in the world?
+- [ढाका की मलमल क्या थी और वह क्यों ग़ायब हो गई?](https://eachdot.org/hi/films/dhaka-muslin-history/): What was Dhaka muslin, and why did it disappear?
+- [सुंदरबन का मैंग्रोव जंगल इतना अहम क्यों है?](https://eachdot.org/hi/films/sundarbans-largest-mangrove-forest/): Why does the Sundarbans mangrove forest matter so much?
+- [दुनिया का सबसे बड़ा शहर कौन सा है, 1950 से 2035 तक?](https://eachdot.org/hi/films/biggest-cities-in-the-world-1950-2035/): What is the biggest city in the world, from 1950 to 2035?
+- [बांग्लादेश के पहाड़पुर के टीले में क्या छिपा था?](https://eachdot.org/hi/films/paharpur-somapura-mahavihara/): What was hidden inside the hill at Paharpur, Bangladesh?
+- [रिक्शा ढाका की पहचान कैसे बना?](https://eachdot.org/hi/films/dhaka-rickshaw-history/): How did the rickshaw become Dhaka's signature vehicle?
+- [ढाका को मस्जिदों का शहर क्यों कहा जाता है?](https://eachdot.org/hi/films/dhaka-city-of-mosques/): Why is Dhaka called the City of Mosques?
+- [बांग्लादेश का संसद भवन इतना मशहूर क्यों है?](https://eachdot.org/hi/films/bangladesh-parliament-louis-kahn/): Why is Bangladesh's parliament building so famous?
+
+## Urdu (اردو)
+- [The whole site to read in Urdu](https://eachdot.org/ur/): short answers, key facts, questions and sources (the films are in English with Urdu subtitles)
+- [ڈھاکہ میں ایلیفنٹ روڈ کیوں ہے؟](https://eachdot.org/ur/films/dhaka-elephant-road-history/): Why does Dhaka have an Elephant Road?
+- [ڈھاکہ کی احسن منزل کی تاریخ کیا ہے؟](https://eachdot.org/ur/films/ahsan-manzil-history/): What is the history of Ahsan Manzil in Dhaka?
+- [بنگلہ دیشی ٹکا کے نوٹوں کے ڈیزائن کا کیا مطلب ہے؟](https://eachdot.org/ur/films/bangladesh-taka-banknote-design/): What do the designs on Bangladesh's taka notes mean?
+- [دنیا میں سب سے زیادہ فضائی آلودگی کن ملکوں میں ہے؟](https://eachdot.org/ur/films/worst-air-pollution-by-country/): Which countries have the worst air pollution?
+- [2026 میں دنیا کی سب سے زیادہ بولی جانے والی زبانیں کون سی ہیں؟](https://eachdot.org/ur/films/most-spoken-languages-2026/): What are the most spoken languages in the world in 2026?
+- [دنیا کا ہر ملک کب آزاد ہوا؟](https://eachdot.org/ur/films/when-every-country-became-independent/): When did every country in the world become independent?
+- [پیروکاروں کے لحاظ سے دنیا کے سب سے بڑے مذاہب کون سے ہیں؟](https://eachdot.org/ur/films/biggest-religions-1900-2075/): What are the biggest religions in the world by followers?
+- [بنگلہ دیش کے پرچم کا دائرہ درمیان میں کیوں نہیں؟](https://eachdot.org/ur/films/bangladesh-flag-circle-off-centre/): Why is the circle on Bangladesh's flag off-centre?
+- [تاریخ کی سب سے بڑی سلطنت کون سی تھی؟](https://eachdot.org/ur/films/biggest-empires-in-history/): What was the biggest empire in history?
+- [دنیا میں سب سے زیادہ ملبوسات کون سے ممالک برآمد کرتے ہیں؟](https://eachdot.org/ur/films/biggest-clothing-exporters-1980-2024/): Which countries export the most clothing in the world?
+- [ڈھاکہ کی ململ کیا تھی اور کیوں ختم ہو گئی؟](https://eachdot.org/ur/films/dhaka-muslin-history/): What was Dhaka muslin, and why did it disappear?
+- [سندربن کے مینگرووز کا جنگل اتنا اہم کیوں ہے؟](https://eachdot.org/ur/films/sundarbans-largest-mangrove-forest/): Why does the Sundarbans mangrove forest matter so much?
+- [دنیا کا سب سے بڑا شہر کون سا ہے، 1950 سے 2035 تک؟](https://eachdot.org/ur/films/biggest-cities-in-the-world-1950-2035/): What is the biggest city in the world, from 1950 to 2035?
+- [بنگلہ دیش میں پہاڑپور کی پہاڑی کے اندر کیا چھپا تھا؟](https://eachdot.org/ur/films/paharpur-somapura-mahavihara/): What was hidden inside the hill at Paharpur, Bangladesh?
+- [رکشہ ڈھاکہ کی پہچان کیسے بنا؟](https://eachdot.org/ur/films/dhaka-rickshaw-history/): How did the rickshaw become Dhaka's signature vehicle?
+- [ڈھاکہ کو مساجد کا شہر کیوں کہا جاتا ہے؟](https://eachdot.org/ur/films/dhaka-city-of-mosques/): Why is Dhaka called the City of Mosques?
+- [بنگلہ دیش کی پارلیمان کی عمارت اتنی مشہور کیوں ہے؟](https://eachdot.org/ur/films/bangladesh-parliament-louis-kahn/): Why is Bangladesh's parliament building so famous?
 
 ## About
 - [Press and teachers](https://eachdot.org/press/): how to credit, embed and reuse our films and data

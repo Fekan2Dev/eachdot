@@ -279,6 +279,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <link rel="icon" href="{SITE}assets/mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{SITE}assets/icon-512.png">
 <link rel="alternate" type="application/atom+xml" title="Each Dot films" href="{SITE}feed.xml">
+<link rel="describedby" type="text/plain" href="{SITE}llms.txt">
 <link rel="preload" href="{SITE}assets/fonts/Poppins-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{SITE}assets/fonts/Poppins-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{SITE}assets/site.css?v={ver('site.css')}">
@@ -936,7 +937,7 @@ def main():
     feed.append("</feed>")
     (WEB / "feed.xml").write_text("\n".join(feed), encoding="utf-8")
 
-    (WEB / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
+    (WEB / "robots.txt").write_text(f"# Search engines and AI assistants are welcome to read every page.\n# A guide to the site for AI assistants: {SITE}llms.txt\n\nUser-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n", encoding="utf-8")
 
     llms = ["# Each Dot", "", f"> {INTRO} Short explainer films and data races about history, cities, architecture, geography and population, told in maps, numbers and drawings. Every number is checked against a named source. Each film page has a short answer, key facts, chapters, the full transcript and the sources.", "",
             NOT_US, "", f"Website: {SITE}", f"YouTube: {CHANNEL}", "Contact: eachdotmedia@gmail.com", "",
@@ -945,9 +946,17 @@ def main():
         llms.append(f"## {name}")
         llms += [f"- [{b['question']}]({b['url']}index.md): {cut(b['answer'], 220)}" for b in newest if b.get("series") == key]
         llms.append("")
+    llms += ["## Facts and data", f"- [All the key facts]({SITE}facts/): every checked number from the films on one page, each with its source film", f"- [All films]({SITE}films/): the full list, by series and genre"]
+    llms += [f"- [{b['table']['dataset']} (CSV)]({SITE}data/{b['table']['csv']}): data file behind the film \"{b['short_title']}\"" for b in newest if (b.get("table") or {}).get("csv")] + [""]
+    llms += ["## Free PDFs", f"- [All free PDF carousels]({SITE}carousels/): ten-page illustrated summaries of the Bangladesh films"] + [""]
     llms += ["## Topics"] + [f"- [{t['name']}]({SITE}topics/{t['slug']}/): {t['desc']}" for t in TOPICS] + [""]
-    llms += ["## Bangla (বাংলা)", f"- [The whole site to read in Bangla]({SITE}bn/): short answers, key facts, questions and sources in Bangla (the films are in English with Bangla subtitles)"] + [f"- [{b['question']}, in Bangla]({SITE}bn/films/{b['slug']}/)" for b in newest if b["slug"] in HAS_FILM["bn"]] + [""]
-    llms += ["## Hindi and Urdu", f"- [The whole site to read in Hindi (हिन्दी)]({SITE}hi/)", f"- [The whole site to read in Urdu (اردو)]({SITE}ur/)", ""]
+    for k, (name, films_in) in {"bn": ("Bangla (বাংলা)", "Bangla"), "hi": ("Hindi (हिन्दी)", "Hindi"), "ur": ("Urdu (اردو)", "Urdu")}.items():
+        said = {} if k == "bn" else json.loads((WEB / f"tools/langs/{k}.json").read_text(encoding="utf-8"))
+        def native(b):  # the question as that page asks it, so a search in that language finds the right page
+            if k != "bn": return next((v for q, v in said.items() if norm_en(q) == norm_en(b["question"])), b["question"])
+            return html.unescape(re.search(r"<title>(.*?)(?: \| Each Dot)?</title>", (WEB / "bn/films" / b["slug"] / "index.html").read_text(encoding="utf-8"), re.S)[1])
+        llms += [f"## {name}", f"- [The whole site to read in {films_in}]({SITE}{k}/): short answers, key facts, questions and sources (the films are in English with {films_in} subtitles)"]
+        llms += [f"- [{native(b)}]({SITE}{k}/films/{b['slug']}/): {b['question']}" for b in newest if b["slug"] in HAS_FILM[k]] + [""]
     llms += ["## About", f"- [Press and teachers]({SITE}press/): how to credit, embed and reuse our films and data", f"- [About Each Dot]({SITE}about/): who we are, what we are not, corrections policy and contact",
              f"- [How we research]({SITE}method/): how a film goes from question to sourced answer", "",
              "## Official profiles"] + [f"- {n}: {u}" for n, u in PROFILES] + [""]

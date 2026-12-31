@@ -165,7 +165,10 @@ DESC = {k: html.unescape(bb.bn(v)) for k, v in {
  "topics/architecture-of-bangladesh/": "পাহাড়পুর বিহার, বিনত বিবির মসজিদ, আহসান মঞ্জিল ও সংসদ ভবন: চারটি ভবনে 1,200 বছরের স্থাপত্য।"}.items()}
 sp_ = HERE / "site_state.json"; old = json.loads(sp_.read_text()) if sp_.exists() else {}; new = {}
 for p in PAGES + FILES:
-    h = build(p); new[p] = old[p] if old.get(p, {}).get("h") == h else {"h": h, "modified": bp.TODAY}
+    build(p); page_ = (WEB / "bn" / (p + "index.html" if p == "" or p.endswith("/") else p)).read_text(encoding="utf-8"); o = old.get(p, {})
+    seen = re.sub(r"<!--.*?-->|<span class=\"tag\"[^>]*>.*?</span>|<(script|style|svg)\b.*?</\1>|<[^>]+>", " ", page_.partition("<body")[2], flags=re.S)  # words only: code changes must not look like news to search engines
+    h = "w" + hashlib.sha256(" ".join(sorted({w for w in seen.split() if not re.search(r"\d", w)})).encode()).hexdigest()[:16]  # sorted, no numbers: Shorts change order with their view counts
+    new[p] = {"h": h, "modified": o["modified"]} if o and (o["h"] == h or not o["h"].startswith("w")) else {"h": h, "modified": bp.TODAY}
 sp_.write_text(json.dumps(new, indent=1, sort_keys=True))
 for f in FILMS:  # film pages: only their links move
     q = WEB / "bn" / f / "index.html"; h = q.read_text(encoding="utf-8")

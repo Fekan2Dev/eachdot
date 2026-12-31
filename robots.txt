@@ -1,3 +1,6 @@
+# Search engines and AI assistants are welcome to read every page.
+# A guide to the site for AI assistants: https://eachdot.org/llms.txt
+
 User-agent: *
 Allow: /
 
