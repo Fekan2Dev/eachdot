@@ -106,7 +106,10 @@ def body(h, page):
             else: out.append(tag(x, page))
         elif x.strip() == "." and out and out[-1].startswith("<") and not out[-1].startswith("</"): out.append(x)  # the dot of the logo
         elif x.strip() == "." and norm(x) not in T: out.append(x.replace(".", CFG["end"]))
-        else: out.append(text(x, page, quiet=bool(out) and out[-1].startswith('<a href="http') and SITE not in out[-1]))
+        else:
+            y = text(x, page, quiet=bool(out) and out[-1].startswith('<a href="http') and SITE not in out[-1])
+            if y[:1].isalpha() and out and out[-1] == "</a>" and not x[:1].isalnum(): y = " " + y  # English put a comma or full stop here, this language goes on with a word
+            out.append(y)
     return "".join(out)
 INDEX = [{**x, "q": tr(x["q"]) or x["q"], "u": link(x["u"]), "t": " · ".join(tr(g) or g for g in x["t"].split(" · ")), "k": x["q"]} for x in json.loads(re.search(r'id="ed-index">(.*?)</script>', (WEB / "index.html").read_text(encoding="utf-8"), re.S)[1])]
 INDEX = json.dumps(INDEX, ensure_ascii=False).replace("</", "<\\/")
