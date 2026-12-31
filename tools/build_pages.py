@@ -49,6 +49,9 @@ COUNTER_ORIGIN = " " + COUNTER if COUNTER else ""
 # If this is ever emptied, take the Heatmaps section out of privacy.html too. c.bing.com is left out of the CSP on purpose.
 CLARITY = os.environ.get("EACHDOT_CLARITY") or "101jj2t71nl"
 CLARITY_ORIGIN = " https://*.clarity.ms" if CLARITY else ""
+# The Journey of a Dot, our promo film: its YouTube id, once public. The home page's main button plays it. Empty = no button.
+# The silent scenes behind the headline are assets/promo/journey-*.mp4, cut from the same film where no words are on screen.
+JOURNEY = os.environ.get("EACHDOT_JOURNEY") or ""
 SEARCH_INDEX = "[]"
 GENRE_SLUGS = set()
 SHORTS_BY_FILM = {}
@@ -820,19 +823,21 @@ def main():
 <div class="lab-status mono"></div></div>
 <div class="lab-side"><ol class="lab-list">{lab_items}</ol></div></div></section>
 """
+    journey_btn = f'<a class="btn y lg" href="https://www.youtube.com/watch?v={JOURNEY}" aria-label="The Journey of a Dot">▶ Watch the journey</a>' if JOURNEY else ""
     home_main = f"""<main id="main">
-<header class="hero2" data-spot><div class="wrap hero2-grid">
+<header class="hero2 hero-film"><div class="hf-media"><video data-hero muted loop playsinline preload="none" width="1280" height="720" aria-hidden="true" tabindex="-1" data-wide="{SITE}assets/promo/journey-wide.mp4?v={ver('promo/journey-wide.mp4')}" data-tall="{SITE}assets/promo/journey-tall.mp4?v={ver('promo/journey-tall.mp4')}"></video><button class="hf-pause" type="button" data-hero-toggle hidden></button></div><div class="wrap hero2-grid">
 <div class="hero2-text">
 <h1 class="site-h1"><b>Each Dot</b>: short explainer films on history, cities and data</h1>
 <p class="display">Each dot, <span class="chip">connected.</span></p>
 <p class="lead">{INTRO} One question per film, answered in maps, numbers and drawings, with every number sourced.</p>
-<div class="actions"><a class="btn y lg" href="{latest['url']}">▶ Watch the newest film</a><a class="btn lg" href="{SITE}films/" data-random>Surprise me</a></div>
+<div class="actions">{journey_btn}<a class="btn{'' if JOURNEY else ' y'} lg" href="{latest['url']}">▶ Watch the newest film</a></div>
 <ul class="pills">{'<li><b>' + short_num(CHAN['views']) + '</b> views on YouTube</li><li><b>' + short_num(CHAN['subs']) + '</b> subscribers</li>' if CHAN else ''}<li><b>{len(built)}</b> films</li><li><b>{SUB_LANGS}</b> languages</li></ul>
-</div>
-<div class="hero2-globe"><div class="globe-box"><canvas class="globe" data-src="{SITE}assets/globe.json" data-pins='{esc(json.dumps(gpins, ensure_ascii=False, separators=(",", ":")))}' aria-label="Globe with the {len(gpins["c"])} countries our films cover. Tap a country to see its films." role="img"></canvas><span class="globe-hint mono">Drag · tap a country</span></div>
-<a class="float-card" href="{latest['url']}"><img src="{latest['thumb_hq']}" alt="" width="160" height="90"><span><span class="kicker">{tag(latest['date'], "new")} {nice_date(latest['date'])} · {mmss(latest['secs'])}</span><b>{esc(latest['question'])}</b></span></a>
 </div></div></header>
 <div class="ticker" aria-label="Numbers from our films"><a class="ticker-all mono" href="{SITE}facts/">All facts →</a><div class="ticker-track">{ticker}{ticker.replace('<a ', '<a aria-hidden="true" tabindex="-1" ')}</div></div>
+<section class="block wrap globe-sec" id="globe"><div class="hero2-grid"><div class="hero2-text reveal"><div class="sec-head"><span class="kicker">Around the world</span><h2>Find a film on the globe</h2></div><p class="lead">Every yellow dot is a country in our films. Tap one to see its films.</p><div class="actions"><a class="btn lg" href="{SITE}films/" data-random>Surprise me</a></div></div>
+<div class="hero2-globe"><div class="globe-box"><canvas class="globe" data-src="{SITE}assets/globe.json" data-pins='{esc(json.dumps(gpins, ensure_ascii=False, separators=(",", ":")))}' aria-label="Globe with the {len(gpins["c"])} countries our films cover. Tap a country to see its films." role="img"></canvas><span class="globe-hint mono">Drag · tap a country</span></div>
+<a class="float-card" href="{latest['url']}"><img src="{latest['thumb_hq']}" alt="" width="160" height="90"><span><span class="kicker">{tag(latest['date'], "new")} {nice_date(latest['date'])} · {mmss(latest['secs'])}</span><b>{esc(latest['question'])}</b></span></a>
+</div></div></section>
 <section class="block wrap reveal"><div class="sec-head"><span class="kicker">01 · Latest</span><h2>Start with a question</h2><a href="{SITE}films/">All {len(built)} films →</a></div>
 <a class="feature" href="{newest[0]['url']}"><div class="thumb"><img src="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp" srcset="https://i.ytimg.com/vi_webp/{newest[0]['id']}/sddefault.webp 640w, https://i.ytimg.com/vi_webp/{newest[0]['id']}/maxresdefault.webp 1280w" sizes="(max-width:820px) 320px, 560px" alt="" width="1280" height="720"><span class="play"><i></i></span></div>
 <div class="feature-t"><div class="kicker">{tag(newest[0]['date'], "new")} {esc(newest[0]['genres'][0])} · {nice_date(newest[0]['date'])} · {mmss(newest[0]['secs'])}</div><h3>{esc(newest[0]['question'])}</h3><p>{esc(cut(newest[0]['answer'], 190))}</p><span class="btn y">▶ Watch the film</span></div></a>

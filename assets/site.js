@@ -323,3 +323,26 @@
   });
   refresh(); setInterval(refresh, 30000);
 })();
+
+/* Home: silent scenes from The Journey of a Dot behind the headline. They stop off screen, and stay off for data saver or reduced motion. */
+(function () {
+  var v = document.querySelector("[data-hero]"), b = document.querySelector("[data-hero-toggle]");
+  if (!v || !b) return;
+  var still = (navigator.connection && navigator.connection.saveData) || matchMedia("(prefers-reduced-motion:reduce)").matches, stopped = still, seen = true;
+  function icon() {
+    b.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="' + (stopped ? "M8 5v14l11-7z" : "M7 5h4v14H7zM13 5h4v14h-4z") + '"/></svg>';
+    b.setAttribute("aria-label", stopped ? edT("Play the background scenes", "পেছনের দৃশ্য চালান") : edT("Pause the background scenes", "পেছনের দৃশ্য থামান"));
+  }
+  function go() {
+    if (stopped || !seen) { v.pause(); return; }
+    if (!v.src) v.src = v.getAttribute(matchMedia("(max-width:640px)").matches ? "data-tall" : "data-wide");
+    var p = v.play();
+    if (p) p.catch(function () { stopped = true; icon(); });
+  }
+  v.muted = true;
+  v.addEventListener("playing", function () { v.classList.add("on"); });
+  b.addEventListener("click", function () { stopped = !stopped; icon(); go(); });
+  b.hidden = false; icon();
+  if ("IntersectionObserver" in window) new IntersectionObserver(function (e) { seen = e[e.length - 1].isIntersecting; go(); }).observe(v);
+  else go();
+})();

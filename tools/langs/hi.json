@@ -1760,5 +1760,12 @@
  "Microsoft Clarity": "Microsoft Clarity",
  "shows us how pages are used: where people click, how far they scroll, and replays of how a page was used. When you open a page, Microsoft receives this, along with the page address and details such as your browser, device, screen size and country. We use it only to make the site easier to use, not for advertising.": "से हमें पता चलता है कि पेज कैसे इस्तेमाल होते हैं: लोग कहाँ क्लिक करते हैं, कितने नीचे तक स्क्रॉल करते हैं, और किसी पेज के इस्तेमाल का रीप्ले। जब आप कोई पेज खोलते हैं, तो यह जानकारी Microsoft को मिलती है, साथ में पेज का पता और आपके ब्राउज़र, डिवाइस, स्क्रीन के आकार और देश जैसी जानकारी भी। हम इसका इस्तेमाल सिर्फ़ वेबसाइट का उपयोग और आसान बनाने के लिए करते हैं, विज्ञापन के लिए नहीं।",
  "We have switched off Clarity's cookies for everyone, and the email boxes are hidden from it. If your browser sends a \"Do Not Track\" or \"Global Privacy Control\" signal, Clarity does not load at all. How Microsoft handles this data:": "हमने Clarity की कुकी सबके लिए बंद कर रखी हैं, और ईमेल लिखने के बॉक्स उससे छिपे रहते हैं। अगर आपका ब्राउज़र \"Do Not Track\" या \"Global Privacy Control\" संकेत भेजता है, तो Clarity बिल्कुल लोड नहीं होता। Microsoft इस डेटा को कैसे सँभालता है, यह जानने के लिए पढ़ें:",
- "Microsoft Privacy Statement": "Microsoft का गोपनीयता वक्तव्य"
+ "Microsoft Privacy Statement": "Microsoft का गोपनीयता वक्तव्य",
+ "The Journey of a Dot": "एक बिंदु का सफ़र",
+ "▶ Watch the journey": "▶ यह सफ़र देखें",
+ "Around the world": "दुनिया भर में",
+ "Find a film on the globe": "ग्लोब पर फ़िल्म खोजें",
+ "Every yellow dot is a country in our films. Tap one to see its films.": "हर पीला बिंदु हमारी फ़िल्मों में शामिल एक देश है। उस देश की फ़िल्में देखने के लिए उस पर टैप करें।",
+ "Pause the background scenes": "पीछे के दृश्य रोकें",
+ "Play the background scenes": "पीछे के दृश्य चलाएँ"
 }
