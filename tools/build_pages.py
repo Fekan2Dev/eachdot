@@ -45,6 +45,10 @@ NEWSLETTER_ACTION = os.environ.get("EACHDOT_NEWSLETTER") or "https://app.kit.com
 # to the account's address, e.g. https://eachdot.goatcounter.com/count . EACHDOT_COUNTER overrides it for a preview.
 COUNTER = os.environ.get("EACHDOT_COUNTER") or "https://eachdot.goatcounter.com/count"
 COUNTER_ORIGIN = " " + COUNTER if COUNTER else ""
+# Heatmaps (Microsoft Clarity, cookies denied for everyone; assets/clarity.js). Off while this is empty.
+# If this is ever emptied, take the Heatmaps section out of privacy.html too. c.bing.com is left out of the CSP on purpose.
+CLARITY = os.environ.get("EACHDOT_CLARITY") or "101jj2t71nl"
+CLARITY_ORIGIN = " https://*.clarity.ms" if CLARITY else ""
 SEARCH_INDEX = "[]"
 GENRE_SLUGS = set()
 SHORTS_BY_FILM = {}
@@ -266,7 +270,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data: https://app.kit.com{COUNTER_ORIGIN}; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'{CLARITY_ORIGIN}; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com{CLARITY_ORIGIN}; font-src 'self'; connect-src 'self' blob: data: https://app.kit.com{COUNTER_ORIGIN}{CLARITY_ORIGIN}; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {lang}<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -346,7 +350,7 @@ def signup():
     return f"""<section class="wrap signup-wrap" aria-labelledby="su-h"><div class="signup">
 <div><span class="kicker">Free downloads</span><h2 id="su-h">Every carousel, plus the sources behind every film.</h2>
 <p>Enter your email to download all our carousels as PDFs. Then one email for each new film, with its sources and a fact we cut. No spam. Unsubscribe any time.</p></div>
-<form class="su-form" action="{esc(NEWSLETTER_ACTION)}" method="post">
+<form class="su-form" data-clarity-mask="true" action="{esc(NEWSLETTER_ACTION)}" method="post">
 <label class="vh" for="su-email">Email address</label>
 <div class="su-row"><input id="su-email" type="email" name="email_address" required autocomplete="email" placeholder="Your email address"><button class="btn y" type="submit">Get the downloads</button></div>
 <p class="fine">Your address is used only for these emails. <a href="{SITE}privacy.html#email">Privacy policy</a></p>
@@ -357,6 +361,8 @@ def signup():
 def footer(scripts="", en=None, lang="en"):
     prof = "".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES + [("WhatsApp Channel", WHATSAPP)])
     counter = f'<script src="{SITE}assets/count.js?v={ver("count.js")}" data-to="{esc(COUNTER)}" defer></script>\n' if COUNTER else ""
+    if CLARITY:
+        counter += f'<script src="{SITE}assets/clarity.js?v={ver("clarity.js")}" data-id="{esc(CLARITY)}" defer></script>\n'
     return signup() + f"""<footer class="site"><div class="wrap">
 <div><a class="brand" href="{SITE}"><img src="{SITE}assets/mark.svg" alt="" width="28" height="28"><span>Each Dot<b>.</b></span></a>
 <p>{INTRO}</p><p class="mono">Each dot, connected.</p></div>
@@ -1121,7 +1127,7 @@ def build_packs():
 <p class="fine">Free for personal and classroom use. Please credit Each Dot and link to eachdot.org when you share a slide.</p>
 </main>
 <dialog class="dl-sheet" id="dl-sheet" aria-labelledby="dl-h">
-<form class="dl-form" id="dl-form" action="{NEWSLETTER_ACTION}" method="post" novalidate>
+<form class="dl-form" data-clarity-mask="true" id="dl-form" action="{NEWSLETTER_ACTION}" method="post" novalidate>
 <button class="dl-x" type="button" id="dl-x" aria-label="Close">×</button>
 <div class="dl-step1"><img id="dl-cover" src="" alt="" width="96" height="120">
 <div><p class="kicker">Free PDF</p><h2 id="dl-h">Where should we send new ones?</h2>
