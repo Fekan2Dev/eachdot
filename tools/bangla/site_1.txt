@@ -299,3 +299,11 @@ The Journey of a Dot => একটি বিন্দুর যাত্রা
 Around the world => পৃথিবীজুড়ে
 Find a film on the globe => গ্লোব থেকে ফিল্ম খুঁজে নিন
 Every yellow dot is a country in our films. Tap one to see its films. => প্রতিটি হলুদ বিন্দু আমাদের ফিল্মের একটি দেশ। কোনো দেশে ক্লিক করলে সেই দেশ নিয়ে তৈরি ফিল্মগুলো দেখা যাবে।
+# --- The Journey of a Dot: film ---
+40,000 Years of Human History in 150 Seconds | The Journey of a Dot => 150 সেকেন্ডে মানব ইতিহাসের 40,000 বছর | একটি বিন্দুর যাত্রা
+A red dot was left on a cave wall in Spain at least 40,800 years ago. Follow it through human history to the first picture of a black hole. => স্পেনের এক গুহার দেয়ালে অন্তত 40,800 বছর আগে রেখে যাওয়া হয় একটি লাল বিন্দু। মানব ইতিহাসের পথ ধরে সেটিকে অনুসরণ করুন কৃষ্ণগহ্বরের প্রথম ছবি পর্যন্ত।
+Every journey starts with a dot => প্রতিটি যাত্রার শুরু একটি বিন্দু থেকে
+Coming soon => শিগগিরই আসছে
+Thu 31 Dec, 9:00 pm Dhaka time => বৃহস্পতিবার 31 ডিসেম্বর, রাত 9:00টা, ঢাকার সময়
+Salt, sugar and water are shown to treat cholera => লবণ, চিনি ও পানি দিয়ে কলেরার চিকিৎসা কার্যকর প্রমাণিত হয়
+# --- end ---

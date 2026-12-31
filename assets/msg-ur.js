@@ -42,5 +42,7 @@ window.ED_MSG = {
 "{n} films": "{n} فلمیں",
 "Tap a country": "کسی ملک پر ٹیپ کریں",
 "Drag to turn": "گھمانے کے لیے کھینچیں",
+"Pause the background scenes": "پس منظر کے مناظر روکیں",
+"Play the background scenes": "پس منظر کے مناظر چلائیں",
 "en-GB": "ur-PK-u-nu-latn"
 };

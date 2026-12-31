@@ -51,7 +51,7 @@ CLARITY = os.environ.get("EACHDOT_CLARITY") or "101jj2t71nl"
 CLARITY_ORIGIN = " https://*.clarity.ms" if CLARITY else ""
 # The Journey of a Dot, our promo film: its YouTube id, once public. The home page's main button plays it. Empty = no button.
 # The silent scenes behind the headline are assets/promo/journey-*.mp4, cut from the same film where no words are on screen.
-JOURNEY = os.environ.get("EACHDOT_JOURNEY") or ""
+JOURNEY = os.environ.get("EACHDOT_JOURNEY", "o1MLe0VkUic")
 SEARCH_INDEX = "[]"
 GENRE_SLUGS = set()
 SHORTS_BY_FILM = {}
@@ -179,7 +179,11 @@ def read_srt(path):
         if len(ln) < 3 or "-->" not in ln[1]:
             continue
         h, m, s = ln[1].split("-->")[0].strip().replace(",", ".").split(":")
-        cues.append((int(h) * 3600 + int(m) * 60 + float(s), " ".join(x.strip() for x in ln[2:])))
+        lines = [x.strip() for x in ln[2:]]
+        if cues and cues[-1][1] == lines[0] and lines[0].startswith("("):  # an on-screen caption that stays up for the next line is written once
+            lines = lines[1:]
+        if lines:
+            cues.append((int(h) * 3600 + int(m) * 60 + float(s), " ".join(lines)))
     return cues
 
 

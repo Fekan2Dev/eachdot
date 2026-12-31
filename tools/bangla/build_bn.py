@@ -42,6 +42,7 @@ def cell(c, plain=False):
     u = {"M km²": " মিলিয়ন বর্গকিমি", "M": " মিলিয়ন", "B": " বিলিয়ন", None: ""}[m[3]]
     return ((cb.N[m[1]] + " ") if m[1] else "") + m[2].replace("$", "\x02") + ("" if plain else u)
 def cues(slug):
+    if slug in TX and not (DOCS / F[slug]["srt"].replace(".en.srt", ".bn.srt")).exists(): return []  # the written Bangla is used anyway
     t = (DOCS / F[slug]["srt"].replace(".en.srt", ".bn.srt")).read_text(encoding="utf-8-sig").replace("\r", ""); r = []
     for b in re.split(r"\n\s*\n", t.strip()):
         L = b.split("\n"); k = next(i for i, l in enumerate(L) if "-->" in l); h, m, s = L[k][:8].split(":")
@@ -117,7 +118,7 @@ def film(slug):
         if m and parts[i][2].rstrip()[-1] not in "।?!.:”’": parts[i] = (*parts[i][:2], m[1]); parts[i+1] = (*parts[i+1][:2], m[2] + " " + parts[i+1][2])
     if slug in TX:  # written Bangla (tools/bangla/tx_bn.json) instead of the subtitle lines
         ch = [(s, n) for (s, _), n in zip(ch, TX[slug]["chapters"])]
-    race = sum(len(t) for *_, t in parts) < 900 or bool(e.get("table"))
+    race = (sum(len(t) for *_, t in parts) < 900 and not p.get("voiced")) or bool(e.get("table"))
     if slug in TX and not race: parts = [(s, n, x[1]) for (s, n), x in zip(ch, TX[slug]["parts"])]
     if race: tx, th = "".join(f"<p>{bn(l)}</p>" for l in ([x[1] for x in TX[slug]["parts"]] if slug in TX else story(slug))), "বিস্তারিত"
     else: tx, th = "".join(f'<h3 id="t{s}">{bn(n)}</h3><p>{bn(t)}</p>' for s, n, t in parts if t), "ফিল্মের সম্পূর্ণ লিখিত রূপ"

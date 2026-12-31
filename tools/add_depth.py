@@ -137,6 +137,12 @@ QA = {
  ["Why were elephants kept in Dhaka?", "Dhaka is where wild elephants were trained. An elephant could carry loads, pull heavy things and carry important people. In 1876 about 130 of them walked in from hills 200 miles away."],
  ["How many elephants lived in Dhaka?", "Up to 300, by the count Reginald Heber recorded on his visit in 1824."],
  ["Are there still elephants in Dhaka?", "The herds are long gone. What is left is the names on the map: Elephant Road, Hatirpool, Hatirjheel and Hatir Ghat."]],
+"journey-of-a-dot": [
+ ["How old is the red dot in El Castillo cave?", "The red dot in El Castillo cave in Spain is at least 40,800 years old. That is a minimum age, and nobody knows who left it there. A hand stencil in the same cave is at least 37,300 years old."],
+ ["Why does an hour have 60 minutes?", "Because Babylon counted in sixties, and we still divide the hour that way. Clocks that show minutes came much later."],
+ ["Was zero once written as a dot?", "Yes. The Bakhshali manuscript writes zero as a dot, and that dot grew into the zero we use today. The manuscript's date is disputed, so we don't call it the first zero."],
+ ["How did John Snow link cholera to a water pump?", "In London in 1854, Dr John Snow marked cholera deaths on a map, and they gathered around the Broad Street pump. He already suspected the water before he drew it."],
+ ["What is the pale blue dot?", "The pale blue dot is Earth, photographed by Voyager 1 on 14 February 1990. From that far away, the whole planet is one small dot."]],
 "biggest-cities-in-the-world-1950-2035": [
  ["What is the biggest city in the world in 2026?", "Tokyo, with 37.0 million people, by the UN's 2018 projection. Delhi is second with 35.5 million. The UN's 2025 revision counts from satellite maps instead and puts Jakarta first, with 41.9 million."],
  ["When will Delhi pass Tokyo?", "Around 2028, by the UN's 2018 projection. Delhi reaches 43.3 million in 2035, against 36.0 million in Tokyo."],
@@ -178,6 +184,7 @@ ABOUT = {
 "bangladesh-taka-banknote-design": E(("Bangladeshi taka","Bangladeshi_taka","Q194453"),("Bangladesh Bank","Bangladesh_Bank","Q806532")),
 "ahsan-manzil-history": E(("Ahsan Manzil","Ahsan_Manzil","Q402937"),("Khwaja Ahsanullah","Khwaja_Ahsanullah","Q6403418"),("Nawab of Dhaka","Nawab_of_Dhaka","Q6982777")),
 "dhaka-elephant-road-history": E(("Elephant Road, Dhaka","New_Elephant_road","Q16874962"),("Hatirjheel","Hatirjheel","Q15055383"),("Asian elephant","Asian_elephant","Q133006"),("Reginald Heber","Reginald_Heber","Q3271284")),
+"journey-of-a-dot": E(("Cave of El Castillo","Cave_of_El_Castillo","Q770666"),("Ljubljana Marshes Wheel","Ljubljana_Marshes_Wheel","Q6660938"),("Louis Braille","Louis_Braille","Q93182"),("1854 Broad Street cholera outbreak","1854_Broad_Street_cholera_outbreak","Q2035019"),("Pale Blue Dot","Pale_Blue_Dot","Q474472")),
 "biggest-cities-in-the-world-1950-2035": E(("List of largest cities","List_of_largest_cities","Q1496553"),("Tokyo","Tokyo","Q1490"),("Delhi","Delhi","Q1353"),("Jakarta","Jakarta","Q3630")),
 "biggest-clothing-exporters-1980-2024": E(("Clothing industry","Clothing_industry","Q11828862"),("Textile industry in Bangladesh","Textile_industry_in_Bangladesh","Q4855422"),("World Trade Organization","World_Trade_Organization","Q7825")),
 "biggest-empires-in-history": E(("List of largest empires","List_of_largest_empires","Q478024"),("British Empire","British_Empire","Q8680"),("Mongol Empire","Mongol_Empire","Q12557")),
