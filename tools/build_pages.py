@@ -12,7 +12,7 @@ A film gets a page only once YouTube shows it as public. Page text for each film
 Every film there needs "genres": all the subjects it covers, main one first. The Films page buttons, the tags on
 each film page and the search all come from that list. A genre gets a button once two films have it.
 """
-import datetime, hashlib, html, json, math, os, re, time, urllib.request
+import datetime, hashlib, html, json, math, os, re, subprocess, sys, time, urllib.request
 from urllib.parse import quote
 from pathlib import Path
 
@@ -34,7 +34,7 @@ CATEGORIES = [("History", ["Archaeology", "Empires", "Nations", "Craft & trade"]
               ("Nature", ["Forests & rivers", "Air & health"]), ("People & culture", ["Religion", "Languages"]), ("Design & money", ["Flags", "Money", "Trade"])]
 SERIES = {"bangladesh-explained": ("Bangladesh, explained", "A parliament with no dome, a flag circle off-centre, a cloth like mist, a monastery under a hill: the design stories behind one country."),
           "data-races": ("The Data Races", "Cities, empires, religions, languages, clothes and air: who led, who caught up, and when, year by year.")}
-LANGS = 9
+SUB_LANGS = 9
 WHATSAPP = "https://whatsapp.com/channel/0029VbEYF15BPzjWvTL9L82x"
 # Join links shown after a download.
 COMMUNITY = [("WhatsApp Channel", WHATSAPP), ("Facebook", "https://www.facebook.com/eachdot"), ("YouTube", "https://www.youtube.com/@eachdot?sub_confirmation=1")]
@@ -223,7 +223,43 @@ def globe_file(lat, lon):
     return f'<img src="{SITE}assets/globes/{name}" alt="" width="180" height="180" loading="lazy">'
 
 
+LANGS = {"bn": "বাংলা", "hi": "हिन्दी", "ur": "اردو"}  # the languages the whole site can be read in, besides English
+LANG_LABEL = {"en": "Change language", "bn": "ভাষা পরিবর্তন করুন", "hi": "भाषा बदलें", "ur": "زبان بدلیں"}
+HAS_FILM = {k: set() for k in LANGS}  # films whose page exists in that language; filled in main()
+TWINS = {}  # language -> address of this same page; head() sets it, nav() and footer() use it
+
+
+def twins_of(url):
+    """Every page has a twin under /bn/, /hi/ and /ur/, except a film whose text is not translated yet."""
+    p = url[len(SITE):]; first = p.split("/")[0]
+    if first in LANGS:
+        p = p[len(first) + 1:]
+    slug = p.split("/")[1] if p.startswith("films/") and p != "films/" else ""
+    return {k: f"{SITE}{k}/{p}" for k in LANGS if not slug or slug in HAS_FILM[k]}
+
+
+def film_langs():
+    """Fill HAS_FILM for Hindi and Urdu: a film counts when its question and short answer are translated."""
+    content = json.loads((WEB / "tools/content.json").read_text())
+    for k in LANGS:
+        f = WEB / f"tools/langs/{k}.json"
+        if f.exists():
+            said = json.loads(f.read_text())
+            HAS_FILM[k].update(s for s, c in content.items() if norm_en(c["question"]) in said and norm_en(c["answer"]) in said)
+
+
+def twin_attrs(tw):
+    return "".join(f' data-{k}="{u}"' for k, u in tw.items())
+
+
 def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""):
+    global TWINS
+    TWINS = twins_of(canonical)
+    own = canonical[len(SITE):].split("/")[0] in LANGS  # a page that is itself a translation
+    en_url = SITE + canonical[len(SITE):].split("/", 1)[1] if own else canonical
+    lang = f'<script src="{SITE}assets/lang.js?v={ver("lang.js")}"' + ("" if own else twin_attrs(TWINS)) + "></script>\n"
+    if TWINS:
+        extra = hreflang(en_url, TWINS) + extra
     img = image or SITE + "assets/og-home.png"
     FORM_ORIGIN = (" " + re.match(r"https://[^/]+", NEWSLETTER_ACTION).group(0)) if NEWSLETTER_ACTION.startswith("https://") else ""
     return f"""<!DOCTYPE html>
@@ -232,7 +268,7 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' blob: data: https://app.kit.com{COUNTER_ORIGIN}; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; object-src 'none'; base-uri 'self'; form-action 'self'{FORM_ORIGIN}; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{esc(title)}</title>
+{lang}<title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="canonical" href="{canonical}">
@@ -266,7 +302,28 @@ def head(title, desc, canonical, jsonld, image=None, og_type="website", extra=""
 """
 
 
-def nav(active=""):
+def hreflang(en, tw):
+    return "".join(f'<link rel="alternate" hreflang="{k}" href="{u}">\n' for k, u in [("en", en), *tw.items(), ("x-default", en)])
+
+
+def lang_links(en, tw, lang="en", cur=""):
+    """The same page in every language it exists in; the one on screen comes first and is not a link (or is left out)."""
+    rows = [("en", "English", en)] + [(k, LANGS[k], u) for k, u in tw.items()]
+    return "".join(f'<b aria-current="true" lang="{k}">{n}</b>' for k, n, u in rows if k == lang and cur) + "".join(f'<a href="{u}" lang="{k}" hreflang="{k}">{n}</a>' for k, n, u in rows if k != lang)
+
+
+def lang_menu(en=None, lang="en", tw=None):
+    """The language button in the top bar."""
+    rows = lang_links(en or SITE, tw if tw is not None else (TWINS or twins_of(SITE)), lang, "1")
+    return (f'<details class="lang-menu"><summary aria-label="{LANG_LABEL[lang]}"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.5 6 3.5 9s-.5 6-3.5 9c-3-3-3.5-6-3.5-9s.5-6 3.5-9z"/></svg>'
+            f'<span>{LANGS.get(lang, "EN")}</span><svg class="chev" viewBox="0 0 12 12" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><div class="lang-list">{rows}</div></details>')
+
+
+def norm_en(s):
+    return re.sub(r"\s+", " ", s.replace("\u00a0", " ")).strip()
+
+
+def nav(active="", other=None, lang="en"):
     def a(href, label, key):
         cur = ' aria-current="page"' if key == active else ""
         return f'<a href="{href}"{cur}>{label}</a>'
@@ -275,6 +332,7 @@ def nav(active=""):
 <div class="links">{a(SITE + "films/", "Films", "films")}{a(SITE + "facts/", "Facts", "facts")}{a(SITE + "carousels/", "Free PDFs", "carousels")}{a(SITE + "method/", "How we research", "method")}{a(SITE + "about/", "About", "about")}</div>
 <div class="spacer"></div>
 <button class="nav-search" type="button" data-search aria-label="Search films"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Search</span><kbd>/</kbd></button>
+{lang_menu(other, lang)}
 <a class="btn nav-cta" href="{SITE}films/" data-random>Random film</a>
 <a class="btn y" href="{SUBSCRIBE}">Subscribe</a>
 </div></nav>
@@ -296,7 +354,7 @@ def signup():
 """
 
 
-def footer(scripts=""):
+def footer(scripts="", en=None, lang="en"):
     prof = "".join(f'<a href="{u}" rel="me">{n}</a>' for n, u in PROFILES + [("WhatsApp Channel", WHATSAPP)])
     counter = f'<script src="{SITE}assets/count.js?v={ver("count.js")}" data-to="{esc(COUNTER)}" defer></script>\n' if COUNTER else ""
     return signup() + f"""<footer class="site"><div class="wrap">
@@ -305,7 +363,7 @@ def footer(scripts=""):
 <div><h4>Explore</h4><a href="{SITE}films/">All films</a>{"".join(f'<a href="{SITE}topics/{t["slug"]}/">{esc(t["name"])}</a>' for t in TOPICS)}<a href="{SITE}carousels/">Free carousels</a></div>
 <div><h4>Trust</h4><a href="{SITE}about/">About us</a><a href="{SITE}method/">How we research</a><a href="{SITE}about/#corrections">Corrections</a><a href="{SITE}press/">Press and teachers</a><a href="mailto:eachdotmedia@gmail.com">eachdotmedia@gmail.com</a></div>
 <div><h4>Follow</h4>{prof}</div>
-<div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a></div>
+<div class="legal"><span>© {datetime.date.today().year} Each Dot</span><a href="{SITE}privacy.html">Privacy policy</a><a href="{SITE}terms.html">Terms of service</a><span class="foot-lang">{lang_links(en or SITE, TWINS or twins_of(SITE), lang)}</span></div>
 </div></footer>
 <script type="application/json" id="ed-index">{SEARCH_INDEX}</script>
 {counter}<script src="{SITE}assets/site.js?v={ver('site.js')}" defer></script>{scripts}
@@ -492,6 +550,12 @@ def main():
             state[key] = {"h": h, "modified": TODAY}
         return state[key]["modified"]
 
+    # ----- Bangla pages (tools/bangla) -----
+    subprocess.run([sys.executable, "-I", str(WEB / "tools/bangla/build_bn.py")], check=True, env={**os.environ, "EACHDOT_SITE": SITE})
+    bn_state = json.loads((WEB / "tools/bangla/state.json").read_text())
+    HAS_FILM["bn"].update(k.split("/")[2] for k in bn_state if k.startswith("bn/films/"))
+    film_langs()
+
     # ----- film pages -----
     for b in built:
         url, fid = b["url"], b["id"]
@@ -579,6 +643,7 @@ def main():
         embed = esc(f'<iframe src="https://www.youtube-nocookie.com/embed/{fid}" title="{b["title"]}" width="560" height="315" style="border:0" allowfullscreen></iframe><p>Film: <a href="{url}">{b["question"]}</a> by Each Dot</p>')
         main_html = f"""<main id="main" class="narrow fp" data-film="{b['slug']}">
 <div class="crumb"><a href="{SITE}">Each Dot</a> / <a href="{SITE}films/">Films</a> / {f'<a href="{SITE}topics/{crumb_t["slug"]}/">{esc(crumb_t["name"])}</a>' if crumb_t else f'<a href="{SITE}films/#{slugify(b["genres"][0])}">{esc(b["genres"][0])}</a>'}</div>
+{f'<div class="langs">{lang_links(url, twins_of(url), "en", "1")}</div>' if twins_of(url) else ""}
 <h1>{esc(b['question'])}</h1>
 <p class="sub">&ldquo;{esc(b['title'])}&rdquo;</p>
 <p class="updated">{mmss(b['secs'])} · {esc(b['format'])} · Published <time datetime="{b['date'][:10]}">{nice_date(b['date'])}</time>{' · Updated <time datetime="' + modified + '">' + nice_date(modified) + '</time>' if modified != b['date'][:10] else ''}</p>
@@ -755,7 +820,7 @@ def main():
 <p class="display">Each dot, <span class="chip">connected.</span></p>
 <p class="lead">{INTRO} One question per film, answered in maps, numbers and drawings, with every number sourced.</p>
 <div class="actions"><a class="btn y lg" href="{latest['url']}">▶ Watch the newest film</a><a class="btn lg" href="{SITE}films/" data-random>Surprise me</a></div>
-<ul class="pills">{'<li><b>' + short_num(CHAN['views']) + '</b> views on YouTube</li><li><b>' + short_num(CHAN['subs']) + '</b> subscribers</li>' if CHAN else ''}<li><b>{len(built)}</b> films</li><li><b>{LANGS}</b> languages</li></ul>
+<ul class="pills">{'<li><b>' + short_num(CHAN['views']) + '</b> views on YouTube</li><li><b>' + short_num(CHAN['subs']) + '</b> subscribers</li>' if CHAN else ''}<li><b>{len(built)}</b> films</li><li><b>{SUB_LANGS}</b> languages</li></ul>
 </div>
 <div class="hero2-globe"><div class="globe-box"><canvas class="globe" data-src="{SITE}assets/globe.json" data-pins='{esc(json.dumps(gpins, ensure_ascii=False, separators=(",", ":")))}' aria-label="Globe with the {len(gpins["c"])} countries our films cover. Tap a country to see its films." role="img"></canvas><span class="globe-hint mono">Drag · tap a country</span></div>
 <a class="float-card" href="{latest['url']}"><img src="{latest['thumb_hq']}" alt="" width="160" height="90"><span><span class="kicker">{tag(latest['date'], "new")} {nice_date(latest['date'])} · {mmss(latest['secs'])}</span><b>{esc(latest['question'])}</b></span></a>
@@ -776,7 +841,7 @@ def main():
 <section class="block wrap"><div class="sec-head reveal"><span class="kicker">07 · Trust</span><h2>Why people trust a dot</h2></div>
 <div class="why">
 <div class="w reveal"><b>{n_src}</b><span>sources linked on our film pages. Every number is checked against a named source.</span><a href="{SITE}method/">How we research →</a></div>
-<div class="w reveal"><b>{LANGS}</b><span>subtitle languages, from Bangla and Hindi to Arabic, Spanish and Turkish.</span></div>
+<div class="w reveal"><b>{SUB_LANGS}</b><span>subtitle languages, from Bangla and Hindi to Arabic, Spanish and Turkish.</span></div>
 <div class="w reveal"><b>{len(built)}/{len(built)}</b><span>films with a short answer, key facts and a full transcript on this site.</span><a href="{SITE}films/">Browse films →</a></div>
 <div class="w reveal"><b>0</b><span>paywalls, ads or cookies. Spot a mistake? We fix it and date the change.</span><a href="{SITE}about/#corrections">Corrections →</a></div>
 </div></section>
@@ -822,7 +887,7 @@ def main():
 <div class="crumb"><a href="{SITE}">Each Dot</a> / Facts</div>
 <h1 style="font-size:clamp(34px,4.4vw,48px);font-weight:800;margin:14px 0 10px">{n_facts} facts from our films</h1>
 <p class="lead" style="margin:0 0 28px;max-width:720px">Every number here comes from a film and is checked against a named source on that film's page. Tap a fact to see the film behind it.</p>
-<div class="find"><input type="search" placeholder="Search facts: tiger, 1971, cotton…" aria-label="Search facts" data-find><span class="mono" data-find-count></span></div>
+<div class="find"><input type="search" placeholder="Search facts: elephant, 1971, muslin…" aria-label="Search facts" data-find><span class="mono" data-find-count></span></div>
 <div class="filters mono" role="group" aria-label="Filter facts by category">{fchips}</div>
 <ul class="facts-grid" data-grid>{fitems}</ul></main>
 """
@@ -851,6 +916,7 @@ def main():
 <video:thumbnail_loc>{b['thumb']}</video:thumbnail_loc><video:title>{esc(b['title'])}</video:title>
 <video:description>{esc(b['answer'])}</video:description><video:player_loc>https://www.youtube-nocookie.com/embed/{b['id']}</video:player_loc>
 <video:duration>{b['secs']}</video:duration><video:publication_date>{b['date']}</video:publication_date></video:video></url>""")
+    sm += [f"<url><loc>{SITE}{k}</loc><lastmod>{v['modified']}</lastmod></url>" for k, v in sorted(bn_state.items())]
     sm.append("</urlset>")
     (WEB / "sitemap.xml").write_text("\n".join(sm), encoding="utf-8")
 
@@ -874,6 +940,8 @@ def main():
         llms += [f"- [{b['question']}]({b['url']}index.md): {cut(b['answer'], 220)}" for b in newest if b.get("series") == key]
         llms.append("")
     llms += ["## Topics"] + [f"- [{t['name']}]({SITE}topics/{t['slug']}/): {t['desc']}" for t in TOPICS] + [""]
+    llms += ["## Bangla (বাংলা)", f"- [The whole site to read in Bangla]({SITE}bn/): short answers, key facts, questions and sources in Bangla (the films are in English with Bangla subtitles)"] + [f"- [{b['question']}, in Bangla]({SITE}bn/films/{b['slug']}/)" for b in newest if b["slug"] in HAS_FILM["bn"]] + [""]
+    llms += ["## Hindi and Urdu", f"- [The whole site to read in Hindi (हिन्दी)]({SITE}hi/)", f"- [The whole site to read in Urdu (اردو)]({SITE}ur/)", ""]
     llms += ["## About", f"- [Press and teachers]({SITE}press/): how to credit, embed and reuse our films and data", f"- [About Each Dot]({SITE}about/): who we are, what we are not, corrections policy and contact",
              f"- [How we research]({SITE}method/): how a film goes from question to sourced answer", "",
              "## Official profiles"] + [f"- {n}: {u}" for n, u in PROFILES] + [""]
@@ -936,7 +1004,7 @@ def topic_pages(built, st):
 <h2>About Each Dot, in one paragraph</h2>
 <p>{INTRO} It is an independent explainer channel founded in November 2026. Each short film answers one question about history, cities, architecture, geography or population with maps, numbers and drawings, and lists its sources. There are {len(built)} films so far.</p>
 <h2>Show a film</h2>
-<p>Every film page has a box called "Put this film on your site" with a code to copy. For a class, the page also has the full transcript, the key facts and the sources, and YouTube has subtitles in {LANGS} languages.</p>
+<p>Every film page has a box called "Put this film on your site" with a code to copy. For a class, the page also has the full transcript, the key facts and the sources, and YouTube has subtitles in {SUB_LANGS} languages.</p>
 <h2>Quote a fact</h2>
 <p>Every <a href="{SITE}facts/">fact on this site</a> links to its film, and each film page lists where the numbers come from. The "How to cite this film" box gives a ready line to copy. Please check the original source too when a number matters to your story.</p>
 <h2>Free data files</h2><ul>{csvs}</ul>
@@ -1106,6 +1174,12 @@ def build_packs():
         '<meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">', '<meta name="robots" content="noindex">')
     (WEB / "pack" / "thanks").mkdir(parents=True, exist_ok=True)
     (WEB / "pack" / "thanks" / "index.html").write_text(tp + nav() + thanks + footer().replace(signup(), ""), encoding="utf-8")
+    # ----- the rest of the site in Bangla: last, because it reads the finished English pages -----
+    if subprocess.run([sys.executable, "-I", str(WEB / "tools/bangla/site_bn.py")], env={**os.environ, "EACHDOT_SITE": SITE}).returncode:
+        print("BANGLA SITE FAILED: the English pages are fine, the Bangla ones are from the last good build")
+    for k in (x for x in LANGS if x != "bn"):
+        if subprocess.run([sys.executable, "-I", str(WEB / "tools/langs/site_lang.py"), k], env={**os.environ, "EACHDOT_SITE": SITE}).returncode:
+            print(f"{k.upper()} SITE FAILED: the other languages are fine, this one is from the last good build")
 
 
 if __name__ == "__main__":

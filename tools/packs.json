@@ -3,7 +3,7 @@
   "film": "bangladesh-taka-banknote-design",
   "title": "Source pack: The Hidden Design Secrets of Bangladesh's Money",
   "intro": "Everything behind our film on the taka: the facts we cut, what we could not confirm, and every source we used.",
-  "pdf": "From-a-map-to-a-tiger.pdf",
+  "pdf": "Bangladesh-Taka-Hidden-Design.pdf",
   "pdf_pages": 10,
   "cut": [
    {"head": "The ৳ sign was not made for Bangladesh.", "text": "It is Unicode character U+09F3, named \"BENGALI RUPEE SIGN\", and it was added to Unicode in 1993 for the Bengali script, not designed for the new country in 1972.", "src": "Unicode, Bengali code chart"},

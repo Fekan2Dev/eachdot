@@ -319,7 +319,7 @@
  },
  "sundarbans-largest-mangrove-forest": {
   "question": "Why does the Sundarbans mangrove forest matter so much?",
-  "answer": "The Sundarbans is the world's largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and its flooded mud stores up to four times more carbon than upland rainforests.",
+  "answer": "The Sundarbans is the world's largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and Indo-Pacific mangroves store up to four times more carbon per hectare than upland rainforests.",
   "facts": [
    {
     "value": "10,000 km²",
@@ -335,7 +335,7 @@
    },
    {
     "value": "4×",
-    "label": "Carbon per hectare against upland tropical forests, at most"
+    "label": "Carbon per hectare in Indo-Pacific mangroves against upland tropical forests, at most"
    }
   ],
   "sources": [
@@ -658,7 +658,7 @@
  },
  "bangladesh-flag-circle-off-centre": {
   "question": "Why is the circle on Bangladesh's flag off-centre?",
-  "answer": "The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft flag its centre sits at 4½ ft, nine-twentieths of the length, about 6 inches toward the pole. The law never says why. The usual answer is the wind: a flying flag folds at its loose end, so the shifted circle looks centred.",
+  "answer": "The red circle on Bangladesh's flag is set off-centre by a 1972 law: on a 10 ft flag its centre sits at 4½ ft, nine-twentieths of the length, 6 inches toward the pole. The law never says why. The usual answer is the wind: a flying flag folds at its loose end, so the shifted circle looks centred.",
   "facts": [
    {
     "value": "1972",
@@ -766,7 +766,7 @@
  },
  "bangladesh-taka-banknote-design": {
   "question": "What do the designs on Bangladesh's taka notes mean?",
-  "answer": "Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India. Mosques replaced the portrait in 1976, and a June 2025 series shows heritage sites with no portrait. A Royal Bengal tiger watermark hides in every new note.",
+  "answer": "Bangladesh's first one taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India. Mosques replaced the portrait in 1976, and a June 2025 series shows heritage sites with no portrait. A Royal Bengal tiger watermark hides in every new note.",
   "facts": [
    {
     "value": "4 Mar 1972",

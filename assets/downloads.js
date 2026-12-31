@@ -26,7 +26,7 @@
   function open(urls, title, cover) {
     pending = urls;
     if (joined()) {
-      if (urls.length === 1) { fetchFile(urls[0]); toast("Downloading " + title); return; }
+      if (urls.length === 1) { fetchFile(urls[0]); toast(edT("Downloading " + title, "ডাউনলোড হচ্ছে: " + title)); return; }
       $("dl-name").textContent = title; listFor(urls); show(2); sheet.showModal(); return;
     }
     $("dl-cover").src = cover || ""; $("dl-cover").hidden = !cover;

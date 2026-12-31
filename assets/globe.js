@@ -52,11 +52,11 @@
       ctx.globalAlpha = 1;
       if ((on || p.top) && q[2] > 0.35) lab.push([p, q, r, on]);
     });
-    ctx.font = "500 " + Math.max(11, W / 44) + "px 'IBM Plex Mono', monospace"; ctx.textBaseline = "middle";
+    ctx.font = "500 " + Math.max(11, W / 44) + "px 'IBM Plex Mono', 'Noto Sans Bengali', 'Kohinoor Bangla', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Noto Naskh Arabic', 'Geeza Pro', monospace"; ctx.textAlign = "left"; ctx.direction = "ltr"; ctx.textBaseline = "middle";
     var used = [];
     lab.sort(function (a, b) { return (b[3] - a[3]) || (b[0].f.length - a[0].f.length); });
     lab.forEach(function (a) {
-      var p = a[0], q = a[1], r = a[2], t = p.n + (p.f.length > 1 ? " · " + p.f.length : ""), tw = ctx.measureText(t).width, x = q[0] + r * 2.2, y = q[1];
+      var p = a[0], q = a[1], r = a[2], t = p.n + (p.f.length > 1 ? " · " + edNum(p.f.length) : ""), tw = ctx.measureText(t).width, x = q[0] + r * 2.2, y = q[1];
       if (x + tw > W - 4) x = q[0] - r * 2.2 - tw;
       var box = [x - 6, y - 11, x + tw + 6, y + 11];
       if (used.some(function (u) { return box[0] < u[2] && box[2] > u[0] && box[1] < u[3] && box[3] > u[1]; })) return;
@@ -93,7 +93,7 @@
     sel = k;
     if (k < 0) { card.hidden = true; if (reduce) draw(); return; }
     var p = pins[k], list = p.f.map(function (i) { return films[i]; });
-    card.innerHTML = '<button type="button" class="gx" aria-label="Close">×</button><b>' + esc(p.n) + '</b><span class="mono">' + list.length + (list.length === 1 ? " film" : " films") + "</span><ul>" +
+    card.innerHTML = '<button type="button" class="gx" aria-label="' + edT("Close", "বন্ধ করুন") + '">×</button><b>' + esc(p.n) + '</b><span class="mono">' + edT(list.length + (list.length === 1 ? " film" : " films"), edNum(list.length) + "টি ফিল্ম") + "</span><ul>" +
       list.map(function (x) { return '<li><a href="' + esc(x.u) + '">' + esc(x.q) + "</a></li>"; }).join("") + "</ul>";
     card.hidden = false; place(); if (reduce) draw();
   }

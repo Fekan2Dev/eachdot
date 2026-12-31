@@ -1,13 +1,13 @@
 # What do the designs on Bangladesh's taka notes mean?
 
-Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-30)
+Each Dot film: "The Hidden Design Secrets of Bangladesh's Money" (7:40, published 2026-12-19, updated 2026-12-31)
 Video: https://www.youtube.com/watch?v=ujnVVQRCIrY
 Page: https://eachdot.org/films/bangladesh-taka-banknote-design/
 Genres: Money, Design, History, Art, Architecture, Animals, Technology
 
 ## Short answer
 
-Bangladesh's first taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India. Mosques replaced the portrait in 1976, and a June 2025 series shows heritage sites with no portrait. A Royal Bengal tiger watermark hides in every new note.
+Bangladesh's first one taka note, issued on 4 March 1972, had no face, no watermark and no security thread, just a map, and was printed in India. Mosques replaced the portrait in 1976, and a June 2025 series shows heritage sites with no portrait. A Royal Bengal tiger watermark hides in every new note.
 
 ## Key facts
 

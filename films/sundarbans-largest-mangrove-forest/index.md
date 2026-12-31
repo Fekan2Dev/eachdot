@@ -1,20 +1,20 @@
 # Why does the Sundarbans mangrove forest matter so much?
 
-Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-30)
+Each Dot film: "The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest" (2:42, published 2026-12-10, updated 2026-12-31)
 Video: https://www.youtube.com/watch?v=GlmSFq8MGQA
 Page: https://eachdot.org/films/sundarbans-largest-mangrove-forest/
 Genres: Nature, Animals, Plants, Geography, Weather & disasters, Environment, Science
 
 ## Short answer
 
-The Sundarbans is the world's largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and its flooded mud stores up to four times more carbon than upland rainforests.
+The Sundarbans is the world's largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and Indo-Pacific mangroves store up to four times more carbon per hectare than upland rainforests.
 
 ## Key facts
 
 - **10,000 km²**: Area of the forest across India and Bangladesh
 - **125**: Adult Royal Bengal tigers in Bangladesh's 2024 census
 - **92%**: Most that mangroves slowed storm-surge flow in Cyclone Sidr, 2007
-- **4×**: Carbon per hectare against upland tropical forests, at most
+- **4×**: Carbon per hectare in Indo-Pacific mangroves against upland tropical forests, at most
 
 ## Quick answers
 

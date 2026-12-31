@@ -1,6 +1,24 @@
 /* Each Dot: small helpers. Every page works without this file. */
 (function () {
   document.documentElement.classList.add("js");
+  // On Bangla pages every line this file writes is Bangla too
+  var isBn = document.documentElement.lang === "bn";
+  window.edNum = function (x) { return isBn ? String(x).replace(/\d/g, function (d) { return "০১২৩৪৫৬৭৮৯"[d]; }) : String(x); };
+  // Hindi and Urdu: the lines come from msg-hi.js / msg-ur.js, keyed by the English one ("{n} found")
+  var lang = document.documentElement.lang || "en", MSG = window.ED_MSG, TPL = MSG ? Object.keys(MSG).filter(function (k) { return k.indexOf("{") >= 0; }).map(function (k) {
+    return { k: k, r: new RegExp("^" + k.replace(/[.*+?^$()|[\]\\]/g, "\\$&").replace(/\{n\}|\{total\}/g, "(\\d+)").replace(/\{\w+\}/g, "(.+)") + "$"), n: k.match(/\{\w+\}/g) };
+  }) : [];
+  window.edT = function (en, bn) {
+    if (isBn) return bn;
+    if (!MSG) return en;
+    if (!en) return bn.replace(/=bn/g, "=" + lang);  // subtitle language of the player
+    var s = en.trim(), pre = /^ /.test(en) ? " " : "", i, m;
+    if (MSG[s]) return pre + MSG[s];
+    for (i = 0; i < TPL.length; i++) if ((m = s.match(TPL[i].r))) return pre + TPL[i].n.reduce(function (o, x, j) { return o.replace(x, m[j + 1]); }, MSG[TPL[i].k]);
+    return en;
+  };
+  // ৭১ and 71 find the same thing
+  function plain(t) { return t.normalize("NFC").replace(/[০-৯]/g, function (d) { return "০১২৩৪৫৬৭৮৯".indexOf(d); }).replace(/\u00a0/g, " ").toLowerCase(); }
   var KEY = "eachdot-seen", seen = [];
   try { seen = JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) {}
   var film = document.querySelector("[data-film]");
@@ -13,13 +31,13 @@
     var dots = box.querySelectorAll("a[data-slug]"), n = 0;
     dots.forEach(function (a) { if (seen.indexOf(a.getAttribute("data-slug")) >= 0) { a.classList.add("seen"); n++; } });
     var c = box.querySelector("[data-count]");
-    if (c && n) c.textContent = n + " of " + dots.length + " seen";
+    if (c && n) c.textContent = edT(n + " of " + dots.length + " seen", edNum(dots.length) + "টির মধ্যে " + edNum(n) + "টি দেখা হয়েছে");
   });
   // random film
   document.querySelectorAll("[data-random]").forEach(function (a) {
     a.addEventListener("click", function (e) {
-      fetch(a.getAttribute("href").replace(/films\/?$/, "") + "sitemap.xml").then(function (r) { return r.text(); }).then(function (t) {
-        var urls = (t.match(/<loc>[^<]+\/films\/[^<]+<\/loc>/g) || []).map(function (x) { return x.slice(5, -6); });
+      fetch(a.getAttribute("href").replace(/(bn\/)?films\/?$/, "") + "sitemap.xml").then(function (r) { return r.text(); }).then(function (t) {
+        var urls = (t.match(/<loc>[^<]+\/films\/[^<]+<\/loc>/g) || []).map(function (x) { return x.slice(5, -6); }).filter(function (x) { return ((x.match(/\/(bn|hi|ur)\/films\//) || [])[1] || "en") === lang; });
         if (urls.length) location.href = urls[Math.floor(Math.random() * urls.length)];
       });
       e.preventDefault();
@@ -42,16 +60,16 @@
     var wide = false, more = document.querySelector("[data-more]");
     if (more) more.addEventListener("click", function () {
       wide = !wide; more.setAttribute("aria-expanded", String(wide));
-      more.textContent = wide ? "Fewer genres" : "+ " + more.getAttribute("data-more") + " more genres"; apply(cur);
+      more.textContent = wide ? edT("Fewer genres", "কম বিষয় দেখান") : edT("+ " + more.getAttribute("data-more") + " more genres", "+ আরও " + edNum(more.getAttribute("data-more")) + "টি বিষয়"); apply(cur);
     });
     var cur = "all", findIn = document.querySelector("[data-find]"), findN = document.querySelector("[data-find-count]");
     function run() {
-      var q = findIn ? findIn.value.trim().toLowerCase() : "", n = 0;
+      var q = findIn ? plain(findIn.value.trim()) : "", n = 0;
       grid.querySelectorAll("[data-topics]").forEach(function (c) {
-        var ok = (cur === "all" || (" " + c.getAttribute("data-topics") + " ").indexOf(" " + cur + " ") >= 0) && (!q || (c.textContent + " " + c.getAttribute("data-topics").replace(/-/g, " ")).toLowerCase().indexOf(q) >= 0);
+        var ok = (cur === "all" || (" " + c.getAttribute("data-topics") + " ").indexOf(" " + cur + " ") >= 0) && (!q || plain(c.textContent + " " + c.getAttribute("data-topics").replace(/-/g, " ")).indexOf(q) >= 0);
         c.hidden = !ok; if (ok) n++;
       });
-      if (findN) findN.textContent = q || cur !== "all" ? n + " found" : "";
+      if (findN) findN.textContent = q || cur !== "all" ? edT(n + " found", edNum(n) + "টি ফিল্ম পাওয়া গেছে") : "";
     }
     if (findIn) findIn.addEventListener("input", run);
     btns.forEach(function (b) {
@@ -71,7 +89,7 @@
     function player(auto) {
       if (!v.classList.contains("lite")) return;
       var f = document.createElement("iframe");
-      f.src = "https://www.youtube-nocookie.com/embed/" + id + "?rel=0&playsinline=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin) + (auto ? "&autoplay=1" : "") + (t ? "&start=" + t : "");
+      f.src = "https://www.youtube-nocookie.com/embed/" + id + "?rel=0&playsinline=1&enablejsapi=1&origin=" + encodeURIComponent(location.origin) + (auto ? "&autoplay=1" : "") + (t ? "&start=" + t : "") + (v.getAttribute("data-params") || "");
       f.title = v.getAttribute("data-title"); f.width = 1280; f.height = 720;
       f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"; f.allowFullscreen = true;
       f.addEventListener("load", function () { f.contentWindow.postMessage('{"event":"listening","id":1,"channel":"widget"}', "https://www.youtube-nocookie.com"); });
@@ -97,7 +115,7 @@
     b.addEventListener("click", function () {
       var t = document.getElementById(b.getAttribute("data-copy")).textContent;
       (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () {
-        b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1800);
+        b.textContent = edT("Copied", "কপি হয়েছে"); setTimeout(function () { b.textContent = edT("Copy", "কপি করুন"); }, 1800);
       }, function () {});
     });
   });
@@ -107,7 +125,7 @@
       var u = b.getAttribute("data-share");
       if (navigator.share && matchMedia("(pointer:coarse)").matches) { navigator.share({ url: u, title: document.title }).catch(function () {}); return; }
       (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(function () {
-        b.textContent = "Link copied"; setTimeout(function () { b.textContent = "Copy link"; }, 1800);
+        b.textContent = edT("Link copied", "লিংক কপি হয়েছে"); setTimeout(function () { b.textContent = edT("Copy link", "লিংক কপি করুন"); }, 1800);
       }, function () {});
     });
   });
@@ -129,16 +147,16 @@
   // search dialog (press / or the Search button)
   var idx = [];
   try { idx = JSON.parse((document.getElementById("ed-index") || {}).textContent || "[]"); } catch (e) {}
-  var sd = document.createElement("div"); sd.className = "sd"; sd.setAttribute("role", "dialog"); sd.setAttribute("aria-label", "Search films");
-  sd.innerHTML = '<div class="sd-box"><input type="search" placeholder="Search films: flag, empires, Dhaka…" aria-label="Search films"><ul class="sd-list"></ul></div>';
+  var sd = document.createElement("div"); sd.className = "sd"; sd.setAttribute("role", "dialog"); sd.setAttribute("aria-label", edT("Search films", "ফিল্ম খুঁজুন"));
+  sd.innerHTML = '<div class="sd-box"><input type="search" placeholder="' + edT("Search films: flag, empires, Dhaka…", "ফিল্ম খুঁজুন: পতাকা, সাম্রাজ্য, ঢাকা…") + '" aria-label="' + edT("Search films", "ফিল্ম খুঁজুন") + '"><ul class="sd-list"></ul></div>';
   document.body.appendChild(sd);
   var si = sd.querySelector("input"), sl = sd.querySelector(".sd-list"), sel = 0;
   function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function draw() {
-    var q = si.value.trim().toLowerCase();
-    var r = idx.filter(function (x) { return !q || (x.q + " " + x.k + " " + x.t + " " + x.f).toLowerCase().indexOf(q) >= 0; }).slice().reverse();
+    var q = plain(si.value.trim());
+    var r = idx.filter(function (x) { return !q || plain(x.q + " " + x.k + " " + x.t + " " + x.f).indexOf(q) >= 0; }).slice().reverse();
     sel = Math.min(sel, Math.max(0, r.length - 1));
-    sl.innerHTML = r.length ? r.map(function (x, i) { return '<li><a href="' + esc(x.u) + '"' + (i === sel ? ' class="on"' : "") + '><span class="mono">#' + (x.n < 10 ? "0" : "") + x.n + "</span>" + esc(x.q) + "<small>" + esc(x.t) + "</small></a></li>"; }).join("") : '<li class="sd-empty">No film yet. Tell us what to explain next on YouTube.</li>';
+    sl.innerHTML = r.length ? r.map(function (x, i) { return '<li><a href="' + esc(x.u) + '"' + (i === sel ? ' class="on"' : "") + '><span class="mono">#' + edNum((x.n < 10 ? "0" : "") + x.n) + "</span>" + esc(x.q) + "<small>" + esc(x.t) + "</small></a></li>"; }).join("") : '<li class="sd-empty">' + edT("No film yet. Tell us what to explain next on YouTube.", "এ বিষয়ে এখনো কোনো ফিল্ম নেই। কোন বিষয়ে ফিল্ম দেখতে চান, YouTube-এ আমাদের জানান।") + "</li>";
   }
   function open() { sd.classList.add("open"); si.value = ""; sel = 0; draw(); setTimeout(function () { si.focus(); }, 10); }
   function close() { sd.classList.remove("open"); }
@@ -154,12 +172,18 @@
     else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + links.length) % Math.max(1, links.length); draw(); }
     else if (e.key === "Enter" && links[sel]) location.href = links[sel].href;
   });
+  // Language menu: closes on a press outside or Escape
+  var lm = document.querySelector(".lang-menu");
+  if (lm) {
+    document.addEventListener("click", function (e) { if (lm.open && !lm.contains(e.target)) lm.open = false; });
+    addEventListener("keydown", function (e) { if (e.key === "Escape" && lm.open) { lm.open = false; lm.querySelector("summary").focus(); } });
+  }
   // Shorts arrows
   var sh = document.querySelector("[data-shorts]");
   if (sh) {
-    var arrs = document.querySelectorAll("[data-scroll]");
-    function upd() { arrs.forEach(function (b) { var d = +b.getAttribute("data-scroll"); b.disabled = d < 0 ? sh.scrollLeft < 4 : sh.scrollLeft + sh.clientWidth > sh.scrollWidth - 4; }); }
-    arrs.forEach(function (b) { b.addEventListener("click", function () { sh.scrollBy({ left: +b.getAttribute("data-scroll") * sh.clientWidth * 0.84, behavior: "smooth" }); }); });
+    var arrs = document.querySelectorAll("[data-scroll]"), way = document.documentElement.dir === "rtl" ? -1 : 1;
+    function upd() { arrs.forEach(function (b) { var d = +b.getAttribute("data-scroll"); var at = sh.scrollLeft * way; b.disabled = d < 0 ? at < 4 : at + sh.clientWidth > sh.scrollWidth - 4; }); }
+    arrs.forEach(function (b) { b.addEventListener("click", function () { sh.scrollBy({ left: way * b.getAttribute("data-scroll") * sh.clientWidth * 0.84, behavior: "smooth" }); }); });
     sh.addEventListener("scroll", upd, { passive: true }); addEventListener("resize", upd); upd();
   }
   // 3D lab: a still picture first; the viewer and three.js (about 1.3 MB) load only when someone taps
@@ -187,11 +211,11 @@
     var go = lab.querySelector("[data-lab-go]"), loading = false;
     function load() {
       if (viewer || loading || !gl) return; loading = true;
-      lab.classList.add("starting"); status.textContent = "Loading 3D…";
+      lab.classList.add("starting"); status.textContent = edT("Loading 3D…", "থ্রিডি মডেল লোড হচ্ছে…");
       import(stage.getAttribute("data-viewer")).then(function (m) { viewer = m.mount(stage); lab.classList.add("ready"); pick(sel.item); },
-        function () { loading = false; lab.classList.remove("starting"); status.textContent = "The 3D viewer could not load."; });
+        function () { loading = false; lab.classList.remove("starting"); status.textContent = edT("The 3D viewer could not load.", "থ্রিডি মডেলটি লোড করা যায়নি।"); });
     }
-    if (!gl) { if (go) go.hidden = true; status.textContent = "3D needs a browser with WebGL."; }
+    if (!gl) { if (go) go.hidden = true; status.textContent = edT("3D needs a browser with WebGL.", "থ্রিডি মডেল দেখতে WebGL-সমর্থিত ব্রাউজার প্রয়োজন।"); }
     if (go) go.addEventListener("click", load);
     items.forEach(function (b) { b.addEventListener("click", load); });
     seg.addEventListener("click", load);
@@ -207,7 +231,7 @@
   }
   function frame(id, t, title) {
     var f = document.createElement("iframe");
-    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&playsinline=1" + (t ? "&start=" + t : "");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0&playsinline=1" + (t ? "&start=" + t : "") + edT("", "&hl=bn&cc_lang_pref=bn&cc_load_policy=1");
     if (window.edCount) window.edCount("play-" + id);
     f.title = title || "Each Dot film"; f.allow = "accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen"; f.allowFullscreen = true;
     return f;
@@ -216,7 +240,7 @@
   function overlay(v, title) {
     if (!modal) {
       modal = document.createElement("dialog"); modal.className = "yt-modal";
-      modal.innerHTML = '<button class="yt-x" type="button" aria-label="Close video">×</button><div class="yt-box"></div>';
+      modal.innerHTML = '<button class="yt-x" type="button" aria-label="' + edT("Close video", "ভিডিও বন্ধ করুন") + '">×</button><div class="yt-box"></div>';
       document.body.appendChild(modal);
       modal.querySelector(".yt-x").addEventListener("click", function () { modal.close(); });
       modal.addEventListener("click", function (e) { if (e.target === modal) modal.close(); });
@@ -248,7 +272,7 @@
   function run() {
     tags.forEach(function (t) {
       var age = (Date.now() - Date.parse(t.getAttribute("data-at"))) / 864e5, soon = t.hasAttribute("data-held") || age < 0.0007;
-      t.textContent = soon ? "Coming soon" : age < 2 ? "Out now" : "New";
+      t.textContent = soon ? edT("Coming soon", "শিগগিরই আসছে") : age < 2 ? edT("Out now", "এখন দেখুন") : edT("New", "নতুন");
       t.hidden = !soon && age >= 7;
     });
   }
@@ -263,18 +287,18 @@
   function out(c) { return !c.hasAttribute("data-held") && Date.now() >= Date.parse(c.getAttribute("data-at")) + 60000; }
   function refresh() {
     cards.forEach(function (c) {
-      if (out(c)) c.querySelector("[data-when]").textContent = "Tap to watch";
+      if (out(c)) c.querySelector("[data-when]").textContent = edT("Tap to watch", "দেখতে ক্লিক করুন");
     });
   }
   function left(ms) {
     var m = Math.max(1, Math.round(ms / 60000)), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60);
-    function n(x, w) { return x + " " + w + (x === 1 ? "" : "s"); }
+    function n(x, w) { return edT(x + " " + w + (x === 1 ? "" : "s"), edNum(x) + " " + { day: "দিন", hour: "ঘণ্টা", minute: "মিনিট" }[w]); }
     return d ? n(d, "day") + (h ? " " + n(h, "hour") : "") : h ? n(h, "hour") + (m % 60 ? " " + n(m % 60, "minute") : "") : n(m, "minute");
   }
   function open(c) {
     if (!dlg) {
       dlg = document.createElement("dialog"); dlg.className = "soon-dlg"; dlg.setAttribute("aria-labelledby", "soon-h");
-      dlg.innerHTML = '<img alt=""><div class="in"><h3 id="soon-h"></h3><p class="big"></p><p class="loc"></p><p class="blurb"></p><div class="actions"><a class="btn y" data-external target="_blank" rel="noopener" href="https://www.youtube.com/@EachDot?sub_confirmation=1">Subscribe on YouTube</a><button class="btn" type="button">Close</button></div></div>';
+      dlg.innerHTML = '<img alt=""><div class="in"><h3 id="soon-h"></h3><p class="big"></p><p class="loc"></p><p class="blurb"></p><div class="actions"><a class="btn y" data-external target="_blank" rel="noopener" href="https://www.youtube.com/@EachDot?sub_confirmation=1">' + edT("Subscribe on YouTube", "YouTube-এ সাবস্ক্রাইব করুন") + '</a><button class="btn" type="button">' + edT("Close", "বন্ধ করুন") + '</button></div></div>';
       document.body.appendChild(dlg);
       dlg.querySelector("button").addEventListener("click", function () { dlg.close(); });
       dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
@@ -283,10 +307,10 @@
     dlg.className = "soon-dlg" + (c.classList.contains("tall") ? " tall" : "");
     dlg.querySelector("img").src = c.querySelector("img").src;
     dlg.querySelector("h3").textContent = c.getAttribute("data-title");
-    dlg.querySelector(".big").textContent = c.hasAttribute("data-held") ? "Coming very soon" : "Comes out in " + left(at - Date.now());
-    var local = at.toLocaleString("en-GB", { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit", hour12: true });
+    dlg.querySelector(".big").textContent = c.hasAttribute("data-held") ? edT("Coming very soon", "খুব শিগগিরই আসছে") : edT("Comes out in " + left(at - Date.now()), left(at - Date.now()) + " পর প্রকাশিত হবে");
+    var local = at.toLocaleString(edT("en-GB", "bn-BD"), { weekday: "long", day: "numeric", month: "long", hour: "numeric", minute: "2-digit", hour12: true });
     dlg.querySelector(".loc").hidden = c.hasAttribute("data-held");
-    dlg.querySelector(".loc").textContent = local + (at.getTimezoneOffset() === -360 ? "" : " your time");
+    dlg.querySelector(".loc").textContent = local + (at.getTimezoneOffset() === -360 ? "" : edT(" your time", " (আপনার সময়)"));
     dlg.querySelector(".blurb").textContent = c.getAttribute("data-blurb");
     dlg.showModal();
   }
