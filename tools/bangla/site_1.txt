@@ -298,4 +298,4 @@ The Journey of a Dot => একটি বিন্দুর যাত্রা
 ▶ Watch the journey => ▶ যাত্রাটি দেখুন
 Around the world => পৃথিবীজুড়ে
 Find a film on the globe => গ্লোব থেকে ফিল্ম খুঁজে নিন
-Every yellow dot is a country in our films. Tap one to see its films. => প্রতিটি হলুদ বিন্দু আমাদের ফিল্মে থাকা একটি দেশ। কোনো দেশে ক্লিক করলে সেই দেশের ফিল্মগুলো দেখা যাবে।
+Every yellow dot is a country in our films. Tap one to see its films. => প্রতিটি হলুদ বিন্দু আমাদের ফিল্মের একটি দেশ। কোনো দেশে ক্লিক করলে সেই দেশ নিয়ে তৈরি ফিল্মগুলো দেখা যাবে।
