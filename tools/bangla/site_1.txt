@@ -304,6 +304,7 @@ Every yellow dot is a country in our films. Tap one to see its films. => প্�
 A red dot was left on a cave wall in Spain at least 40,800 years ago. Follow it through human history to the first picture of a black hole. => স্পেনের এক গুহার দেয়ালে অন্তত 40,800 বছর আগে রেখে যাওয়া হয় একটি লাল বিন্দু। মানব ইতিহাসের পথ ধরে সেটিকে অনুসরণ করুন কৃষ্ণগহ্বরের প্রথম ছবি পর্যন্ত।
 Every journey starts with a dot => প্রতিটি যাত্রার শুরু একটি বিন্দু থেকে
 Coming soon => শিগগিরই আসছে
+Out now => প্রকাশিত হয়েছে
 Thu 31 Dec, 9:00 pm Dhaka time => বৃহস্পতিবার 31 ডিসেম্বর, রাত 9:00টা, ঢাকার সময়
 Salt, sugar and water are shown to treat cholera => লবণ, চিনি ও পানি দিয়ে কলেরার চিকিৎসা কার্যকর প্রমাণিত হয়
 # --- end ---

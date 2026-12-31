@@ -49,6 +49,7 @@ Full text of every film page in one file: https://eachdot.org/llms-full.txt
 
 ## Bangla (বাংলা)
 - [The whole site to read in Bangla](https://eachdot.org/bn/): short answers, key facts, questions and sources (the films are in English with Bangla subtitles)
+- [একটি বিন্দুর যাত্রা: ৪০,০০০ বছরের মানব ইতিহাস কীভাবে যুক্ত?](https://eachdot.org/bn/films/journey-of-a-dot/): How does one dot connect 40,000 years of human history?
 - [ঢাকার এলিফ্যান্ট রোডের নামকরণ কীভাবে হলো?](https://eachdot.org/bn/films/dhaka-elephant-road-history/): Why does Dhaka have an Elephant Road?
 - [আহসান মঞ্জিলের ইতিহাস কী?](https://eachdot.org/bn/films/ahsan-manzil-history/): What is the history of Ahsan Manzil in Dhaka?
 - [বাংলাদেশের টাকার নোটের নকশার অর্থ কী?](https://eachdot.org/bn/films/bangladesh-taka-banknote-design/): What do the designs on Bangladesh's taka notes mean?
@@ -69,6 +70,7 @@ Full text of every film page in one file: https://eachdot.org/llms-full.txt
 
 ## Hindi (हिन्दी)
 - [The whole site to read in Hindi](https://eachdot.org/hi/): short answers, key facts, questions and sources (the films are in English with Hindi subtitles)
+- [एक बिंदु मानव इतिहास के 40,000 सालों को कैसे जोड़ता है?](https://eachdot.org/hi/films/journey-of-a-dot/): How does one dot connect 40,000 years of human history?
 - [ढाका में एलिफ़ेंट रोड क्यों है?](https://eachdot.org/hi/films/dhaka-elephant-road-history/): Why does Dhaka have an Elephant Road?
 - [ढाका की अहसान मंज़िल का इतिहास क्या है?](https://eachdot.org/hi/films/ahsan-manzil-history/): What is the history of Ahsan Manzil in Dhaka?
 - [बांग्लादेश के टका नोटों के डिज़ाइन का क्या मतलब है?](https://eachdot.org/hi/films/bangladesh-taka-banknote-design/): What do the designs on Bangladesh's taka notes mean?
@@ -89,6 +91,7 @@ Full text of every film page in one file: https://eachdot.org/llms-full.txt
 
 ## Urdu (اردو)
 - [The whole site to read in Urdu](https://eachdot.org/ur/): short answers, key facts, questions and sources (the films are in English with Urdu subtitles)
+- [ایک نقطہ انسانی تاریخ کے 40,000 سالوں کو کیسے جوڑتا ہے؟](https://eachdot.org/ur/films/journey-of-a-dot/): How does one dot connect 40,000 years of human history?
 - [ڈھاکہ میں ایلیفنٹ روڈ کیوں ہے؟](https://eachdot.org/ur/films/dhaka-elephant-road-history/): Why does Dhaka have an Elephant Road?
 - [ڈھاکہ کی احسن منزل کی تاریخ کیا ہے؟](https://eachdot.org/ur/films/ahsan-manzil-history/): What is the history of Ahsan Manzil in Dhaka?
 - [بنگلہ دیشی ٹکا کے نوٹوں کے ڈیزائن کا کیا مطلب ہے؟](https://eachdot.org/ur/films/bangladesh-taka-banknote-design/): What do the designs on Bangladesh's taka notes mean?

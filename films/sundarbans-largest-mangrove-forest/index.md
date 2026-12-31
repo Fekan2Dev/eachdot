@@ -54,15 +54,15 @@ This flooded forest in Bangladesh breathes upside down and stops storms concrete
 
 ### Himalayan mud built it
 
-It begins in the Himalayas, where rivers dump roughly 1 billion tonnes of sediment into the Bay of Bengal every year. That mud built the world's largest mangrove forest, 10,000 square kilometers across India and Bangladesh, which holds 60%. Twice daily, tides rise 3 to 6 meters,
+It begins in the Himalayas, where rivers dump roughly 1 billion tonnes of sediment into the Bay of Bengal every year. That mud built the world's largest mangrove forest, 10,000 square kilometers across India and Bangladesh, which holds 60%.
 
 ### Tides and breathing roots
 
-flooding the soil and stripping away oxygen. So Sundari trees push spiky snorkel roots called pneumatophores straight upward to breathe. Above the waterline,
+Twice daily, tides rise 3 to 6 meters, flooding the soil and stripping away oxygen. So Sundari trees push spiky snorkel roots called pneumatophores straight upward to breathe.
 
 ### Swimming tigers: the 2024 census
 
-Bangladesh's 2024 census counted 125 adult Royal Bengal tigers, forced to survive by swimming 5 to 10 kilometers across tidal channels.
+Above the waterline, Bangladesh's 2024 census counted 125 adult Royal Bengal tigers, forced to survive by swimming 5 to 10 kilometers across tidal channels.
 
 ### Honey collectors and backwards masks
 
@@ -78,11 +78,11 @@ During 2007's Cyclone Sidr, 100 meters of forest cut wave height 13 to 66%, slow
 
 ### Blue carbon: the Amazon secret
 
-And beneath those roots lies the Amazon secret. In upland rainforests, fallen leaves rot in open air. Here, flooded oxygen-starved mud halts decay, locking blue carbon underground for centuries. Per hectare, Indo-Pacific mangroves store over 1,000 tonnes, up to four times more total carbon than upland tropical forests like the Amazon, while Sundari zones here hold up to 360 tonnes. To stop deadly cyclones,
+And beneath those roots lies the Amazon secret. In upland rainforests, fallen leaves rot in open air. Here, flooded oxygen-starved mud halts decay, locking blue carbon underground for centuries. Per hectare, Indo-Pacific mangroves store over 1,000 tonnes, up to four times more total carbon than upland tropical forests like the Amazon, while Sundari zones here hold up to 360 tonnes.
 
 ### Concrete seawalls or living mangroves?
 
-should coasts bet on concrete seawalls or living mangrove forests? Follow Each Dot for the next hidden blueprint on the map.
+To stop deadly cyclones, should coasts bet on concrete seawalls or living mangrove forests? Follow Each Dot for the next hidden blueprint on the map.
 
 ## Sources
 

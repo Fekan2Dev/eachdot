@@ -77,7 +77,7 @@ In 1973 came the coins. The five poisha is square, with a plough inside a cogwhe
 
 ### Why mosques are on taka notes
 
-In April 1975, every 100 taka note was cancelled overnight. When the notes returned in 1976, the portrait had gone, and the Star Mosque of Dhaka took its place, on five notes at once. Then each note got a mosque of its own. Kusumba on the 5, Atiya on the 10, Choto Sona on the 20, and Shat Gombuj on the 50. Careful with that last one. It has seven domes. The famous Sixty Dome Mosque of Bagerhat reached the notes later. Even catalogues mix them up. On the backs, the country's work: men washing jute, a tea garden, a dam.
+In April 1975, every 100 taka note was cancelled overnight. When the notes returned in 1976, the portrait had gone, and the Star Mosque of Dhaka took its place, on five notes at once. Then each note got a mosque of its own. Kusumba on the 5, Atiya on the 10, Choto Sona on the 20, and Sat Gambuj on the 50. Careful with that last one. It has seven domes. The famous Sixty Dome Mosque of Bagerhat reached the notes later. Even catalogues mix them up. On the backs, the country's work: men washing jute, a tea garden, a dam.
 
 ### The 1 taka deer and 2 taka doyel notes
 

@@ -1,6 +1,6 @@
 # What was hidden inside the hill at Paharpur, Bangladesh?
 
-Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-30)
+Each Dot film: "This Wasn't Just a Hill, It Was a Lost World | Ancient History" (2:59, published 2026-12-08, updated 2026-12-31)
 Video: https://www.youtube.com/watch?v=VcLXOfdzdKc
 Page: https://eachdot.org/films/paharpur-somapura-mahavihara/
 Genres: Archaeology, History, Ancient history, Architecture, Religion, Art, Geography, Education, Investigation
@@ -50,11 +50,11 @@ Nobody knows. One scholar sees a stupa, another a tall tower and a third five sp
 
 ### A hill that was never a hill
 
-For centuries, a village in northern Bangladesh lived beside a hill and named itself after it, Paharpur, hill town. But it was never a hill. Buried inside was the second largest Buddhist monastery south of the Himalayas, and its biggest secret is still unsolved. Its square runs about 280
+For centuries, a village in northern Bangladesh lived beside a hill and named itself after it, Paharpur, hill town. But it was never a hill. Buried inside was the second largest Buddhist monastery south of the Himalayas, and its biggest secret is still unsolved.
 
 ### 280 metres a side: the scale
 
-meters a side, 11 football pitches, more than twice the width of Borobudur. Only one monastery in the region was bigger, Vikramashila in India, and the same king built both.
+Its square runs about 280 meters a side, 11 football pitches, more than twice the width of Borobudur. Only one monastery in the region was bigger, Vikramashila in India, and the same king built both.
 
 ### King Dharmapala and Somapura Mahavihara
 
