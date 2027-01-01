@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://eachdot.org/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/films/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/facts/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://eachdot.org/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://eachdot.org/films/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://eachdot.org/facts/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://eachdot.org/carousels/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://eachdot.org/downloads/parliament-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/mosques-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/rickshaw-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/paharpur-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/sundarbans-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/muslin-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/flag-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/taka-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/ahsan-manzil-cover.jpg</image:loc></image:image><image:image><image:loc>https://eachdot.org/downloads/elephants-cover.jpg</image:loc></image:image></url>
 <url><loc>https://eachdot.org/about/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://eachdot.org/method/</loc><lastmod>2026-12-31</lastmod></url>
@@ -31,7 +31,7 @@
 <video:thumbnail_loc>https://i.ytimg.com/vi/FAH1SO4FiFs/maxresdefault.jpg</video:thumbnail_loc><video:title>Biggest City in the World, 1950 to 2035: Delhi Passes Tokyo</video:title>
 <video:description>New York was the biggest city in 1950 with 12.3 million people. Tokyo took No. 1 in 1954 and had 37.0 million in 2026. By the UN&#x27;s 2018 projection, Delhi passes Tokyo around 2028 and reaches 43.3 million by 2035. The UN&#x27;s 2025 revision, counted from satellite maps, already puts Jakarta first, with 41.9 million.</video:description><video:player_loc>https://www.youtube-nocookie.com/embed/FAH1SO4FiFs</video:player_loc>
 <video:duration>115</video:duration><video:publication_date>2026-12-09T07:00:08-08:00</video:publication_date></video:video></url>
-<url><loc>https://eachdot.org/films/sundarbans-largest-mangrove-forest/</loc><lastmod>2026-12-31</lastmod><video:video>
+<url><loc>https://eachdot.org/films/sundarbans-largest-mangrove-forest/</loc><lastmod>2027-01-01</lastmod><video:video>
 <video:thumbnail_loc>https://i.ytimg.com/vi/GlmSFq8MGQA/maxresdefault.jpg</video:thumbnail_loc><video:title>The Amazon Can’t Match This: Inside the World’s Largest Mangrove Forest</video:title>
 <video:description>The Sundarbans is the world&#x27;s largest mangrove forest, about 10,000 km² across India and Bangladesh, which holds 60%. Built by Himalayan sediment, it is home to 125 adult Royal Bengal tigers in Bangladesh (2024 census). In Cyclone Sidr, mangroves slowed storm-surge flow by up to 92%, and Indo-Pacific mangroves store up to four times more carbon per hectare than upland rainforests.</video:description><video:player_loc>https://www.youtube-nocookie.com/embed/GlmSFq8MGQA</video:player_loc>
 <video:duration>162</video:duration><video:publication_date>2026-12-10T07:00:28-08:00</video:publication_date></video:video></url>
@@ -112,9 +112,9 @@
 <url><loc>https://eachdot.org/bn/topics/bangladesh-explained/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://eachdot.org/bn/topics/world-rankings/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://eachdot.org/bn/topics/architecture-of-bangladesh/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/hi/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/hi/films/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/hi/facts/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://eachdot.org/hi/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://eachdot.org/hi/films/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://eachdot.org/hi/facts/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://eachdot.org/hi/carousels/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/hi/method/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://eachdot.org/hi/about/</loc><lastmod>2026-12-31</lastmod></url>
@@ -126,7 +126,7 @@
 <url><loc>https://eachdot.org/hi/films/bangladesh-parliament-louis-kahn/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/hi/films/dhaka-city-of-mosques/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/hi/films/paharpur-somapura-mahavihara/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/hi/films/sundarbans-largest-mangrove-forest/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://eachdot.org/hi/films/sundarbans-largest-mangrove-forest/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://eachdot.org/hi/films/dhaka-muslin-history/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/hi/films/dhaka-rickshaw-history/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/hi/films/bangladesh-flag-circle-off-centre/</loc><lastmod>2026-12-31</lastmod></url>
@@ -141,9 +141,9 @@
 <url><loc>https://eachdot.org/hi/films/when-every-country-became-independent/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/hi/films/most-spoken-languages-2026/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/hi/films/journey-of-a-dot/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/ur/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/ur/films/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/ur/facts/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://eachdot.org/ur/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://eachdot.org/ur/films/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://eachdot.org/ur/facts/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://eachdot.org/ur/carousels/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/ur/method/</loc><lastmod>2026-12-31</lastmod></url>
 <url><loc>https://eachdot.org/ur/about/</loc><lastmod>2026-12-31</lastmod></url>
@@ -155,7 +155,7 @@
 <url><loc>https://eachdot.org/ur/films/bangladesh-parliament-louis-kahn/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/ur/films/dhaka-city-of-mosques/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/ur/films/paharpur-somapura-mahavihara/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://eachdot.org/ur/films/sundarbans-largest-mangrove-forest/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://eachdot.org/ur/films/sundarbans-largest-mangrove-forest/</loc><lastmod>2027-01-01</lastmod></url>
 <url><loc>https://eachdot.org/ur/films/dhaka-muslin-history/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/ur/films/dhaka-rickshaw-history/</loc><lastmod>2026-12-30</lastmod></url>
 <url><loc>https://eachdot.org/ur/films/bangladesh-flag-circle-off-centre/</loc><lastmod>2026-12-31</lastmod></url>
